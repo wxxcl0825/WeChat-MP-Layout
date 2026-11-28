@@ -3,7 +3,7 @@
 依据：[微信编辑器插件规范](https://developers.weixin.qq.com/doc/service/guide/product/plugin_spec.html)及其[官方开源检查器](https://github.com/wechatjs/verify-article-structure-spec)。当前锁定 `verify-article-structure@0.2.30`，浏览器检测复用本项目 Chromium；不下载另一套浏览器。
 
 ```sh
-python3 scripts/wechat.py validate /absolute/article.html --profile wechat --out /absolute/wechat-validation.json
+python3 scripts/wechat.py validate output/article.html --profile wechat --out output/wechat-validation.json
 ```
 
 退出码 0 表示已实现的检查项通过，非零表示违规或执行失败。报告保存输入哈希、检查器版本和具体节点。检查器不覆盖该版本尚未实现的字体、`span[leaf]`、`section[nodeleaf]` 检测，也不模拟复制粘贴和微信客户端；`wechat_verified` 仍为 false。

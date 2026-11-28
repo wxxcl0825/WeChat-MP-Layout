@@ -1,13 +1,13 @@
 # 运行与工具接口
 
-在 Skill 根目录执行。需要 Python 3.10+、Node 24+ 和 Chromium。
+在 Skill 根目录执行。需要 Python 3.10+、Node 24.x 和 Chromium。
 
 ```sh
 npm ci --ignore-scripts
 npx playwright install chromium
 ```
 
-若环境已有兼容 Chromium，可设置 `WECHAT_BROWSER` 为浏览器可执行文件，或复用已存在的 Playwright 缓存。Python 入口使用 PATH 中的 Node 24+；在 Codex 环境也会检查已提供的运行时。可用 `WECHAT_NODE` 显式指定，不依赖作者机器路径。
+若环境已有兼容 Chromium，可设置 `WECHAT_BROWSER` 为浏览器可执行文件，或复用已存在的 Playwright 缓存。Python 入口使用 PATH 中的 Node 24.x；在 Codex 环境也会检查已提供的运行时。可用 `WECHAT_NODE` 显式指定，不依赖作者机器路径。
 
 ## 渲染
 
@@ -29,7 +29,7 @@ python3 scripts/wechat.py render assets/examples/gzh-component.html --engine htm
 ```sh
 python3 scripts/layout_query.py '分栏'
 python3 scripts/layout_query.py --id card.outline
-python3 scripts/layout_query.py --source --feature viewport.scroll --limit 3
+python3 scripts/layout_query.py --feature viewport.scroll --limit 3
 python3 scripts/layout_render.py assets/examples/layout.json --out output/layout-fragment.html --strict
 ```
 
@@ -76,3 +76,12 @@ npm run test:layout
 ## 规则与审核
 
 `render --rules FILE.json` 应用外部排版参数；`review INPUT.html --out REVIEW.json [--rules FILE.json]` 创建绑定正文哈希的待审核记录。用法见 [规则配置](rules.md)和[审核流程](review.md)。
+
+## 从参考到方案
+
+- `wechat.py clipboard --out FILE.html`：读取实际 HTML 剪贴板，输出须为新文件。
+- `wechat.py study INPUT.html --out FILE.json [--selector CSS]`：不执行输入代码的结构分析。
+- `wechat.py contribute init --id ID --out BUNDLE` → `build BUNDLE` → `check BUNDLE --ready` → `register BUNDLE [--library DIR]`：创建、审核和注册方案。
+- `layout_query.py --contributions [--library DIR] '关键词'`：检索公共或个人贡献库。
+
+详细字段与失败处理见[贡献流程](contributing.md)。图床命令 `images configure/upload/apply` 见[托管流程](image-hosting.md)。新子命令通过 Python 统一入口分派，直接运行 `wechat.mjs` 时只包含原有渲染命令。

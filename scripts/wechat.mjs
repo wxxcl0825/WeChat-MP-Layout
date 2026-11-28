@@ -140,6 +140,12 @@ async function render(input, options) {
 }
 
 const help = `公众号排版工具（在项目根目录运行）
+学习贡献与图床入口（用 Python 统一 CLI）：
+  python3 scripts/wechat.py clipboard --out workspace/research/example/reference.html
+  python3 scripts/wechat.py study INPUT.html --out ANALYSIS.json
+  python3 scripts/wechat.py contribute --help
+  python3 scripts/wechat.py images --help
+
 python3 scripts/wechat.py inventory
 python3 scripts/wechat.py brand --brand assets/examples/profiles/publisher.json [--series FILE.json]
 python3 scripts/wechat.py render INPUT --out FILE.html [--engine wenyan|layout|html] [--theme NAME] [--brand FILE.json] [--series FILE.json] [--css FILE.css] [--selector CSS]

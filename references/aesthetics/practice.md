@@ -1,6 +1,6 @@
 # 24 种风格练习的调用与变形
 
-入口是 `styles.json`。每个记录包含 `id/name/fit/signature/palette/source_cases/headline_design/source_html/invariants/adaptation/avoid/demo`。先检索，按需读取命中项；不需要将 24 种样稿全部装入上下文。
+入口是 `styles.json`。每个记录包含 `id/name/fit/signature/palette/headline_design/source_html/invariants/adaptation/avoid/demo`。先检索，按需读取命中项；不需要将 24 种样稿全部装入上下文。
 
 每项 `example` 还链接到仓库内的可编辑正文、预览 HTML 和三种宽度截图。直接浏览[案例画廊](../../assets/style-studies/index.html)或[案例索引](catalog.md)，无需依赖原研究任务的输出目录。图片是检查过的设计快照，重新生成时以代码和当前内容为准。
 
@@ -20,7 +20,7 @@ python3 scripts/wechat.py preview output/letter/article.preview.html --out outpu
 
 `assets/style-studies/*.html` 是每种风格真实可编辑的源码；`style_studies.py --all --out DIR` 可重新生成整组。`assets/aesthetic-examples/*.json` 另保留三个使用构造原语的组合例子。SVG 几何只承担装饰，主标题和正文仍然是文字。原始代码、透明 PNG 和正文导入版本分别保留。
 
-主标题与节标题的细化代码在 `scripts/heading_designs.py`；`headline_design` 提供来源样本、迁移关系和长度适配。先读[标题细化规则](headlines.md)。长标题保留该风格并自然增高，无显式换行时使用主句造型；不要自动拆句或截字。
+主标题与节标题的细化代码在 `scripts/heading_designs.py`；`headline_design` 提供迁移关系和长度适配。先读[标题细化规则](headlines.md)。长标题保留该风格并自然增高，无显式换行时使用主句造型；不要自动拆句或截字。
 
 ## 选择与改造
 

@@ -23,7 +23,21 @@ def main():
     p.add_argument("--feature", action="append", default=[], help="Required feature; repeatable, AND semantics")
     p.add_argument("--limit", type=int, default=8)
     p.add_argument("--id", help="Return the complete object for one exact ID")
+    p.add_argument("--contributions", action="store_true", help="Search reviewed community or personal bundles")
+    p.add_argument("--library", type=Path, help="Library directory, default assets/contributions")
     args = p.parse_args()
+    if args.library and not args.contributions:p.error("--library requires --contributions")
+    if args.contributions:
+        if any([args.aesthetic,args.styles,args.themes,args.decorations,args.category,args.color,args.mood,args.composition,args.all_terms,args.feature,args.offset]):p.error("Contribution search accepts query, --id, --library and --limit")
+        library = args.library or ROOT.parents[1] / 'assets/contributions'
+        from contribute import check
+        rows=[]
+        for manifest in sorted(library.glob('*/manifest.json')):
+            entry=check(manifest.parent,True)
+            if (not args.id or entry['id']==args.id) and all(t in json.dumps(entry,ensure_ascii=False).lower() for t in args.query.lower().split()):
+                rows.append({**entry,'bundle':manifest.parent.relative_to(library).as_posix(),'source_html':entry['id']+'/source.html','preview':entry['id']+'/builds/default/preview/article-390-full.png'})
+        if args.id and not rows:p.error("Unknown contribution ID")
+        print(json.dumps({'matches':len(rows),'results':rows[:max(0,args.limit)]},ensure_ascii=False,indent=2));return
     if sum([args.aesthetic,args.styles,args.themes,args.decorations])>1:
         p.error("Choose one of --aesthetic, --styles, --themes or --decorations")
     if args.limit<0 or args.offset<0:p.error("--limit and --offset must be nonnegative")

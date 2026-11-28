@@ -49,3 +49,21 @@ vercel deploy --prebuilt --prod
 ```
 
 `.vercel/`、`dist/` 和环境文件属于本地构建输出。发布完成后，以未登录浏览器检查实际生产域名的首页、筛选、完整预览及源码链接。
+
+## 文档与贡献结构
+
+仓库只提供一个可安装 Skill。根 `SKILL.md` 路由创作交付和学习贡献，`scripts/wechat.py` 提供统一命令，`references/` 按任务加载细节。新贡献包遵守 `references/contributing.md` 的字段与审核约定；修改底层构造时沿用已有案例回归检查。
+
+| 文档 | 读者与职责 |
+| --- | --- |
+| `README.md` | 作者/编辑：价值、一次复制安装、创作闭环、常用请求 |
+| `CONTRIBUTING.md`、PR 模板 | 贡献者/维护者：输入、交付包、检查和评审 |
+| `SKILL.md`、`AGENTS.md` | Agent：模式选择、核心约束、任务入口 |
+| `references/index.md` | Agent/进阶用户：按任务查找资料 |
+| 工作流、图床、审核、工作区、规则、品牌、工具参考 | Agent：输入、操作、产物、失败回退和完成条件 |
+| aesthetics/layout 指南与生成的目录 | Agent：设计关系、参数、适配、源码与证据入口 |
+| `THIRD_PARTY_NOTICES.md`、上游选择、维护说明 | 贡献者/维护者：来源、许可、发布与可重建性 |
+| `assets/examples/article.md` | 演示内容，非执行指令 |
+| `vendor/` 中的 Markdown | 上游原文，保留其版本、许可与归属 |
+
+修改文档时检查相对链接、实际 CLI 参数、输入输出顺序与审核状态；删去失效字段、空标题和依赖私有对话的表述。示例路径使用相对路径，真实品牌、原稿和账户配置留在工作区。

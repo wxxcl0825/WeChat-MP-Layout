@@ -24,5 +24,11 @@ def find_node():
 
 if __name__ == "__main__":
     os.environ.setdefault("WECHAT_PYTHON", sys.executable)
+    commands = {"clipboard": "read_clipboard.py", "study": "study.mjs", "images": "image_host.py", "contribute": "contribute.py"}
+    command = sys.argv[1] if len(sys.argv) > 1 else ""
+    if command in commands:
+        target = Path(__file__).parent / commands[command]
+        runtime = sys.executable if target.suffix == ".py" else find_node()
+        os.execv(runtime, [runtime, str(target), *sys.argv[2:]])
     node = find_node()
     os.execv(node, [node, str(Path(__file__).with_suffix(".mjs")), *sys.argv[1:]])

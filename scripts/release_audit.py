@@ -43,6 +43,14 @@ def audit(history=False):
         if p.suffix.lower() in {'.pem','.key','.p12','.pfx','.docx','.pdf','.zip'} or p.name.startswith('.env'):
             findings.append({'location':name,'rule':'unexpected-release-file'})
         findings.extend(scan(name,p.read_bytes()))
+    # New community entries must remain reviewed and match their stable directory IDs.
+    from contribute import check as check_contribution
+    for manifest in sorted((ROOT/'assets/contributions').glob('*/manifest.json')):
+        try:
+            entry=check_contribution(manifest.parent,True)
+            if entry['id']!=manifest.parent.name:raise ValueError('ID mismatch')
+        except Exception:
+            findings.append({'location':str(manifest.relative_to(ROOT)),'rule':'invalid-contribution'})
     obj_count=0
     if history:
         objects=git('cat-file','--batch-all-objects','--batch-check=%(objectname) %(objecttype)').decode().splitlines()

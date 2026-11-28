@@ -14,7 +14,10 @@ workspace/
     decisions.md    方向、反馈与认可范围
   brands/account-id/  账号、系列规则与品牌资产
   rules.json          自定义排版与审核规则
-  research/           构图试验、参考原文件
+  config/image-host.json  图床设置，只记录凭据环境变量名
+  cache/image-host.json   图片哈希、直链与上传状态
+  library/<id>/       个人已审核方案
+  research/<id>/      参考 HTML、分析、截图和候选方案
   archive/            历史工作与本地备份
 ```
 

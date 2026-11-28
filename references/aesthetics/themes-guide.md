@@ -22,15 +22,15 @@ python3 scripts/layout_query.py --decorations --id split-rail
 
 ```sh
 python3 scripts/theme_render.py --id winter-warm \
-  --content /absolute/workspace/source/article.json \
-  --out /absolute/workspace/source/article.html
-python3 scripts/wechat.py flatten-decorations /absolute/workspace/source/article.html \
-  --out /absolute/workspace/source/article-flat.html
-python3 scripts/wechat.py render /absolute/workspace/source/article-flat.html --engine html \
-  --out /absolute/workspace/output/article.html
-python3 scripts/wechat.py preview /absolute/workspace/output/article.preview.html \
-  --out /absolute/workspace/output/preview --widths 320,390,430 --strict
-python3 scripts/wechat.py validate /absolute/workspace/output/article.html --profile wechat
+  --content workspace/articles/example/source/article.json \
+  --out workspace/articles/example/source/article.html
+python3 scripts/wechat.py flatten-decorations workspace/articles/example/source/article.html \
+  --out workspace/articles/example/source/article-flat.html
+python3 scripts/wechat.py render workspace/articles/example/source/article-flat.html --engine html \
+  --out workspace/articles/example/output/article.html
+python3 scripts/wechat.py preview workspace/articles/example/output/article.preview.html \
+  --out workspace/articles/example/output/preview --widths 320,390,430 --strict
+python3 scripts/wechat.py validate workspace/articles/example/output/article.html --profile wechat
 ```
 
 内容 JSON 必须含 `title` 和非空 `sections`，每节包含 `title`、`body` 字符串。可选 `kicker`、`dek`、`quote`、`endnote`；真正内容不会继承示例落款。段落间用两个换行。可选 `hero_image: {"src":"../assets/photo.png","alt":"描述","caption":"图注"}`，本地路径相对内容 JSON，原图按比例显示。没有图片时使用原创静态意象，不生成虚构活动照片。
@@ -51,4 +51,4 @@ python3 scripts/wechat.py validate /absolute/workspace/output/article.html --pro
 
 `build_theme_cases.py --ids ID ... --jobs 3` 通过统一 CLI 生成源稿、正文、资源包和三个宽度截图；省略 `--ids` 重建全部。`build_gallery.py` 同时维护旧构图画廊和新主题画廊，`--check` 校验文件、哈希、检索路径和源码一致性。
 
-文字长度、实际图片和字体环境都会改变最终美感。先看短题，再看长题和 320px 图；检查标题同级性、遮挡、细线收口、边距与装饰密度。浏览器截图不能代替微信编辑器导入与手机验收。所有主题 `wechat_verified` 保持 false。用户已否定初稿的普遍素标题处理；新装饰版本也未获得用户审美认可。
+文字长度、实际图片和字体环境都会改变最终美感。先看短题，再看长题和 320px 图；检查标题同级性、遮挡、细线收口、边距与装饰密度。浏览器截图不能代替微信编辑器导入与手机验收。所有主题 `wechat_verified` 保持 false。案例的浏览器检查、用户审阅和目标端验收分别记录，不能相互推定。

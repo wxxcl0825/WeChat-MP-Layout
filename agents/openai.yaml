@@ -1,4 +1,4 @@
 interface:
   display_name: "WeChat MP Layout"
   short_description: "通用微信公众号排版：正文、配图、构造组合、品牌延续与手机预览"
-  default_prompt: "使用 $wechat-mp-layout 将我的成稿排成微信公众号图文，并展示清晰的手机预览。"
+  default_prompt: "使用 $wechat-mp-layout 从我的图片与文字形成初稿，按反馈迭代，完成图片托管、最终手机预览和审核交付。"

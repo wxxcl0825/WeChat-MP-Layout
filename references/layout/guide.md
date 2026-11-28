@@ -10,8 +10,8 @@
 - `data/grammar.json`：节点和组合语法。
 - `data/rules.json`：56 条约束，区分运行时强制与 Agent 检查。
 - `data/effects.json`：27 种交互分类到触发、状态变量、转换模型与实现路径的映射。
-- `data/themes.json`：10 套语义色彩主题：7 套参考用户样例 A–G，另 3 套用于独立审美组合示例。
-- `data/article-style-observations.json`：用户原始 7 篇样例的样式观察；不是计算样式或像素统计。
+- `data/themes.json`：10 套语义色彩主题：7 套基于匿名样式观察，另 3 套用于独立审美组合示例。
+- `data/article-style-observations.json`：7 组匿名内联样式观察；不是计算样式或像素统计。
 
 
 审美表达参见 [审美构造与内容映射](../aesthetics/guide.md)。`layout_query.py --aesthetic` 检索内容适用性、视觉关系和变化方法；`ornament / frame / editorial_heading` 提供原创装饰、开放边框和复合标题。参考不应因现有渲染器能力而被简化；必要时写独立内联 HTML。
@@ -90,7 +90,7 @@ python3 -m unittest discover -s tests -p test_layout.py -v
 
 ### 视觉参数
 
-语义主题包含 `primary/surface/line/text/muted/page/radius/bodySize/bodyLineHeight/headingSize`。主题文件中的主色参考用户样例，其余配色和字号是为复用补齐的建议，并非把某篇文章原样复制。
+语义主题包含 `primary/surface/line/text/muted/page/radius/bodySize/bodyLineHeight/headingSize`。主题文件中的主色参考匿名样式观察，其余配色和字号是为复用补齐的建议，并非把某篇文章原样复制。
 
 建议起点：正文 14–16px，行高 1.7–2.0，说明 11–13px，节标题 18–24px；间距从 4/8/12/16/24/32/48px 中选。它们是设计默认值，不是微信平台规范。需要根据内容长度、字重和背景对比度调整。
 
@@ -110,13 +110,11 @@ Gradient、纹理文字、定制字体、动态贴纸应进一步区分：CSS �
 
 ## 证据与代码层级
 
-1. **生成配方**：本工具包独立实现的参数化代码；可以调用和修改。
-3. **正文导出批次**：从导出面板读取的实际 HTML，保留为完整批次。插入可能产生多根节点，草稿内也存在组合和顺序干扰，因此没有给每个模板强行分配导出片段。
-4. **微信验证**：本库尚未执行；需要发布环境实际证据。
+- 生成配方是可调用、可修改的参数化代码。
+- 样式观察描述可见声明和构图关系，不包含原文，也不是浏览器计算样式。
+- 浏览器结构检查、视觉审核与微信实际导入分别记录；目标兼容性取决于实际证据。
 
-
-## 原生组件与表单
-
+原生视频、表单与账号能力按 `data/adapters.json` 的状态判断；未实现的能力保留明确入口与待办，不用静态占位冒充交互。
 
 ## 扩充方法
 
