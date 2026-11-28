@@ -1,0 +1,2489 @@
+{
+  "lock_sha256": "2f726fc3dbb1e2dfb357122ace4752d1c2e9976a0b5ae15ba61dc664940167cd",
+  "packages": [
+    {
+      "package": "@acemir/cssom",
+      "version": "0.9.33",
+      "license": "MIT",
+      "lock_path": "node_modules/@acemir/cssom"
+    },
+    {
+      "package": "@antfu/install-pkg",
+      "version": "2.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/@antfu/install-pkg"
+    },
+    {
+      "package": "@asamuzakjp/css-color",
+      "version": "4.1.2",
+      "license": "MIT",
+      "lock_path": "node_modules/@asamuzakjp/css-color"
+    },
+    {
+      "package": "@asamuzakjp/dom-selector",
+      "version": "6.8.1",
+      "license": "MIT",
+      "lock_path": "node_modules/@asamuzakjp/dom-selector"
+    },
+    {
+      "package": "@asamuzakjp/nwsapi",
+      "version": "2.3.9",
+      "license": "MIT",
+      "lock_path": "node_modules/@asamuzakjp/nwsapi"
+    },
+    {
+      "package": "@babel/code-frame",
+      "version": "7.29.7",
+      "license": "MIT",
+      "lock_path": "node_modules/@babel/code-frame"
+    },
+    {
+      "package": "@babel/helper-validator-identifier",
+      "version": "7.29.7",
+      "license": "MIT",
+      "lock_path": "node_modules/@babel/helper-validator-identifier"
+    },
+    {
+      "package": "@braintree/sanitize-url",
+      "version": "7.1.2",
+      "license": "MIT",
+      "lock_path": "node_modules/@braintree/sanitize-url"
+    },
+    {
+      "package": "@chevrotain/types",
+      "version": "11.1.2",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/@chevrotain/types"
+    },
+    {
+      "package": "@csstools/color-helpers",
+      "version": "6.1.3",
+      "license": "MIT-0",
+      "lock_path": "node_modules/@csstools/color-helpers"
+    },
+    {
+      "package": "@csstools/css-calc",
+      "version": "3.4.4",
+      "license": "MIT",
+      "lock_path": "node_modules/@csstools/css-calc"
+    },
+    {
+      "package": "@csstools/css-color-parser",
+      "version": "4.2.8",
+      "license": "MIT",
+      "lock_path": "node_modules/@csstools/css-color-parser"
+    },
+    {
+      "package": "@csstools/css-parser-algorithms",
+      "version": "4.0.3",
+      "license": "MIT",
+      "lock_path": "node_modules/@csstools/css-parser-algorithms"
+    },
+    {
+      "package": "@csstools/css-syntax-patches-for-csstree",
+      "version": "1.1.17",
+      "license": "MIT-0",
+      "lock_path": "node_modules/@csstools/css-syntax-patches-for-csstree"
+    },
+    {
+      "package": "@csstools/css-tokenizer",
+      "version": "4.0.3",
+      "license": "MIT",
+      "lock_path": "node_modules/@csstools/css-tokenizer"
+    },
+    {
+      "package": "@esbuild/darwin-arm64",
+      "version": "0.21.5",
+      "license": "MIT",
+      "lock_path": "node_modules/@esbuild/darwin-arm64"
+    },
+    {
+      "package": "@exodus/bytes",
+      "version": "1.16.0",
+      "license": "MIT",
+      "lock_path": "node_modules/@exodus/bytes"
+    },
+    {
+      "package": "@iconify/types",
+      "version": "2.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/@iconify/types"
+    },
+    {
+      "package": "@iconify/utils",
+      "version": "3.1.7",
+      "license": "MIT",
+      "lock_path": "node_modules/@iconify/utils"
+    },
+    {
+      "package": "@mermaid-js/parser",
+      "version": "1.2.1",
+      "license": "MIT",
+      "lock_path": "node_modules/@mermaid-js/parser"
+    },
+    {
+      "package": "@puppeteer/browsers",
+      "version": "1.9.1",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/@puppeteer/browsers"
+    },
+    {
+      "package": "debug",
+      "version": "4.3.4",
+      "license": "MIT",
+      "lock_path": "node_modules/@puppeteer/browsers/node_modules/debug"
+    },
+    {
+      "package": "ms",
+      "version": "2.1.2",
+      "license": "MIT",
+      "lock_path": "node_modules/@puppeteer/browsers/node_modules/ms"
+    },
+    {
+      "package": "@tootallnate/quickjs-emscripten",
+      "version": "0.23.0",
+      "license": "MIT",
+      "lock_path": "node_modules/@tootallnate/quickjs-emscripten"
+    },
+    {
+      "package": "@types/d3",
+      "version": "7.4.3",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3"
+    },
+    {
+      "package": "@types/d3-array",
+      "version": "3.2.2",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-array"
+    },
+    {
+      "package": "@types/d3-axis",
+      "version": "3.0.6",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-axis"
+    },
+    {
+      "package": "@types/d3-brush",
+      "version": "3.0.6",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-brush"
+    },
+    {
+      "package": "@types/d3-chord",
+      "version": "3.0.6",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-chord"
+    },
+    {
+      "package": "@types/d3-color",
+      "version": "3.1.3",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-color"
+    },
+    {
+      "package": "@types/d3-contour",
+      "version": "3.0.6",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-contour"
+    },
+    {
+      "package": "@types/d3-delaunay",
+      "version": "6.0.4",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-delaunay"
+    },
+    {
+      "package": "@types/d3-dispatch",
+      "version": "3.0.7",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-dispatch"
+    },
+    {
+      "package": "@types/d3-drag",
+      "version": "3.0.7",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-drag"
+    },
+    {
+      "package": "@types/d3-dsv",
+      "version": "3.0.7",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-dsv"
+    },
+    {
+      "package": "@types/d3-ease",
+      "version": "3.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-ease"
+    },
+    {
+      "package": "@types/d3-fetch",
+      "version": "3.0.7",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-fetch"
+    },
+    {
+      "package": "@types/d3-force",
+      "version": "3.0.10",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-force"
+    },
+    {
+      "package": "@types/d3-format",
+      "version": "3.0.4",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-format"
+    },
+    {
+      "package": "@types/d3-geo",
+      "version": "3.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-geo"
+    },
+    {
+      "package": "@types/d3-hierarchy",
+      "version": "3.1.7",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-hierarchy"
+    },
+    {
+      "package": "@types/d3-interpolate",
+      "version": "3.0.4",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-interpolate"
+    },
+    {
+      "package": "@types/d3-path",
+      "version": "3.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-path"
+    },
+    {
+      "package": "@types/d3-polygon",
+      "version": "3.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-polygon"
+    },
+    {
+      "package": "@types/d3-quadtree",
+      "version": "3.0.6",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-quadtree"
+    },
+    {
+      "package": "@types/d3-random",
+      "version": "3.0.4",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-random"
+    },
+    {
+      "package": "@types/d3-scale",
+      "version": "4.0.9",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-scale"
+    },
+    {
+      "package": "@types/d3-scale-chromatic",
+      "version": "3.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-scale-chromatic"
+    },
+    {
+      "package": "@types/d3-selection",
+      "version": "3.0.13",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-selection"
+    },
+    {
+      "package": "@types/d3-shape",
+      "version": "3.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-shape"
+    },
+    {
+      "package": "@types/d3-time",
+      "version": "3.0.4",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-time"
+    },
+    {
+      "package": "@types/d3-time-format",
+      "version": "4.0.3",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-time-format"
+    },
+    {
+      "package": "@types/d3-timer",
+      "version": "3.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-timer"
+    },
+    {
+      "package": "@types/d3-transition",
+      "version": "3.0.9",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-transition"
+    },
+    {
+      "package": "@types/d3-zoom",
+      "version": "3.0.9",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/d3-zoom"
+    },
+    {
+      "package": "@types/geojson",
+      "version": "7946.0.16",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/geojson"
+    },
+    {
+      "package": "@types/node",
+      "version": "26.6.11",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/node"
+    },
+    {
+      "package": "@types/trusted-types",
+      "version": "2.0.7",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/trusted-types"
+    },
+    {
+      "package": "@types/yauzl",
+      "version": "2.10.3",
+      "license": "MIT",
+      "lock_path": "node_modules/@types/yauzl"
+    },
+    {
+      "package": "@upsetjs/venn.js",
+      "version": "2.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/@upsetjs/venn.js"
+    },
+    {
+      "package": "@wenyan-md/core",
+      "version": "3.0.12",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/@wenyan-md/core"
+    },
+    {
+      "package": "@xmldom/xmldom",
+      "version": "0.9.12",
+      "license": "MIT",
+      "lock_path": "node_modules/@xmldom/xmldom"
+    },
+    {
+      "package": "agent-base",
+      "version": "7.1.4",
+      "license": "MIT",
+      "lock_path": "node_modules/agent-base"
+    },
+    {
+      "package": "ansi-regex",
+      "version": "5.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/ansi-regex"
+    },
+    {
+      "package": "ansi-styles",
+      "version": "4.3.0",
+      "license": "MIT",
+      "lock_path": "node_modules/ansi-styles"
+    },
+    {
+      "package": "argparse",
+      "version": "1.0.10",
+      "license": "MIT",
+      "lock_path": "node_modules/argparse"
+    },
+    {
+      "package": "array-buffer-byte-length",
+      "version": "1.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/array-buffer-byte-length"
+    },
+    {
+      "package": "arraybuffer.prototype.slice",
+      "version": "1.0.4",
+      "license": "MIT",
+      "lock_path": "node_modules/arraybuffer.prototype.slice"
+    },
+    {
+      "package": "ast-types",
+      "version": "0.13.4",
+      "license": "MIT",
+      "lock_path": "node_modules/ast-types"
+    },
+    {
+      "package": "async-function",
+      "version": "1.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/async-function"
+    },
+    {
+      "package": "asynckit",
+      "version": "0.4.0",
+      "license": "MIT",
+      "lock_path": "node_modules/asynckit"
+    },
+    {
+      "package": "available-typed-arrays",
+      "version": "1.0.7",
+      "license": "MIT",
+      "lock_path": "node_modules/available-typed-arrays"
+    },
+    {
+      "package": "b4a",
+      "version": "1.9.0",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/b4a"
+    },
+    {
+      "package": "bare-buffer",
+      "version": "3.7.3",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/bare-buffer"
+    },
+    {
+      "package": "bare-events",
+      "version": "2.9.2",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/bare-events"
+    },
+    {
+      "package": "bare-fs",
+      "version": "4.8.7",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/bare-fs"
+    },
+    {
+      "package": "bare-path",
+      "version": "3.1.3",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/bare-path"
+    },
+    {
+      "package": "bare-stream",
+      "version": "2.13.4",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/bare-stream"
+    },
+    {
+      "package": "bare-url",
+      "version": "2.5.8",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/bare-url"
+    },
+    {
+      "package": "base64-js",
+      "version": "1.5.1",
+      "license": "MIT",
+      "lock_path": "node_modules/base64-js"
+    },
+    {
+      "package": "basic-ftp",
+      "version": "5.3.1",
+      "license": "MIT",
+      "lock_path": "node_modules/basic-ftp"
+    },
+    {
+      "package": "bidi-js",
+      "version": "1.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/bidi-js"
+    },
+    {
+      "package": "buffer",
+      "version": "5.7.1",
+      "license": "MIT",
+      "lock_path": "node_modules/buffer"
+    },
+    {
+      "package": "buffer-crc32",
+      "version": "0.2.13",
+      "license": "MIT",
+      "lock_path": "node_modules/buffer-crc32"
+    },
+    {
+      "package": "call-bind",
+      "version": "1.0.9",
+      "license": "MIT",
+      "lock_path": "node_modules/call-bind"
+    },
+    {
+      "package": "call-bind-apply-helpers",
+      "version": "1.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/call-bind-apply-helpers"
+    },
+    {
+      "package": "call-bound",
+      "version": "1.0.4",
+      "license": "MIT",
+      "lock_path": "node_modules/call-bound"
+    },
+    {
+      "package": "callsites",
+      "version": "3.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/callsites"
+    },
+    {
+      "package": "chromium-bidi",
+      "version": "0.5.8",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/chromium-bidi"
+    },
+    {
+      "package": "cliui",
+      "version": "8.0.1",
+      "license": "ISC",
+      "lock_path": "node_modules/cliui"
+    },
+    {
+      "package": "color-blend",
+      "version": "4.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/color-blend"
+    },
+    {
+      "package": "color-convert",
+      "version": "2.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/color-convert"
+    },
+    {
+      "package": "color-name",
+      "version": "1.1.4",
+      "license": "MIT",
+      "lock_path": "node_modules/color-convert/node_modules/color-name"
+    },
+    {
+      "package": "color-name",
+      "version": "2.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/color-name"
+    },
+    {
+      "package": "colorjs.io",
+      "version": "0.6.1",
+      "license": "MIT",
+      "lock_path": "node_modules/colorjs.io"
+    },
+    {
+      "package": "combined-stream",
+      "version": "1.0.8",
+      "license": "MIT",
+      "lock_path": "node_modules/combined-stream"
+    },
+    {
+      "package": "cose-base",
+      "version": "1.0.3",
+      "license": "MIT",
+      "lock_path": "node_modules/cose-base"
+    },
+    {
+      "package": "cosmiconfig",
+      "version": "9.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/cosmiconfig"
+    },
+    {
+      "package": "argparse",
+      "version": "2.0.1",
+      "license": "Python-2.0",
+      "lock_path": "node_modules/cosmiconfig/node_modules/argparse"
+    },
+    {
+      "package": "js-yaml",
+      "version": "4.3.2",
+      "license": "MIT",
+      "lock_path": "node_modules/cosmiconfig/node_modules/js-yaml"
+    },
+    {
+      "package": "cross-fetch",
+      "version": "4.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/cross-fetch"
+    },
+    {
+      "package": "css-tree",
+      "version": "3.2.1",
+      "license": "MIT",
+      "lock_path": "node_modules/css-tree"
+    },
+    {
+      "package": "cssstyle",
+      "version": "5.3.7",
+      "license": "MIT",
+      "lock_path": "node_modules/cssstyle"
+    },
+    {
+      "package": "cytoscape",
+      "version": "3.35.0",
+      "license": "MIT",
+      "lock_path": "node_modules/cytoscape"
+    },
+    {
+      "package": "cytoscape-cose-bilkent",
+      "version": "4.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/cytoscape-cose-bilkent"
+    },
+    {
+      "package": "cytoscape-fcose",
+      "version": "2.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/cytoscape-fcose"
+    },
+    {
+      "package": "cose-base",
+      "version": "2.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/cytoscape-fcose/node_modules/cose-base"
+    },
+    {
+      "package": "layout-base",
+      "version": "2.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/cytoscape-fcose/node_modules/layout-base"
+    },
+    {
+      "package": "d3",
+      "version": "7.9.2",
+      "license": "ISC",
+      "lock_path": "node_modules/d3"
+    },
+    {
+      "package": "d3-array",
+      "version": "3.2.5",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-array"
+    },
+    {
+      "package": "d3-axis",
+      "version": "3.0.1",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-axis"
+    },
+    {
+      "package": "d3-brush",
+      "version": "3.0.1",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-brush"
+    },
+    {
+      "package": "d3-chord",
+      "version": "3.0.2",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-chord"
+    },
+    {
+      "package": "d3-color",
+      "version": "3.1.1",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-color"
+    },
+    {
+      "package": "d3-contour",
+      "version": "4.0.3",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-contour"
+    },
+    {
+      "package": "d3-delaunay",
+      "version": "6.0.6",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-delaunay"
+    },
+    {
+      "package": "d3-dispatch",
+      "version": "3.0.2",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-dispatch"
+    },
+    {
+      "package": "d3-drag",
+      "version": "3.0.1",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-drag"
+    },
+    {
+      "package": "d3-dsv",
+      "version": "3.0.2",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-dsv"
+    },
+    {
+      "package": "commander",
+      "version": "7.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/d3-dsv/node_modules/commander"
+    },
+    {
+      "package": "d3-ease",
+      "version": "3.0.2",
+      "license": "BSD-3-Clause",
+      "lock_path": "node_modules/d3-ease"
+    },
+    {
+      "package": "d3-fetch",
+      "version": "3.0.2",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-fetch"
+    },
+    {
+      "package": "d3-force",
+      "version": "3.0.1",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-force"
+    },
+    {
+      "package": "d3-format",
+      "version": "3.1.3",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-format"
+    },
+    {
+      "package": "d3-geo",
+      "version": "3.1.2",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-geo"
+    },
+    {
+      "package": "d3-hierarchy",
+      "version": "3.1.3",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-hierarchy"
+    },
+    {
+      "package": "d3-interpolate",
+      "version": "3.0.2",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-interpolate"
+    },
+    {
+      "package": "d3-path",
+      "version": "3.1.1",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-path"
+    },
+    {
+      "package": "d3-polygon",
+      "version": "3.0.2",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-polygon"
+    },
+    {
+      "package": "d3-quadtree",
+      "version": "3.0.2",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-quadtree"
+    },
+    {
+      "package": "d3-random",
+      "version": "3.0.2",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-random"
+    },
+    {
+      "package": "d3-sankey",
+      "version": "0.12.3",
+      "license": "BSD-3-Clause",
+      "lock_path": "node_modules/d3-sankey"
+    },
+    {
+      "package": "d3-array",
+      "version": "2.12.1",
+      "license": "BSD-3-Clause",
+      "lock_path": "node_modules/d3-sankey/node_modules/d3-array"
+    },
+    {
+      "package": "d3-path",
+      "version": "1.0.9",
+      "license": "BSD-3-Clause",
+      "lock_path": "node_modules/d3-sankey/node_modules/d3-path"
+    },
+    {
+      "package": "d3-shape",
+      "version": "1.3.7",
+      "license": "BSD-3-Clause",
+      "lock_path": "node_modules/d3-sankey/node_modules/d3-shape"
+    },
+    {
+      "package": "internmap",
+      "version": "1.0.1",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-sankey/node_modules/internmap"
+    },
+    {
+      "package": "d3-scale",
+      "version": "4.0.3",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-scale"
+    },
+    {
+      "package": "d3-scale-chromatic",
+      "version": "3.1.1",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-scale-chromatic"
+    },
+    {
+      "package": "d3-selection",
+      "version": "3.0.1",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-selection"
+    },
+    {
+      "package": "d3-shape",
+      "version": "3.2.1",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-shape"
+    },
+    {
+      "package": "d3-time",
+      "version": "3.1.1",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-time"
+    },
+    {
+      "package": "d3-time-format",
+      "version": "4.1.1",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-time-format"
+    },
+    {
+      "package": "d3-timer",
+      "version": "3.0.2",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-timer"
+    },
+    {
+      "package": "d3-transition",
+      "version": "3.0.2",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-transition"
+    },
+    {
+      "package": "d3-zoom",
+      "version": "3.0.1",
+      "license": "ISC",
+      "lock_path": "node_modules/d3-zoom"
+    },
+    {
+      "package": "dagre-d3-es",
+      "version": "7.0.14",
+      "license": "MIT",
+      "lock_path": "node_modules/dagre-d3-es"
+    },
+    {
+      "package": "data-uri-to-buffer",
+      "version": "6.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/data-uri-to-buffer"
+    },
+    {
+      "package": "data-urls",
+      "version": "6.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/data-urls"
+    },
+    {
+      "package": "whatwg-mimetype",
+      "version": "5.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/data-urls/node_modules/whatwg-mimetype"
+    },
+    {
+      "package": "data-view-buffer",
+      "version": "1.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/data-view-buffer"
+    },
+    {
+      "package": "data-view-byte-length",
+      "version": "1.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/data-view-byte-length"
+    },
+    {
+      "package": "data-view-byte-offset",
+      "version": "1.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/data-view-byte-offset"
+    },
+    {
+      "package": "dayjs",
+      "version": "1.11.23",
+      "license": "MIT",
+      "lock_path": "node_modules/dayjs"
+    },
+    {
+      "package": "debug",
+      "version": "4.4.3",
+      "license": "MIT",
+      "lock_path": "node_modules/debug"
+    },
+    {
+      "package": "decimal.js",
+      "version": "10.6.0",
+      "license": "MIT",
+      "lock_path": "node_modules/decimal.js"
+    },
+    {
+      "package": "define-data-property",
+      "version": "1.1.4",
+      "license": "MIT",
+      "lock_path": "node_modules/define-data-property"
+    },
+    {
+      "package": "define-properties",
+      "version": "1.2.1",
+      "license": "MIT",
+      "lock_path": "node_modules/define-properties"
+    },
+    {
+      "package": "degenerator",
+      "version": "5.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/degenerator"
+    },
+    {
+      "package": "delaunator",
+      "version": "5.1.0",
+      "license": "ISC",
+      "lock_path": "node_modules/delaunator"
+    },
+    {
+      "package": "delayed-stream",
+      "version": "1.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/delayed-stream"
+    },
+    {
+      "package": "devtools-protocol",
+      "version": "0.0.1232444",
+      "license": "BSD-3-Clause",
+      "lock_path": "node_modules/devtools-protocol"
+    },
+    {
+      "package": "dompurify",
+      "version": "3.5.0",
+      "license": "(MPL-2.0 OR Apache-2.0)",
+      "lock_path": "node_modules/dompurify"
+    },
+    {
+      "package": "dunder-proto",
+      "version": "1.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/dunder-proto"
+    },
+    {
+      "package": "emoji-regex",
+      "version": "8.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/emoji-regex"
+    },
+    {
+      "package": "end-of-stream",
+      "version": "1.4.5",
+      "license": "MIT",
+      "lock_path": "node_modules/end-of-stream"
+    },
+    {
+      "package": "entities",
+      "version": "6.0.1",
+      "license": "BSD-2-Clause",
+      "lock_path": "node_modules/entities"
+    },
+    {
+      "package": "env-paths",
+      "version": "2.2.1",
+      "license": "MIT",
+      "lock_path": "node_modules/env-paths"
+    },
+    {
+      "package": "error-ex",
+      "version": "1.3.4",
+      "license": "MIT",
+      "lock_path": "node_modules/error-ex"
+    },
+    {
+      "package": "es-abstract",
+      "version": "1.24.2",
+      "license": "MIT",
+      "lock_path": "node_modules/es-abstract"
+    },
+    {
+      "package": "es-abstract-get",
+      "version": "1.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/es-abstract-get"
+    },
+    {
+      "package": "es-define-property",
+      "version": "1.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/es-define-property"
+    },
+    {
+      "package": "es-errors",
+      "version": "1.3.0",
+      "license": "MIT",
+      "lock_path": "node_modules/es-errors"
+    },
+    {
+      "package": "es-object-atoms",
+      "version": "1.1.2",
+      "license": "MIT",
+      "lock_path": "node_modules/es-object-atoms"
+    },
+    {
+      "package": "es-set-tostringtag",
+      "version": "2.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/es-set-tostringtag"
+    },
+    {
+      "package": "es-to-primitive",
+      "version": "1.3.4",
+      "license": "MIT",
+      "lock_path": "node_modules/es-to-primitive"
+    },
+    {
+      "package": "esbuild",
+      "version": "0.21.5",
+      "license": "MIT",
+      "lock_path": "node_modules/esbuild"
+    },
+    {
+      "package": "escalade",
+      "version": "3.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/escalade"
+    },
+    {
+      "package": "escodegen",
+      "version": "2.1.0",
+      "license": "BSD-2-Clause",
+      "lock_path": "node_modules/escodegen"
+    },
+    {
+      "package": "esm",
+      "version": "3.2.25",
+      "license": "MIT",
+      "lock_path": "node_modules/esm"
+    },
+    {
+      "package": "esprima",
+      "version": "4.0.1",
+      "license": "BSD-2-Clause",
+      "lock_path": "node_modules/esprima"
+    },
+    {
+      "package": "estraverse",
+      "version": "5.3.0",
+      "license": "BSD-2-Clause",
+      "lock_path": "node_modules/estraverse"
+    },
+    {
+      "package": "esutils",
+      "version": "2.0.3",
+      "license": "BSD-2-Clause",
+      "lock_path": "node_modules/esutils"
+    },
+    {
+      "package": "events-universal",
+      "version": "1.0.1",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/events-universal"
+    },
+    {
+      "package": "extract-zip",
+      "version": "2.0.1",
+      "license": "BSD-2-Clause",
+      "lock_path": "node_modules/extract-zip"
+    },
+    {
+      "package": "fast-fifo",
+      "version": "1.3.2",
+      "license": "MIT",
+      "lock_path": "node_modules/fast-fifo"
+    },
+    {
+      "package": "fd-slicer",
+      "version": "1.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/fd-slicer"
+    },
+    {
+      "package": "for-each",
+      "version": "0.3.5",
+      "license": "MIT",
+      "lock_path": "node_modules/for-each"
+    },
+    {
+      "package": "form-data",
+      "version": "4.0.6",
+      "license": "MIT",
+      "lock_path": "node_modules/form-data"
+    },
+    {
+      "package": "form-data-encoder",
+      "version": "4.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/form-data-encoder"
+    },
+    {
+      "package": "formdata-node",
+      "version": "6.0.3",
+      "license": "MIT",
+      "lock_path": "node_modules/formdata-node"
+    },
+    {
+      "package": "front-matter",
+      "version": "4.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/front-matter"
+    },
+    {
+      "package": "fsevents",
+      "version": "2.3.2",
+      "license": "MIT",
+      "lock_path": "node_modules/fsevents"
+    },
+    {
+      "package": "function-bind",
+      "version": "1.1.2",
+      "license": "MIT",
+      "lock_path": "node_modules/function-bind"
+    },
+    {
+      "package": "function.prototype.name",
+      "version": "1.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/function.prototype.name"
+    },
+    {
+      "package": "functions-have-names",
+      "version": "1.2.3",
+      "license": "MIT",
+      "lock_path": "node_modules/functions-have-names"
+    },
+    {
+      "package": "generator-function",
+      "version": "2.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/generator-function"
+    },
+    {
+      "package": "get-caller-file",
+      "version": "2.0.5",
+      "license": "ISC",
+      "lock_path": "node_modules/get-caller-file"
+    },
+    {
+      "package": "get-intrinsic",
+      "version": "1.3.0",
+      "license": "MIT",
+      "lock_path": "node_modules/get-intrinsic"
+    },
+    {
+      "package": "get-proto",
+      "version": "1.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/get-proto"
+    },
+    {
+      "package": "get-stream",
+      "version": "5.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/get-stream"
+    },
+    {
+      "package": "get-symbol-description",
+      "version": "1.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/get-symbol-description"
+    },
+    {
+      "package": "get-uri",
+      "version": "6.0.5",
+      "license": "MIT",
+      "lock_path": "node_modules/get-uri"
+    },
+    {
+      "package": "globalthis",
+      "version": "1.0.4",
+      "license": "MIT",
+      "lock_path": "node_modules/globalthis"
+    },
+    {
+      "package": "gopd",
+      "version": "1.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/gopd"
+    },
+    {
+      "package": "hachure-fill",
+      "version": "0.5.2",
+      "license": "MIT",
+      "lock_path": "node_modules/hachure-fill"
+    },
+    {
+      "package": "has-bigints",
+      "version": "1.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/has-bigints"
+    },
+    {
+      "package": "has-property-descriptors",
+      "version": "1.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/has-property-descriptors"
+    },
+    {
+      "package": "has-proto",
+      "version": "1.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/has-proto"
+    },
+    {
+      "package": "has-symbols",
+      "version": "1.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/has-symbols"
+    },
+    {
+      "package": "has-tostringtag",
+      "version": "1.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/has-tostringtag"
+    },
+    {
+      "package": "hasown",
+      "version": "2.0.4",
+      "license": "MIT",
+      "lock_path": "node_modules/hasown"
+    },
+    {
+      "package": "highlight.js",
+      "version": "11.10.0",
+      "license": "BSD-3-Clause",
+      "lock_path": "node_modules/highlight.js"
+    },
+    {
+      "package": "html-encoding-sniffer",
+      "version": "6.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/html-encoding-sniffer"
+    },
+    {
+      "package": "http-proxy-agent",
+      "version": "7.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/http-proxy-agent"
+    },
+    {
+      "package": "https-proxy-agent",
+      "version": "7.0.6",
+      "license": "MIT",
+      "lock_path": "node_modules/https-proxy-agent"
+    },
+    {
+      "package": "iconv-lite",
+      "version": "0.6.3",
+      "license": "MIT",
+      "lock_path": "node_modules/iconv-lite"
+    },
+    {
+      "package": "ieee754",
+      "version": "1.2.1",
+      "license": "BSD-3-Clause",
+      "lock_path": "node_modules/ieee754"
+    },
+    {
+      "package": "import-fresh",
+      "version": "3.3.1",
+      "license": "MIT",
+      "lock_path": "node_modules/import-fresh"
+    },
+    {
+      "package": "import-meta-resolve",
+      "version": "4.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/import-meta-resolve"
+    },
+    {
+      "package": "internal-slot",
+      "version": "1.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/internal-slot"
+    },
+    {
+      "package": "internmap",
+      "version": "2.0.3",
+      "license": "ISC",
+      "lock_path": "node_modules/internmap"
+    },
+    {
+      "package": "ip-address",
+      "version": "10.7.6",
+      "license": "MIT",
+      "lock_path": "node_modules/ip-address"
+    },
+    {
+      "package": "is-array-buffer",
+      "version": "3.0.5",
+      "license": "MIT",
+      "lock_path": "node_modules/is-array-buffer"
+    },
+    {
+      "package": "is-arrayish",
+      "version": "0.2.1",
+      "license": "MIT",
+      "lock_path": "node_modules/is-arrayish"
+    },
+    {
+      "package": "is-async-function",
+      "version": "2.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/is-async-function"
+    },
+    {
+      "package": "is-bigint",
+      "version": "1.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/is-bigint"
+    },
+    {
+      "package": "is-boolean-object",
+      "version": "1.2.2",
+      "license": "MIT",
+      "lock_path": "node_modules/is-boolean-object"
+    },
+    {
+      "package": "is-callable",
+      "version": "1.2.7",
+      "license": "MIT",
+      "lock_path": "node_modules/is-callable"
+    },
+    {
+      "package": "is-data-view",
+      "version": "1.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/is-data-view"
+    },
+    {
+      "package": "is-date-object",
+      "version": "1.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/is-date-object"
+    },
+    {
+      "package": "is-document.all",
+      "version": "1.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/is-document.all"
+    },
+    {
+      "package": "is-finalizationregistry",
+      "version": "1.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/is-finalizationregistry"
+    },
+    {
+      "package": "is-fullwidth-code-point",
+      "version": "3.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/is-fullwidth-code-point"
+    },
+    {
+      "package": "is-generator-function",
+      "version": "1.1.2",
+      "license": "MIT",
+      "lock_path": "node_modules/is-generator-function"
+    },
+    {
+      "package": "is-map",
+      "version": "2.0.3",
+      "license": "MIT",
+      "lock_path": "node_modules/is-map"
+    },
+    {
+      "package": "is-negative-zero",
+      "version": "2.0.3",
+      "license": "MIT",
+      "lock_path": "node_modules/is-negative-zero"
+    },
+    {
+      "package": "is-number-object",
+      "version": "1.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/is-number-object"
+    },
+    {
+      "package": "is-potential-custom-element-name",
+      "version": "1.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/is-potential-custom-element-name"
+    },
+    {
+      "package": "is-regex",
+      "version": "1.2.1",
+      "license": "MIT",
+      "lock_path": "node_modules/is-regex"
+    },
+    {
+      "package": "is-set",
+      "version": "2.0.3",
+      "license": "MIT",
+      "lock_path": "node_modules/is-set"
+    },
+    {
+      "package": "is-shared-array-buffer",
+      "version": "1.0.4",
+      "license": "MIT",
+      "lock_path": "node_modules/is-shared-array-buffer"
+    },
+    {
+      "package": "is-string",
+      "version": "1.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/is-string"
+    },
+    {
+      "package": "is-symbol",
+      "version": "1.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/is-symbol"
+    },
+    {
+      "package": "is-typed-array",
+      "version": "1.1.15",
+      "license": "MIT",
+      "lock_path": "node_modules/is-typed-array"
+    },
+    {
+      "package": "is-weakmap",
+      "version": "2.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/is-weakmap"
+    },
+    {
+      "package": "is-weakref",
+      "version": "1.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/is-weakref"
+    },
+    {
+      "package": "is-weakset",
+      "version": "2.0.4",
+      "license": "MIT",
+      "lock_path": "node_modules/is-weakset"
+    },
+    {
+      "package": "isarray",
+      "version": "2.0.5",
+      "license": "MIT",
+      "lock_path": "node_modules/isarray"
+    },
+    {
+      "package": "js-tokens",
+      "version": "4.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/js-tokens"
+    },
+    {
+      "package": "js-yaml",
+      "version": "3.15.2",
+      "license": "MIT",
+      "lock_path": "node_modules/js-yaml"
+    },
+    {
+      "package": "jsdom",
+      "version": "27.4.0",
+      "license": "MIT",
+      "lock_path": "node_modules/jsdom"
+    },
+    {
+      "package": "json-parse-even-better-errors",
+      "version": "2.3.1",
+      "license": "MIT",
+      "lock_path": "node_modules/json-parse-even-better-errors"
+    },
+    {
+      "package": "katex",
+      "version": "0.16.47",
+      "license": "MIT",
+      "lock_path": "node_modules/katex"
+    },
+    {
+      "package": "commander",
+      "version": "8.3.0",
+      "license": "MIT",
+      "lock_path": "node_modules/katex/node_modules/commander"
+    },
+    {
+      "package": "khroma",
+      "version": "2.1.0",
+      "license": "MIT (package license file)",
+      "lock_path": "node_modules/khroma"
+    },
+    {
+      "package": "layout-base",
+      "version": "1.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/layout-base"
+    },
+    {
+      "package": "lines-and-columns",
+      "version": "1.2.4",
+      "license": "MIT",
+      "lock_path": "node_modules/lines-and-columns"
+    },
+    {
+      "package": "lodash-es",
+      "version": "4.18.1",
+      "license": "MIT",
+      "lock_path": "node_modules/lodash-es"
+    },
+    {
+      "package": "lru-cache",
+      "version": "11.5.3",
+      "license": "BlueOak-1.0.0",
+      "lock_path": "node_modules/lru-cache"
+    },
+    {
+      "package": "marked",
+      "version": "15.0.12",
+      "license": "MIT",
+      "lock_path": "node_modules/marked"
+    },
+    {
+      "package": "marked-highlight",
+      "version": "2.2.4",
+      "license": "MIT",
+      "lock_path": "node_modules/marked-highlight"
+    },
+    {
+      "package": "math-intrinsics",
+      "version": "1.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/math-intrinsics"
+    },
+    {
+      "package": "mathjax-full",
+      "version": "3.2.2",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/mathjax-full"
+    },
+    {
+      "package": "mdn-data",
+      "version": "2.27.1",
+      "license": "CC0-1.0",
+      "lock_path": "node_modules/mdn-data"
+    },
+    {
+      "package": "mermaid",
+      "version": "11.14.0",
+      "license": "MIT",
+      "lock_path": "node_modules/mermaid"
+    },
+    {
+      "package": "marked",
+      "version": "16.4.2",
+      "license": "MIT",
+      "lock_path": "node_modules/mermaid/node_modules/marked"
+    },
+    {
+      "package": "mhchemparser",
+      "version": "4.2.1",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/mhchemparser"
+    },
+    {
+      "package": "mime-db",
+      "version": "1.52.0",
+      "license": "MIT",
+      "lock_path": "node_modules/mime-db"
+    },
+    {
+      "package": "mime-types",
+      "version": "2.1.35",
+      "license": "MIT",
+      "lock_path": "node_modules/mime-types"
+    },
+    {
+      "package": "mitt",
+      "version": "3.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/mitt"
+    },
+    {
+      "package": "mj-context-menu",
+      "version": "0.6.1",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/mj-context-menu"
+    },
+    {
+      "package": "mkdirp-classic",
+      "version": "0.5.3",
+      "license": "MIT",
+      "lock_path": "node_modules/mkdirp-classic"
+    },
+    {
+      "package": "mp-darkmode",
+      "version": "2.0.0-alpha.4",
+      "license": "MIT",
+      "lock_path": "node_modules/mp-darkmode"
+    },
+    {
+      "package": "ms",
+      "version": "2.1.3",
+      "license": "MIT",
+      "lock_path": "node_modules/ms"
+    },
+    {
+      "package": "netmask",
+      "version": "2.1.2",
+      "license": "MIT",
+      "lock_path": "node_modules/netmask"
+    },
+    {
+      "package": "node-fetch",
+      "version": "2.7.0",
+      "license": "MIT",
+      "lock_path": "node_modules/node-fetch"
+    },
+    {
+      "package": "tr46",
+      "version": "0.0.3",
+      "license": "MIT",
+      "lock_path": "node_modules/node-fetch/node_modules/tr46"
+    },
+    {
+      "package": "webidl-conversions",
+      "version": "3.0.1",
+      "license": "BSD-2-Clause",
+      "lock_path": "node_modules/node-fetch/node_modules/webidl-conversions"
+    },
+    {
+      "package": "whatwg-url",
+      "version": "5.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/node-fetch/node_modules/whatwg-url"
+    },
+    {
+      "package": "nwsapi",
+      "version": "2.2.28",
+      "license": "MIT",
+      "lock_path": "node_modules/nwsapi"
+    },
+    {
+      "package": "object-inspect",
+      "version": "1.14.0",
+      "license": "MIT",
+      "lock_path": "node_modules/object-inspect"
+    },
+    {
+      "package": "object-keys",
+      "version": "1.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/object-keys"
+    },
+    {
+      "package": "object.assign",
+      "version": "4.1.7",
+      "license": "MIT",
+      "lock_path": "node_modules/object.assign"
+    },
+    {
+      "package": "object.hasown",
+      "version": "1.1.5",
+      "license": "MIT",
+      "lock_path": "node_modules/object.hasown"
+    },
+    {
+      "package": "once",
+      "version": "1.4.0",
+      "license": "ISC",
+      "lock_path": "node_modules/once"
+    },
+    {
+      "package": "own-keys",
+      "version": "1.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/own-keys"
+    },
+    {
+      "package": "pac-proxy-agent",
+      "version": "7.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/pac-proxy-agent"
+    },
+    {
+      "package": "pac-resolver",
+      "version": "7.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/pac-resolver"
+    },
+    {
+      "package": "package-manager-detector",
+      "version": "1.9.0",
+      "license": "MIT",
+      "lock_path": "node_modules/package-manager-detector"
+    },
+    {
+      "package": "parent-module",
+      "version": "1.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/parent-module"
+    },
+    {
+      "package": "parse-json",
+      "version": "5.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/parse-json"
+    },
+    {
+      "package": "parse5",
+      "version": "8.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/parse5"
+    },
+    {
+      "package": "entities",
+      "version": "9.0.0",
+      "license": "BSD-2-Clause",
+      "lock_path": "node_modules/parse5/node_modules/entities"
+    },
+    {
+      "package": "path-data-parser",
+      "version": "0.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/path-data-parser"
+    },
+    {
+      "package": "pend",
+      "version": "1.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/pend"
+    },
+    {
+      "package": "picocolors",
+      "version": "1.1.1",
+      "license": "ISC",
+      "lock_path": "node_modules/picocolors"
+    },
+    {
+      "package": "playwright",
+      "version": "1.58.2",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/playwright"
+    },
+    {
+      "package": "playwright-core",
+      "version": "1.58.2",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/playwright-core"
+    },
+    {
+      "package": "pngjs",
+      "version": "7.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/pngjs"
+    },
+    {
+      "package": "points-on-curve",
+      "version": "0.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/points-on-curve"
+    },
+    {
+      "package": "points-on-path",
+      "version": "0.2.1",
+      "license": "MIT",
+      "lock_path": "node_modules/points-on-path"
+    },
+    {
+      "package": "possible-typed-array-names",
+      "version": "1.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/possible-typed-array-names"
+    },
+    {
+      "package": "progress",
+      "version": "2.0.3",
+      "license": "MIT",
+      "lock_path": "node_modules/progress"
+    },
+    {
+      "package": "proxy-agent",
+      "version": "6.3.1",
+      "license": "MIT",
+      "lock_path": "node_modules/proxy-agent"
+    },
+    {
+      "package": "lru-cache",
+      "version": "7.18.3",
+      "license": "ISC",
+      "lock_path": "node_modules/proxy-agent/node_modules/lru-cache"
+    },
+    {
+      "package": "proxy-from-env",
+      "version": "1.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/proxy-from-env"
+    },
+    {
+      "package": "psl",
+      "version": "1.15.0",
+      "license": "MIT",
+      "lock_path": "node_modules/psl"
+    },
+    {
+      "package": "pump",
+      "version": "3.0.4",
+      "license": "MIT",
+      "lock_path": "node_modules/pump"
+    },
+    {
+      "package": "punycode",
+      "version": "2.3.1",
+      "license": "MIT",
+      "lock_path": "node_modules/punycode"
+    },
+    {
+      "package": "puppeteer",
+      "version": "21.11.0",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/puppeteer"
+    },
+    {
+      "package": "puppeteer-core",
+      "version": "21.11.0",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/puppeteer-core"
+    },
+    {
+      "package": "debug",
+      "version": "4.3.4",
+      "license": "MIT",
+      "lock_path": "node_modules/puppeteer-core/node_modules/debug"
+    },
+    {
+      "package": "ms",
+      "version": "2.1.2",
+      "license": "MIT",
+      "lock_path": "node_modules/puppeteer-core/node_modules/ms"
+    },
+    {
+      "package": "ws",
+      "version": "8.16.0",
+      "license": "MIT",
+      "lock_path": "node_modules/puppeteer-core/node_modules/ws"
+    },
+    {
+      "package": "querystringify",
+      "version": "2.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/querystringify"
+    },
+    {
+      "package": "reflect.getprototypeof",
+      "version": "1.0.10",
+      "license": "MIT",
+      "lock_path": "node_modules/reflect.getprototypeof"
+    },
+    {
+      "package": "regexp.prototype.flags",
+      "version": "1.5.4",
+      "license": "MIT",
+      "lock_path": "node_modules/regexp.prototype.flags"
+    },
+    {
+      "package": "require-directory",
+      "version": "2.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/require-directory"
+    },
+    {
+      "package": "require-from-string",
+      "version": "2.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/require-from-string"
+    },
+    {
+      "package": "requires-port",
+      "version": "1.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/requires-port"
+    },
+    {
+      "package": "resolve-from",
+      "version": "4.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/resolve-from"
+    },
+    {
+      "package": "robust-predicates",
+      "version": "3.0.3",
+      "license": "Unlicense",
+      "lock_path": "node_modules/robust-predicates"
+    },
+    {
+      "package": "roughjs",
+      "version": "4.6.6",
+      "license": "MIT",
+      "lock_path": "node_modules/roughjs"
+    },
+    {
+      "package": "rrweb-cssom",
+      "version": "0.7.1",
+      "license": "MIT",
+      "lock_path": "node_modules/rrweb-cssom"
+    },
+    {
+      "package": "rw",
+      "version": "1.3.3",
+      "license": "BSD-3-Clause",
+      "lock_path": "node_modules/rw"
+    },
+    {
+      "package": "safe-array-concat",
+      "version": "1.1.4",
+      "license": "MIT",
+      "lock_path": "node_modules/safe-array-concat"
+    },
+    {
+      "package": "safe-push-apply",
+      "version": "1.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/safe-push-apply"
+    },
+    {
+      "package": "safe-regex-test",
+      "version": "1.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/safe-regex-test"
+    },
+    {
+      "package": "safer-buffer",
+      "version": "2.1.2",
+      "license": "MIT",
+      "lock_path": "node_modules/safer-buffer"
+    },
+    {
+      "package": "saxes",
+      "version": "6.0.0",
+      "license": "ISC",
+      "lock_path": "node_modules/saxes"
+    },
+    {
+      "package": "set-function-length",
+      "version": "1.2.2",
+      "license": "MIT",
+      "lock_path": "node_modules/set-function-length"
+    },
+    {
+      "package": "set-function-name",
+      "version": "2.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/set-function-name"
+    },
+    {
+      "package": "set-proto",
+      "version": "1.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/set-proto"
+    },
+    {
+      "package": "side-channel",
+      "version": "1.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/side-channel"
+    },
+    {
+      "package": "side-channel-list",
+      "version": "1.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/side-channel-list"
+    },
+    {
+      "package": "side-channel-map",
+      "version": "1.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/side-channel-map"
+    },
+    {
+      "package": "side-channel-weakmap",
+      "version": "1.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/side-channel-weakmap"
+    },
+    {
+      "package": "smart-buffer",
+      "version": "4.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/smart-buffer"
+    },
+    {
+      "package": "socks",
+      "version": "2.8.11",
+      "license": "MIT",
+      "lock_path": "node_modules/socks"
+    },
+    {
+      "package": "socks-proxy-agent",
+      "version": "8.0.5",
+      "license": "MIT",
+      "lock_path": "node_modules/socks-proxy-agent"
+    },
+    {
+      "package": "source-map",
+      "version": "0.6.1",
+      "license": "BSD-3-Clause",
+      "lock_path": "node_modules/source-map"
+    },
+    {
+      "package": "source-map-js",
+      "version": "1.2.4",
+      "license": "BSD-3-Clause",
+      "lock_path": "node_modules/source-map-js"
+    },
+    {
+      "package": "speech-rule-engine",
+      "version": "4.1.5",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/speech-rule-engine"
+    },
+    {
+      "package": "commander",
+      "version": "13.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/speech-rule-engine/node_modules/commander"
+    },
+    {
+      "package": "sprintf-js",
+      "version": "1.0.3",
+      "license": "BSD-3-Clause",
+      "lock_path": "node_modules/sprintf-js"
+    },
+    {
+      "package": "stop-iteration-iterator",
+      "version": "1.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/stop-iteration-iterator"
+    },
+    {
+      "package": "streamx",
+      "version": "2.28.1",
+      "license": "MIT",
+      "lock_path": "node_modules/streamx"
+    },
+    {
+      "package": "string-width",
+      "version": "4.2.3",
+      "license": "MIT",
+      "lock_path": "node_modules/string-width"
+    },
+    {
+      "package": "string.prototype.trim",
+      "version": "1.2.11",
+      "license": "MIT",
+      "lock_path": "node_modules/string.prototype.trim"
+    },
+    {
+      "package": "string.prototype.trimend",
+      "version": "1.0.10",
+      "license": "MIT",
+      "lock_path": "node_modules/string.prototype.trimend"
+    },
+    {
+      "package": "string.prototype.trimstart",
+      "version": "1.0.8",
+      "license": "MIT",
+      "lock_path": "node_modules/string.prototype.trimstart"
+    },
+    {
+      "package": "strip-ansi",
+      "version": "6.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/strip-ansi"
+    },
+    {
+      "package": "stylis",
+      "version": "4.4.0",
+      "license": "MIT",
+      "lock_path": "node_modules/stylis"
+    },
+    {
+      "package": "symbol-tree",
+      "version": "3.2.4",
+      "license": "MIT",
+      "lock_path": "node_modules/symbol-tree"
+    },
+    {
+      "package": "tar-fs",
+      "version": "3.0.4",
+      "license": "MIT",
+      "lock_path": "node_modules/tar-fs"
+    },
+    {
+      "package": "tar-stream",
+      "version": "3.3.0",
+      "license": "MIT",
+      "lock_path": "node_modules/tar-stream"
+    },
+    {
+      "package": "teex",
+      "version": "1.0.1",
+      "license": "MIT",
+      "lock_path": "node_modules/teex"
+    },
+    {
+      "package": "text-decoder",
+      "version": "1.2.7",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/text-decoder"
+    },
+    {
+      "package": "through",
+      "version": "2.3.8",
+      "license": "MIT",
+      "lock_path": "node_modules/through"
+    },
+    {
+      "package": "tinyexec",
+      "version": "1.4.0",
+      "license": "MIT",
+      "lock_path": "node_modules/tinyexec"
+    },
+    {
+      "package": "tldts",
+      "version": "7.6.0",
+      "license": "MIT",
+      "lock_path": "node_modules/tldts"
+    },
+    {
+      "package": "tldts-core",
+      "version": "7.6.0",
+      "license": "MIT",
+      "lock_path": "node_modules/tldts-core"
+    },
+    {
+      "package": "tough-cookie",
+      "version": "6.1.0",
+      "license": "BSD-3-Clause",
+      "lock_path": "node_modules/tough-cookie"
+    },
+    {
+      "package": "tr46",
+      "version": "6.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/tr46"
+    },
+    {
+      "package": "ts-dedent",
+      "version": "2.3.0",
+      "license": "MIT",
+      "lock_path": "node_modules/ts-dedent"
+    },
+    {
+      "package": "tslib",
+      "version": "2.9.1",
+      "license": "0BSD",
+      "lock_path": "node_modules/tslib"
+    },
+    {
+      "package": "typed-array-buffer",
+      "version": "1.0.3",
+      "license": "MIT",
+      "lock_path": "node_modules/typed-array-buffer"
+    },
+    {
+      "package": "typed-array-byte-length",
+      "version": "1.0.3",
+      "license": "MIT",
+      "lock_path": "node_modules/typed-array-byte-length"
+    },
+    {
+      "package": "typed-array-byte-offset",
+      "version": "1.0.5",
+      "license": "MIT",
+      "lock_path": "node_modules/typed-array-byte-offset"
+    },
+    {
+      "package": "typed-array-length",
+      "version": "1.0.8",
+      "license": "MIT",
+      "lock_path": "node_modules/typed-array-length"
+    },
+    {
+      "package": "unbox-primitive",
+      "version": "1.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/unbox-primitive"
+    },
+    {
+      "package": "unbzip2-stream",
+      "version": "1.4.3",
+      "license": "MIT",
+      "lock_path": "node_modules/unbzip2-stream"
+    },
+    {
+      "package": "undici-types",
+      "version": "8.9.0",
+      "license": "MIT",
+      "lock_path": "node_modules/undici-types"
+    },
+    {
+      "package": "universalify",
+      "version": "0.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/universalify"
+    },
+    {
+      "package": "url-parse",
+      "version": "1.5.10",
+      "license": "MIT",
+      "lock_path": "node_modules/url-parse"
+    },
+    {
+      "package": "urlpattern-polyfill",
+      "version": "10.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/urlpattern-polyfill"
+    },
+    {
+      "package": "uuid",
+      "version": "11.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/uuid"
+    },
+    {
+      "package": "verify-article-structure",
+      "version": "0.2.30",
+      "license": "MIT",
+      "lock_path": "node_modules/verify-article-structure"
+    },
+    {
+      "package": "@asamuzakjp/css-color",
+      "version": "3.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/verify-article-structure/node_modules/@asamuzakjp/css-color"
+    },
+    {
+      "package": "@csstools/color-helpers",
+      "version": "5.1.0",
+      "license": "MIT-0",
+      "lock_path": "node_modules/verify-article-structure/node_modules/@csstools/color-helpers"
+    },
+    {
+      "package": "@csstools/css-calc",
+      "version": "2.1.4",
+      "license": "MIT",
+      "lock_path": "node_modules/verify-article-structure/node_modules/@csstools/css-calc"
+    },
+    {
+      "package": "@csstools/css-color-parser",
+      "version": "3.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/verify-article-structure/node_modules/@csstools/css-color-parser"
+    },
+    {
+      "package": "@csstools/css-parser-algorithms",
+      "version": "3.0.5",
+      "license": "MIT",
+      "lock_path": "node_modules/verify-article-structure/node_modules/@csstools/css-parser-algorithms"
+    },
+    {
+      "package": "@csstools/css-tokenizer",
+      "version": "3.0.4",
+      "license": "MIT",
+      "lock_path": "node_modules/verify-article-structure/node_modules/@csstools/css-tokenizer"
+    },
+    {
+      "package": "cssstyle",
+      "version": "4.6.0",
+      "license": "MIT",
+      "lock_path": "node_modules/verify-article-structure/node_modules/cssstyle"
+    },
+    {
+      "package": "rrweb-cssom",
+      "version": "0.8.0",
+      "license": "MIT",
+      "lock_path": "node_modules/verify-article-structure/node_modules/cssstyle/node_modules/rrweb-cssom"
+    },
+    {
+      "package": "data-urls",
+      "version": "5.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/verify-article-structure/node_modules/data-urls"
+    },
+    {
+      "package": "html-encoding-sniffer",
+      "version": "4.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/verify-article-structure/node_modules/html-encoding-sniffer"
+    },
+    {
+      "package": "jsdom",
+      "version": "24.1.3",
+      "license": "MIT",
+      "lock_path": "node_modules/verify-article-structure/node_modules/jsdom"
+    },
+    {
+      "package": "lru-cache",
+      "version": "10.4.3",
+      "license": "ISC",
+      "lock_path": "node_modules/verify-article-structure/node_modules/lru-cache"
+    },
+    {
+      "package": "parse5",
+      "version": "7.3.0",
+      "license": "MIT",
+      "lock_path": "node_modules/verify-article-structure/node_modules/parse5"
+    },
+    {
+      "package": "tough-cookie",
+      "version": "4.1.4",
+      "license": "BSD-3-Clause",
+      "lock_path": "node_modules/verify-article-structure/node_modules/tough-cookie"
+    },
+    {
+      "package": "tr46",
+      "version": "5.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/verify-article-structure/node_modules/tr46"
+    },
+    {
+      "package": "webidl-conversions",
+      "version": "7.0.0",
+      "license": "BSD-2-Clause",
+      "lock_path": "node_modules/verify-article-structure/node_modules/webidl-conversions"
+    },
+    {
+      "package": "whatwg-url",
+      "version": "14.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/verify-article-structure/node_modules/whatwg-url"
+    },
+    {
+      "package": "w3c-xmlserializer",
+      "version": "5.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/w3c-xmlserializer"
+    },
+    {
+      "package": "webidl-conversions",
+      "version": "8.0.1",
+      "license": "BSD-2-Clause",
+      "lock_path": "node_modules/webidl-conversions"
+    },
+    {
+      "package": "whatwg-encoding",
+      "version": "3.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/whatwg-encoding"
+    },
+    {
+      "package": "whatwg-mimetype",
+      "version": "4.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/whatwg-mimetype"
+    },
+    {
+      "package": "whatwg-url",
+      "version": "15.1.0",
+      "license": "MIT",
+      "lock_path": "node_modules/whatwg-url"
+    },
+    {
+      "package": "which-boxed-primitive",
+      "version": "1.1.1",
+      "license": "MIT",
+      "lock_path": "node_modules/which-boxed-primitive"
+    },
+    {
+      "package": "which-builtin-type",
+      "version": "1.2.1",
+      "license": "MIT",
+      "lock_path": "node_modules/which-builtin-type"
+    },
+    {
+      "package": "which-collection",
+      "version": "1.0.2",
+      "license": "MIT",
+      "lock_path": "node_modules/which-collection"
+    },
+    {
+      "package": "which-typed-array",
+      "version": "1.1.24",
+      "license": "MIT",
+      "lock_path": "node_modules/which-typed-array"
+    },
+    {
+      "package": "wicked-good-xpath",
+      "version": "1.3.0",
+      "license": "MIT",
+      "lock_path": "node_modules/wicked-good-xpath"
+    },
+    {
+      "package": "wrap-ansi",
+      "version": "7.0.0",
+      "license": "MIT",
+      "lock_path": "node_modules/wrap-ansi"
+    },
+    {
+      "package": "wrappy",
+      "version": "1.0.2",
+      "license": "ISC",
+      "lock_path": "node_modules/wrappy"
+    },
+    {
+      "package": "ws",
+      "version": "8.23.0",
+      "license": "MIT",
+      "lock_path": "node_modules/ws"
+    },
+    {
+      "package": "xml-name-validator",
+      "version": "5.0.0",
+      "license": "Apache-2.0",
+      "lock_path": "node_modules/xml-name-validator"
+    },
+    {
+      "package": "xmlchars",
+      "version": "2.2.0",
+      "license": "MIT",
+      "lock_path": "node_modules/xmlchars"
+    },
+    {
+      "package": "y18n",
+      "version": "5.0.8",
+      "license": "ISC",
+      "lock_path": "node_modules/y18n"
+    },
+    {
+      "package": "yargs",
+      "version": "17.7.2",
+      "license": "MIT",
+      "lock_path": "node_modules/yargs"
+    },
+    {
+      "package": "yargs-parser",
+      "version": "21.1.1",
+      "license": "ISC",
+      "lock_path": "node_modules/yargs-parser"
+    },
+    {
+      "package": "yauzl",
+      "version": "2.10.0",
+      "license": "MIT",
+      "lock_path": "node_modules/yauzl"
+    }
+  ]
+}

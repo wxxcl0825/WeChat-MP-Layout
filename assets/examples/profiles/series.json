@@ -1,0 +1,16 @@
+{
+  "id": "demo-workshop",
+  "kind": "series",
+  "status": "example",
+  "revision": "1",
+  "tokens": {
+    "primaryColor": "#315D55",
+    "surfaceColor": "#EDF4F1"
+  },
+  "lockedTokens": [],
+  "principles": [
+    "演示用工作坊系列：清晰分节、绿灰配色、克制的细线与留白。",
+    "用信息层级区分活动介绍、流程与参与提示；图片随内容选择。"
+  ],
+  "publisher": "demo-publisher"
+}

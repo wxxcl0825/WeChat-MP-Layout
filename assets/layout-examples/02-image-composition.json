@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "namespace": "images",
+  "theme": "blue",
+  "body": [
+    {
+      "use": "heading.number"
+    },
+    {
+      "use": "figure.pair"
+    },
+    {
+      "use": "figure.mosaic"
+    },
+    {
+      "use": "layout.overlap"
+    },
+    {
+      "use": "figure.strip"
+    }
+  ]
+}

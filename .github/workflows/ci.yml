@@ -1,0 +1,39 @@
+name: Verify skill
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - run: npm test
+      - run: npm run test:layout
+      - run: npm run test:catalog
+      - run: npm run test:release
+      - name: Render and verify mobile preview
+        run: |
+          python3 scripts/wechat.py render assets/examples/article.md --out output/ci/article.html --brand assets/examples/profiles/publisher.json --series assets/examples/profiles/series.json
+          python3 scripts/wechat.py preview output/ci/article.preview.html --out output/ci/preview --widths 320,390,430 --strict
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: preview
+          path: output/ci/
+          if-no-files-found: ignore

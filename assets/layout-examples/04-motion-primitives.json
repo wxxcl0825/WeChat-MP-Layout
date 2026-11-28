@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "namespace": "motion",
+  "theme": "orange",
+  "body": [
+    {
+      "use": "motion.reveal"
+    },
+    {
+      "use": "motion.path"
+    },
+    {
+      "use": "motion.stagger"
+    },
+    {
+      "use": "motion.pulse"
+    }
+  ]
+}

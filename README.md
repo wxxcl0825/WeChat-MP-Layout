@@ -1,0 +1,85 @@
+# WeChat MP Layout
+
+把正文和图片交给 Agent，得到一篇可编辑、可预览、可继续修改的微信公众号图文。
+
+适合已有文章想完成排版的作者，也适合需要延续账号风格的编辑。你可以从现有构图开始，组合标题、图集和卡片，再用手机预览逐步调整。
+
+![版式概览](assets/style-studies/previews/overview.png)
+
+## 先看看效果
+
+- [100 个主题方向](assets/theme-studies/index.html)：按题材、色系与气质筛选。
+- [24 组构图风格](assets/style-studies/index.html)：查看完整正文、源码与三种手机宽度。
+- [28 种标题装饰](assets/decoration-studies/index.html)：比较长短标题和章节标题。
+
+克隆仓库后可直接打开画廊，也可运行 `python3 scripts/serve_gallery.py`，访问终端给出的地址。
+
+## 开始使用
+
+需要 Python 3.10+、Node.js 24+，以及支持 Agent Skills 的工具。
+
+```sh
+git clone --recurse-submodules https://github.com/wxxcl0825/WeChat-MP-Layout.git wechat-mp-layout
+cd wechat-mp-layout
+npm ci --ignore-scripts
+npx playwright install chromium
+```
+
+已有检出可运行 `git submodule update --init --recursive` 初始化第三方源码。
+
+让 Agent 读取根目录的 [SKILL.md](SKILL.md)，然后把文章与图片放进 `workspace/articles/`。也可以将仓库安装到所用工具的技能目录，以 `wechat-mp-layout` 命名。
+
+你可以这样提出任务：
+
+> 使用 wechat-mp-layout，把这篇正文和图片排成公众号图文。保留确认过的文字，选择适合内容的风格，给我完整手机预览和清晰分段图。
+
+> 延续这个系列的色彩与标题风格。调整第二节的图片排列，保持其余内容不变。
+
+想先试一次渲染：
+
+```sh
+python3 scripts/wechat.py render assets/examples/article.md --out output/demo/article.html
+python3 scripts/wechat.py preview output/demo/article.preview.html --out output/demo/preview --widths 320,390,430 --strict
+```
+
+输出包括正文 HTML、预览页面、图片包和检查报告。HTML 中的文字可以继续编辑，源稿可用于重新生成。
+
+## 从初稿到交付
+
+Agent 会先梳理内容与图片，再设计版式、生成预览并审核。你可以针对字级、装饰、配色或某个模块提出反馈；修改后同时复查全篇协调性。
+
+交付包含源稿、正文、素材及手机预览。需要跨编辑器复制时，可按所选图床准备在线图片；导入公众号后检查图片转存、交互和手机显示。详细步骤见[审核与交付](references/review.md)。
+
+## 按自己的习惯配置
+
+[排版规则](references/rules.md)提供正文、标题、间距和审核项的默认配置。账号与系列的色彩、图像和语气放在[品牌档案](references/brand-profiles.md)中。每篇文章还能按内容调整构图。
+
+想把一次满意的排版变成下次可用的方案，按[方案沉淀与扩展](references/extending.md)保存内容槽、设计关系、源码和预览。新增方案与现有风格使用相同的检索与审核流程。
+
+## 项目导航
+
+| 位置 | 用途 |
+| --- | --- |
+| [SKILL.md](SKILL.md) | Agent 的工作入口 |
+| [references/](references/index.md) | 设计、操作、审核与扩展说明 |
+| `scripts/` | 渲染、检索、预览和检查工具 |
+| `assets/` | 通用案例、源码与截图 |
+| `vendor/` | 选用的上游文件与许可证 |
+| `tests/` | 渲染与案例回归检查 |
+| `workspace/` | 本地稿件、品牌、原图与交付；由 Git 忽略 |
+| `output/` | 临时开发输出；由 Git 忽略 |
+
+[工作区约定](references/workspace.md)说明如何整理文章、原始资料和交付版本；[工具说明](references/tools.md)列出完整命令。
+
+## 参与完善
+
+```sh
+npm test
+npm run test:layout
+npm run test:catalog
+npm run test:release
+```
+
+修改版式时同步源码、渲染结果和截图，并记录实际审核结果。提交前检查新增素材的来源、许可和通用性。发布打包与历史检查见[维护说明](references/maintenance.md)。
+
+本项目原创代码与文档采用 [AGPL-3.0-or-later](LICENSE)。Wenyan、微信文章结构检查器及选用组件的版本、用途与许可证列在 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)；`vendor/gzh-design/` 保留 AGPL-3.0-or-later 许可。

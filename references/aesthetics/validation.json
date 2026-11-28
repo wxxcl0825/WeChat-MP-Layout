@@ -1,0 +1,839 @@
+{
+  "date": "2026-11-26",
+  "scope": "24 independent layout studies with refined hero and section headings",
+  "automated_checks": {
+    "integration_tests": {
+      "command": "npm test",
+      "passed": 12,
+      "failed": 0
+    },
+    "layout_tests": {
+      "command": "npm run test:layout",
+      "passed": 22,
+      "failed": 0
+    },
+    "regular_previews": {
+      "styles": 24,
+      "widths": [
+        320,
+        390,
+        430
+      ],
+      "views_passed": 72,
+      "all_decorative_png_conversions_preserve_text": true
+    },
+    "long_content_previews": {
+      "styles": 24,
+      "widths": [
+        320
+      ],
+      "views_passed": 24
+    },
+    "skill_schema": "passed"
+  },
+  "visual_review": {
+    "full_layouts": "All 24 at 390px reviewed in four full-layout contact sheets; selected detail views reviewed at full resolution.",
+    "long_content_detail_views": [
+      "botanical-observation",
+      "neo-brutalist",
+      "art-deco-invitation",
+      "literary-vertical"
+    ],
+    "corrections": [
+      "Separate hero and section hierarchy; introduce source-backed outline/solid relationships, offsets, fine-line joins and attached markers.",
+      "Restore contrast for kinetic section numbers.",
+      "Keep blueprint and ribbon two-digit numbers on one line.",
+      "Retain direction-specific structure for long or unbroken titles.",
+      "Move botanical ornament below long heading to release full title width.",
+      "Move deco flanks under long section headings to avoid a narrow center column.",
+      "Widen literary long-heading fallback while retaining a slim vertical marker."
+    ],
+    "automatic_aesthetic_score": null
+  },
+  "styles": [
+    {
+      "id": "botanical-observation",
+      "source_html": "../../assets/style-studies/botanical-observation.html",
+      "source_sha256": "f0517981eac7b47e8ecbe21612e644ab07692086f36f724b507a68fbe3b67691",
+      "render_sha256": "a2a0861c7eb2d5265f70b59462c1967d51ad685bddd6da184e36f1125d4fd34b",
+      "preview_390_sha256": "4e5f653f5d737a2f04558b96d54204506530af63ed20dce6ae070414a6f28fc1",
+      "regular": {
+        "id": "botanical-observation",
+        "name": "植物观察",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          784,
+          756,
+          693
+        ],
+        "text_preserved": true,
+        "decorations": 3
+      },
+      "long_content": {
+        "id": "botanical-observation",
+        "passed": true,
+        "height": 1490
+      },
+      "render_html": "../../assets/style-studies/rendered/botanical-observation/article.html",
+      "preview_390": "../../assets/style-studies/rendered/botanical-observation/preview-390.png"
+    },
+    {
+      "id": "kinetic-workshop",
+      "source_html": "../../assets/style-studies/kinetic-workshop.html",
+      "source_sha256": "62d624f070b634cd6a509ba0bc72a3200beb02b8dba231709137ccbe761d25e3",
+      "render_sha256": "de3bdac71c42b70db07cc817f6cc36f3951337a6a9df97e0f2995aba1761931c",
+      "preview_390_sha256": "884219c72070eff49be19d73eb7c7a3d24517008dac5a3dc14b1dbbc089b5c82",
+      "regular": {
+        "id": "kinetic-workshop",
+        "name": "手绘共创",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          881,
+          871,
+          818
+        ],
+        "text_preserved": true,
+        "decorations": 1
+      },
+      "long_content": {
+        "id": "kinetic-workshop",
+        "passed": true,
+        "height": 1697
+      },
+      "render_html": "../../assets/style-studies/rendered/kinetic-workshop/article.html",
+      "preview_390": "../../assets/style-studies/rendered/kinetic-workshop/preview-390.png"
+    },
+    {
+      "id": "precision-research",
+      "source_html": "../../assets/style-studies/precision-research.html",
+      "source_sha256": "b745369d34d55f56b260438bd30d82f7b4059ab967918f9a231a89b21abe94cc",
+      "render_sha256": "008a8ee6bc2f0240791067c1f57dc076d57355c492375e84efa0d516e9e23ce3",
+      "preview_390_sha256": "0959935fc08ee133c1efe1c08b4fd28ed84db847e8c3e3c3dac789d6a3ab39ba",
+      "regular": {
+        "id": "precision-research",
+        "name": "精密编排",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          1030,
+          1026,
+          1027
+        ],
+        "text_preserved": true,
+        "decorations": 2
+      },
+      "long_content": {
+        "id": "precision-research",
+        "passed": true,
+        "height": 1771
+      },
+      "render_html": "../../assets/style-studies/rendered/precision-research/article.html",
+      "preview_390": "../../assets/style-studies/rendered/precision-research/preview-390.png",
+      "compatibility_revision": {
+        "date": "2026-11-26",
+        "change": "Sized block fold replaces empty inline triangle; original colors and silhouette retained",
+        "browser_widths": [
+          320,
+          390,
+          430
+        ],
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "swiss-signal",
+      "source_html": "../../assets/style-studies/swiss-signal.html",
+      "source_sha256": "3dd8bb1287444037a7144fc03c24bcdb5c7c5e64f1d0b4b0f9b7370d688f8477",
+      "render_sha256": "7311a63f224316ec9f7abd1073e63ed4f357e81e5b8fbeec5f0cf6cfb9a6bff9",
+      "preview_390_sha256": "c9485d16067a6d68453e487399ab6f00cd14a3aeb1dcdeab4708265540cd2602",
+      "regular": {
+        "id": "swiss-signal",
+        "name": "瑞士式信号",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          884,
+          805,
+          777
+        ],
+        "text_preserved": true,
+        "decorations": 0
+      },
+      "long_content": {
+        "id": "swiss-signal",
+        "passed": true,
+        "height": 1634
+      },
+      "render_html": "../../assets/style-studies/rendered/swiss-signal/article.html",
+      "preview_390": "../../assets/style-studies/rendered/swiss-signal/preview-390.png"
+    },
+    {
+      "id": "literary-vertical",
+      "source_html": "../../assets/style-studies/literary-vertical.html",
+      "source_sha256": "e6eb1640cb0a9f8d3a294ed50492fed99411b560e2aa83b57e94d4c5f551cd6b",
+      "render_sha256": "f7b523a41b36b16964d3a9849c73afc35c04ff37aa48690457f46a27434472df",
+      "preview_390_sha256": "0cb895f96d5422c2061c343af3c6601000d0365f6422ec62418dde026ca57ddd",
+      "regular": {
+        "id": "literary-vertical",
+        "name": "竖排书页",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          772,
+          744,
+          681
+        ],
+        "text_preserved": true,
+        "decorations": 0
+      },
+      "long_content": {
+        "id": "literary-vertical",
+        "passed": true,
+        "height": 1591
+      },
+      "render_html": "../../assets/style-studies/rendered/literary-vertical/article.html",
+      "preview_390": "../../assets/style-studies/rendered/literary-vertical/preview-390.png"
+    },
+    {
+      "id": "ink-landscape",
+      "source_html": "../../assets/style-studies/ink-landscape.html",
+      "source_sha256": "ab09d64c313a8c4335ef13f01b9fca18ce73f18066853c675ff1bd43ce2bb812",
+      "render_sha256": "bd9136d9d08301fd7b13f73d465b28e20bbaed7eef17b988c17907f2770ea30f",
+      "preview_390_sha256": "1ed4aef779eb644f0bf203537c466cc2ef9300c69e6b632762a4506b9ec0fc30",
+      "regular": {
+        "id": "ink-landscape",
+        "name": "水墨远山",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          975,
+          963,
+          925
+        ],
+        "text_preserved": true,
+        "decorations": 3
+      },
+      "long_content": {
+        "id": "ink-landscape",
+        "passed": true,
+        "height": 1773
+      },
+      "render_html": "../../assets/style-studies/rendered/ink-landscape/article.html",
+      "preview_390": "../../assets/style-studies/rendered/ink-landscape/preview-390.png"
+    },
+    {
+      "id": "art-deco-invitation",
+      "source_html": "../../assets/style-studies/art-deco-invitation.html",
+      "source_sha256": "91d5101e07021c3a2394b673eac0a0ae443a207be19e657aaa3bfbc09e796cf6",
+      "render_sha256": "82b7d3c9fcec1c5159f5d69d3b9c23303ebc00ed8042a9bff785355647d4317f",
+      "preview_390_sha256": "195611016e924ae2212a48de470c367115c6957caa77e1f6507c93d72824c01c",
+      "regular": {
+        "id": "art-deco-invitation",
+        "name": "几何金线",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          990,
+          973,
+          931
+        ],
+        "text_preserved": true,
+        "decorations": 1
+      },
+      "long_content": {
+        "id": "art-deco-invitation",
+        "passed": true,
+        "height": 1740
+      },
+      "render_html": "../../assets/style-studies/rendered/art-deco-invitation/article.html",
+      "preview_390": "../../assets/style-studies/rendered/art-deco-invitation/preview-390.png"
+    },
+    {
+      "id": "neo-brutalist",
+      "source_html": "../../assets/style-studies/neo-brutalist.html",
+      "source_sha256": "9f4707e280cdafdfde4e9830773f98aee3135195548570bf2670dfa42da8d67b",
+      "render_sha256": "64ecaebe6b1ba0ff000bfa7f1d2b21586b0c607f3a9cfc7ef410650c0cd901d9",
+      "preview_390_sha256": "7cc30223ade1f3c2c37e506053c238bd6422e94f6a2d754e23ba34781633f895",
+      "regular": {
+        "id": "neo-brutalist",
+        "name": "粗线行动",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          864,
+          809,
+          781
+        ],
+        "text_preserved": true,
+        "decorations": 0
+      },
+      "long_content": {
+        "id": "neo-brutalist",
+        "passed": true,
+        "height": 1637
+      },
+      "render_html": "../../assets/style-studies/rendered/neo-brutalist/article.html",
+      "preview_390": "../../assets/style-studies/rendered/neo-brutalist/preview-390.png"
+    },
+    {
+      "id": "risograph-poster",
+      "source_html": "../../assets/style-studies/risograph-poster.html",
+      "source_sha256": "b256ecef912a5457ae6b13fd6e8dd2bcf215b32225b3172bc2dc6b921fe250e8",
+      "render_sha256": "133a246cdf5c98c2c6f4b8b8e941f5fbe1f9dc8b65d6fe2b6403d9e4919a4c39",
+      "preview_390_sha256": "7d5351ce0646a56805afc27014267d04adfaf25e998ecc0bda9551db05907adb",
+      "regular": {
+        "id": "risograph-poster",
+        "name": "双色套印",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          939,
+          892,
+          889
+        ],
+        "text_preserved": true,
+        "decorations": 1
+      },
+      "long_content": {
+        "id": "risograph-poster",
+        "passed": true,
+        "height": 1619
+      },
+      "render_html": "../../assets/style-studies/rendered/risograph-poster/article.html",
+      "preview_390": "../../assets/style-studies/rendered/risograph-poster/preview-390.png"
+    },
+    {
+      "id": "archive-folder",
+      "source_html": "../../assets/style-studies/archive-folder.html",
+      "source_sha256": "c6b9fa6cefa59139e9fb8637ea3e493825fb2a11289bfd4153b57447e450c378",
+      "render_sha256": "a65cdd17d1bb0f8d2a7f0bb23e2d9900f6d9e9e7bdd96f2514002108189ac5a8",
+      "preview_390_sha256": "b3f0547b7d7b6963cb189990bfa7bef8b0e66e2257a3fa9ac5ac3666f906185f",
+      "regular": {
+        "id": "archive-folder",
+        "name": "档案索引",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          956,
+          901,
+          873
+        ],
+        "text_preserved": true,
+        "decorations": 0
+      },
+      "long_content": {
+        "id": "archive-folder",
+        "passed": true,
+        "height": 1642
+      },
+      "render_html": "../../assets/style-studies/rendered/archive-folder/article.html",
+      "preview_390": "../../assets/style-studies/rendered/archive-folder/preview-390.png"
+    },
+    {
+      "id": "correspondence",
+      "source_html": "../../assets/style-studies/correspondence.html",
+      "source_sha256": "8f5cc76e382f8af9b52480267b931409e4d4bb035619eb3160c840016b105b80",
+      "render_sha256": "dc86c923aee39e57a3e58de12da2d1ac4463aa5ee56218c8bbda17e568afbefc",
+      "preview_390_sha256": "8fdf646de4a50ff961ae57ab822340d80d679efc089dcb048357d2ba128e8df9",
+      "regular": {
+        "id": "correspondence",
+        "name": "来信纸页",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          866,
+          776,
+          748
+        ],
+        "text_preserved": true,
+        "decorations": 0
+      },
+      "long_content": {
+        "id": "correspondence",
+        "passed": true,
+        "height": 1487
+      },
+      "render_html": "../../assets/style-studies/rendered/correspondence/article.html",
+      "preview_390": "../../assets/style-studies/rendered/correspondence/preview-390.png"
+    },
+    {
+      "id": "film-contact-sheet",
+      "source_html": "../../assets/style-studies/film-contact-sheet.html",
+      "source_sha256": "9bcf2b187d21e3d94e76b42cb3e78729ab18b091485f15cc9ee2941c3296865a",
+      "render_sha256": "a9bab6ebf534e110d3d66d7cf0ed2d57385ac4ccd32ab8dfa7ef5081b9c89838",
+      "preview_390_sha256": "a0dba3e20984b0b047b889b3a544405725d9d4c385b1a7d0c876b314e7a01a35",
+      "regular": {
+        "id": "film-contact-sheet",
+        "name": "胶片叙事",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          992,
+          1009,
+          942
+        ],
+        "text_preserved": true,
+        "decorations": 1
+      },
+      "long_content": {
+        "id": "film-contact-sheet",
+        "passed": true,
+        "height": 1722
+      },
+      "render_html": "../../assets/style-studies/rendered/film-contact-sheet/article.html",
+      "preview_390": "../../assets/style-studies/rendered/film-contact-sheet/preview-390.png"
+    },
+    {
+      "id": "museum-label",
+      "source_html": "../../assets/style-studies/museum-label.html",
+      "source_sha256": "5ed5efb3afdcd5a727bbe368086fe63dbe83208523f2c81c3c443e22c8571f74",
+      "render_sha256": "a0ae1f7b6e06d2c54d9335a7a31bfc0273d1b7fda4421921f5e97d4d1b681ade",
+      "preview_390_sha256": "a39f4ba3ea95f6272e98cebb3de9004459ffcc52b8585cd651feb333fb284333",
+      "regular": {
+        "id": "museum-label",
+        "name": "展签留白",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          1002,
+          1017,
+          1014
+        ],
+        "text_preserved": true,
+        "decorations": 1
+      },
+      "long_content": {
+        "id": "museum-label",
+        "passed": true,
+        "height": 1757
+      },
+      "render_html": "../../assets/style-studies/rendered/museum-label/article.html",
+      "preview_390": "../../assets/style-studies/rendered/museum-label/preview-390.png"
+    },
+    {
+      "id": "blueprint-field",
+      "source_html": "../../assets/style-studies/blueprint-field.html",
+      "source_sha256": "9cb5114aa3ebefb5efdb75d9bfb27a31dc55f536274f94f0d6743e98997ddaf4",
+      "render_sha256": "c09ffa3e7be04beb1c0e6cdbfa41063b46191adbd62b28fdf36818a2736a20f7",
+      "preview_390_sha256": "37081d234f1cf62d0dcfe6b7195edd4b894d375b5b68cb503987e41caa84e453",
+      "regular": {
+        "id": "blueprint-field",
+        "name": "蓝图手册",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          1056,
+          1050,
+          1050
+        ],
+        "text_preserved": true,
+        "decorations": 1
+      },
+      "long_content": {
+        "id": "blueprint-field",
+        "passed": true,
+        "height": 1757
+      },
+      "render_html": "../../assets/style-studies/rendered/blueprint-field/article.html",
+      "preview_390": "../../assets/style-studies/rendered/blueprint-field/preview-390.png"
+    },
+    {
+      "id": "chromatic-ribbon",
+      "source_html": "../../assets/style-studies/chromatic-ribbon.html",
+      "source_sha256": "f6d15535d977b71570898411252b381f2d5dd206437c55448eca42fa4c09f0a5",
+      "render_sha256": "39b0655ee3cd981fa69d1a0506ca65e5da0d2d2b9a179b095c738f45580ec49a",
+      "preview_390_sha256": "b1ee473a7f64dd3b058c4ec74cf725046a5936ed156fc92294ca4e2d60b6f432",
+      "regular": {
+        "id": "chromatic-ribbon",
+        "name": "色带光谱",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          1001,
+          989,
+          951
+        ],
+        "text_preserved": true,
+        "decorations": 1
+      },
+      "long_content": {
+        "id": "chromatic-ribbon",
+        "passed": true,
+        "height": 1728
+      },
+      "render_html": "../../assets/style-studies/rendered/chromatic-ribbon/article.html",
+      "preview_390": "../../assets/style-studies/rendered/chromatic-ribbon/preview-390.png"
+    },
+    {
+      "id": "pop-checkerboard",
+      "source_html": "../../assets/style-studies/pop-checkerboard.html",
+      "source_sha256": "6f064153ef1c7cfd20300fda14901a72d0dc90e5350383c2b3504766189d73a7",
+      "render_sha256": "3a3a883c3a31281c5e768885770290df542675bc7654d27d07810dca4c310b95",
+      "preview_390_sha256": "4b98d4873c23d013d5684ab40070bace76acede3edf4951acac46363155c64b7",
+      "regular": {
+        "id": "pop-checkerboard",
+        "name": "棋盘波普",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          917,
+          918,
+          872
+        ],
+        "text_preserved": true,
+        "decorations": 2
+      },
+      "long_content": {
+        "id": "pop-checkerboard",
+        "passed": true,
+        "height": 1683
+      },
+      "render_html": "../../assets/style-studies/rendered/pop-checkerboard/article.html",
+      "preview_390": "../../assets/style-studies/rendered/pop-checkerboard/preview-390.png"
+    },
+    {
+      "id": "coastal-atlas",
+      "source_html": "../../assets/style-studies/coastal-atlas.html",
+      "source_sha256": "7885e377c7b64c88b7292eba47b70a3e85f3ed6442bbf4bc46ce9d386f0e4e33",
+      "render_sha256": "26097555cf7b1e7c9ac17ad45a39e0cefe9569f1ce097923409fd2dc0d2df348",
+      "preview_390_sha256": "34bb1e590d7d8e8fff4aa4b582f72d9041d98eb6121ce8d5e733da0aeb1c212d",
+      "regular": {
+        "id": "coastal-atlas",
+        "name": "海岸图谱",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          981,
+          972,
+          936
+        ],
+        "text_preserved": true,
+        "decorations": 4
+      },
+      "long_content": {
+        "id": "coastal-atlas",
+        "passed": true,
+        "height": 1684
+      },
+      "render_html": "../../assets/style-studies/rendered/coastal-atlas/article.html",
+      "preview_390": "../../assets/style-studies/rendered/coastal-atlas/preview-390.png"
+    },
+    {
+      "id": "earth-cut-paper",
+      "source_html": "../../assets/style-studies/earth-cut-paper.html",
+      "source_sha256": "433fe1e130e7e5b866ebbefc9597a84856bd7be79ff10c0be903383a9703e15c",
+      "render_sha256": "4e2c7b6f5b30593504b70840e7ff6b1bb526eb1b67d230f58e771436f3022179",
+      "preview_390_sha256": "7c76ab5e16ad101a19f21ac722cad104282abd12be31b87af968b8df6fe3d6bf",
+      "regular": {
+        "id": "earth-cut-paper",
+        "name": "大地剪纸",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          970,
+          958,
+          920
+        ],
+        "text_preserved": true,
+        "decorations": 1
+      },
+      "long_content": {
+        "id": "earth-cut-paper",
+        "passed": true,
+        "height": 1739
+      },
+      "render_html": "../../assets/style-studies/rendered/earth-cut-paper/article.html",
+      "preview_390": "../../assets/style-studies/rendered/earth-cut-paper/preview-390.png"
+    },
+    {
+      "id": "monospaced-log",
+      "source_html": "../../assets/style-studies/monospaced-log.html",
+      "source_sha256": "19accdae7298402ca670d5658e37fe1bcf608cc2e19cc4b4a66a80be1f882ed9",
+      "render_sha256": "11c41d0f3db00ec087bf5960e1dda83d4d168d6db0ccc83a88fe167fbd37ba12",
+      "preview_390_sha256": "1cdba6773194b2f2acdaf003637681bf2960af6f1f9c8392827b577b44c3c135",
+      "regular": {
+        "id": "monospaced-log",
+        "name": "等宽日志",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          830,
+          741,
+          713
+        ],
+        "text_preserved": true,
+        "decorations": 0
+      },
+      "long_content": {
+        "id": "monospaced-log",
+        "passed": true,
+        "height": 1510
+      },
+      "render_html": "../../assets/style-studies/rendered/monospaced-log/article.html",
+      "preview_390": "../../assets/style-studies/rendered/monospaced-log/preview-390.png"
+    },
+    {
+      "id": "conversation-notes",
+      "source_html": "../../assets/style-studies/conversation-notes.html",
+      "source_sha256": "ae6762b86da096f1dc2a86e8cb01f715e2bb0c0e3e157b651ae44c40c8215b4e",
+      "render_sha256": "8df80b1e8cbe894acba169398c58e2b7cf840504bcda1a6ff96f4291cf7aa135",
+      "preview_390_sha256": "373d21c746931a09ab31a7d0bb9aa3025cf16fe655ce00c06336f068549b0aa4",
+      "regular": {
+        "id": "conversation-notes",
+        "name": "对话手记",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          986,
+          903,
+          840
+        ],
+        "text_preserved": true,
+        "decorations": 0
+      },
+      "long_content": {
+        "id": "conversation-notes",
+        "passed": true,
+        "height": 1818
+      },
+      "render_html": "../../assets/style-studies/rendered/conversation-notes/article.html",
+      "preview_390": "../../assets/style-studies/rendered/conversation-notes/preview-390.png"
+    },
+    {
+      "id": "pleated-paper",
+      "source_html": "../../assets/style-studies/pleated-paper.html",
+      "source_sha256": "149508502bd2f2893d2e60820570a8e5199e30a973f38f46ea98bbc3aa40950f",
+      "render_sha256": "e4420fa861fc175ff4d5a74dc201251a160322a4a769e0d20ad31d3844afb7b4",
+      "preview_390_sha256": "7aae10b85cc29f5fee25b1d37dcdd31e0421dab2b3b20893c25a2e442948ae31",
+      "regular": {
+        "id": "pleated-paper",
+        "name": "折页纸面",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          875,
+          847,
+          785
+        ],
+        "text_preserved": true,
+        "decorations": 0
+      },
+      "long_content": {
+        "id": "pleated-paper",
+        "passed": true,
+        "height": 1610
+      },
+      "render_html": "../../assets/style-studies/rendered/pleated-paper/article.html",
+      "preview_390": "../../assets/style-studies/rendered/pleated-paper/preview-390.png"
+    },
+    {
+      "id": "night-observatory",
+      "source_html": "../../assets/style-studies/night-observatory.html",
+      "source_sha256": "ac95672294cb46db211aabea70abfba69a39ae497b022c45ee4e6879abf98557",
+      "render_sha256": "1f7fbad223fa54379fa34aaa9c7f5972facacef398e5eabb4951fe63e3c51052",
+      "preview_390_sha256": "7c00ced1e6d5237c1cce7b18964f850c6766635963f58a2b1808fecc6f3bfaf7",
+      "regular": {
+        "id": "night-observatory",
+        "name": "夜间观测",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          945,
+          925,
+          922
+        ],
+        "text_preserved": true,
+        "decorations": 1
+      },
+      "long_content": {
+        "id": "night-observatory",
+        "passed": true,
+        "height": 1662
+      },
+      "render_html": "../../assets/style-studies/rendered/night-observatory/article.html",
+      "preview_390": "../../assets/style-studies/rendered/night-observatory/preview-390.png"
+    },
+    {
+      "id": "architectural-grid",
+      "source_html": "../../assets/style-studies/architectural-grid.html",
+      "source_sha256": "58512ddd38f969af67f2a9c98492b9169a5f9ac4e5864ea8342a953555256def",
+      "render_sha256": "c4a6d595c5c1e3bd8be47b2492e7451730e2944d65851fa0c094a4fbfdbaf49b",
+      "preview_390_sha256": "e0e26e7eab9ca732a3381dfb4160c27d930cc34c1c6b58141b1aa1ab01928856",
+      "regular": {
+        "id": "architectural-grid",
+        "name": "建筑线序",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          920,
+          908,
+          905
+        ],
+        "text_preserved": true,
+        "decorations": 1
+      },
+      "long_content": {
+        "id": "architectural-grid",
+        "passed": true,
+        "height": 1575
+      },
+      "render_html": "../../assets/style-studies/rendered/architectural-grid/article.html",
+      "preview_390": "../../assets/style-studies/rendered/architectural-grid/preview-390.png"
+    },
+    {
+      "id": "playful-mobile",
+      "source_html": "../../assets/style-studies/playful-mobile.html",
+      "source_sha256": "92cf07bf060cb9a13db49ec8de67da6accb47aa8f3f9f10264828f8f33054510",
+      "render_sha256": "8289400d607885adb1d62355e1dc433f1e8f54e0a157b2e9ba22c8438c81688a",
+      "preview_390_sha256": "73c0140722ea4a69019f664e032bbf567bd938fee5faa842f780586887493282",
+      "regular": {
+        "id": "playful-mobile",
+        "name": "悬挂几何",
+        "passed": true,
+        "widths": [
+          320,
+          390,
+          430
+        ],
+        "heights": [
+          962,
+          915,
+          911
+        ],
+        "text_preserved": true,
+        "decorations": 1
+      },
+      "long_content": {
+        "id": "playful-mobile",
+        "passed": true,
+        "height": 1616
+      },
+      "render_html": "../../assets/style-studies/rendered/playful-mobile/article.html",
+      "preview_390": "../../assets/style-studies/rendered/playful-mobile/preview-390.png"
+    }
+  ],
+  "user_approved": false,
+  "wechat_verified": false,
+  "limitations": [
+    "Browser rendering is not WeChat client acceptance.",
+    "Font outlines, text shadows, transforms and flex require target-editor verification.",
+    "Abstract artwork does not substitute for actual photography or detailed commissioned illustration.",
+    "These are editable starting points; real content still requires art direction and visual revision.",
+    "Local resource packages are research deliverables, not hosted images for cross-editor article delivery."
+  ],
+  "long_content_fixture": "long-content.json",
+  "repository_integration": {
+    "date": "2026-11-26",
+    "scope": "Portable repository packaging of the existing verified studies; no new WeChat acceptance claimed.",
+    "cases": 24,
+    "full_screenshots": 72,
+    "integration_tests_passed": 14,
+    "layout_tests_passed": 22,
+    "gallery_widths_checked": [
+      390,
+      1280
+    ],
+    "checks": [
+      "Source generation matches all 24 stored editable sources.",
+      "Source, rendered body and 390px image hashes match original validation.",
+      "All article image references resolve within their case package.",
+      "Flattened articles and preview pages preserve source prose.",
+      "Gallery links and generated indexes resolve within the repository."
+    ],
+    "wechat_verified": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "namespace": "integration_demo",
+  "theme": "editorial",
+  "pagePadding": 18,
+  "blockGap": 28,
+  "body": [
+    { "use": "heading.number", "params": { "number": "01", "title": "从想法到一次小实验", "subtitle": "构造库 × 系列品牌 · 演示" } },
+    { "use": "card.outline", "params": { "body": "LayoutCheck · 37.5%。这是一份虚构样稿，用于验证已有构造库接入统一入口，并使用同一套账号和系列品牌参数。" } },
+    { "use": "card.quote", "params": { "body": "先把问题说明白，再选择工具。", "caption": "演示用引文" } },
+    { "use": "heading.number", "params": { "number": "02", "title": "让内容决定组合", "subtitle": "结构复用，内容与版式仍可修改" } },
+    { "use": "card.outline", "params": { "body": "同一系列保留一致的视觉语言，根据每次活动的信息密度和图片特点，重新安排标题、信息卡和段落节奏。此样例不代表正式品牌定稿。" } }
+  ]
+}

@@ -1,0 +1,782 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-27",
+  "scope": "100 theme studies and 28 decoration exercises",
+  "theme_count": 100,
+  "categories": {
+    "节气": 24,
+    "节日": 20,
+    "事件": 12,
+    "季节": 8,
+    "物象": 20,
+    "颜色": 16
+  },
+  "browser_checks": {
+    "theme_cases": 100,
+    "widths": [
+      320,
+      390,
+      430
+    ],
+    "theme_screenshots": 300,
+    "passed": true,
+    "lab_pages": 4,
+    "lab_screenshots": 12,
+    "lab_forms_per_treatment": [
+      "short_title",
+      "long_title",
+      "section_title"
+    ],
+    "lab_passed": true
+  },
+  "visual_review": {
+    "reviewer": "agent",
+    "all_100_theme_overviews_reviewed": true,
+    "full_resolution_examples": [
+      "recruitment",
+      "conference",
+      "xiaoxue"
+    ],
+    "all_28_treatments_reviewed_at_320": true,
+    "post_review_corrections": [
+      "Corrected 19 theme symbol bindings: sunlight, dew, firefly, cloud, moon, grain, plum, pine, lotus, bamboo and ginkgo rather than inappropriate leaf or snow reuse.",
+      "Adjusted annual-report and color-sage sentence breaks to remove isolated final characters.",
+      "Moved grid gradients to empty edge strips; rasterized empty gradient title rails to satisfy structure checks."
+    ],
+    "review_images": [
+      "../../assets/theme-studies/previews/title-details.png",
+      "../../assets/theme-studies/previews/symbol-review-1.png",
+      "../../assets/theme-studies/previews/symbol-review-2.png",
+      "../../assets/decoration-studies/previews/group-1.png",
+      "../../assets/decoration-studies/previews/group-2.png",
+      "../../assets/decoration-studies/previews/group-3.png",
+      "../../assets/decoration-studies/previews/group-4.png",
+      "../../assets/decoration-studies/previews/group-5.png",
+      "../../assets/decoration-studies/previews/group-6.png",
+      "../../assets/decoration-studies/previews/group-7.png"
+    ],
+    "limitations": [
+      "Grouped overview review does not mean all 300 screenshots were individually inspected at full resolution.",
+      "Long-title labs expose spatial limits; per-recipe adaptation remains necessary for actual manuscripts.",
+      "Procedural vector motifs are not a substitute for detailed commissioned illustration, photography, or material artwork."
+    ],
+    "user_approved": false
+  },
+  "structure_checker": "verify-article-structure@0.2.30",
+  "structure_checks": [
+    {
+      "id": "lichun",
+      "article_sha256": "3846f8e2fe0792eb793adadb20312944e9ff04cae989feeb3f9a4a97fa8f995f",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "yushui",
+      "article_sha256": "9185a9ff554637b44144ef64205fee404f31afd090426cf84410ca4ba1419ec8",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "jingzhe",
+      "article_sha256": "bf42f2784cbf8e066bf6d36e106b0951878b9c112b14f2ca97ee8d3be376bcc0",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "chunfen",
+      "article_sha256": "1ae5d84f9620a0ddc2e838413ad74643f87980b8db80a92f5412ccfd0e4d5ab0",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "guyu",
+      "article_sha256": "0c3b77d06ac77ea44977ead0fb66d7111e1ca9c004ef8f1104f11f95567995a6",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "lixia",
+      "article_sha256": "86778d94e867fba25bb4bdaa1487009d6553561aea8c3cc6390708ba455b3169",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "mangzhong",
+      "article_sha256": "c244426c1ada568a64442803947e8ba3121fdbcc44b04431e227341a0b6825f0",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "dashu",
+      "article_sha256": "8e5919675568d87c7d9ddceba0ab597d2664583074d1c3c410e630b88bb5d446",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "liqiu",
+      "article_sha256": "32d1e523a9eb39c1f70881b8d37d43526a07dcbe01cbb2cac59d3692a69b2416",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "qiufen",
+      "article_sha256": "9b7f059d02a51da55e993d5484e774f23cce67beed4eb817df287edb11c7bd19",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "hanlu",
+      "article_sha256": "39084c31105491d3ef09ac55a42cdab0ab0a63361b1cb3f1114e9273090577f5",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "shuangjiang",
+      "article_sha256": "d8e2e83cbef04be914f47385676cd3808687ccbc934fcb61a8c4f9cfbf68d6f3",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "lidong",
+      "article_sha256": "6aa2ae880dfa9cfb798e230705316b5159a7fc3e6866e2ee7e32e39fd3282c4f",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "xiaoxue",
+      "article_sha256": "a14f28029f0cdf1b95ca8646dc5fc3fed9c25d01530ff062bbbfe8d96ea01b61",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "dongzhi",
+      "article_sha256": "e69de93b9ec5fa20906b738fc5d21367eff53bfc565ebae040734e357f680b42",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "dahan",
+      "article_sha256": "9f84605dc43dcd132d65c68a052b1682835ce16e132fe2259d7eae6017d711c8",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "spring-festival",
+      "article_sha256": "5e107e0526ae7d1defa7320a9b75e1de88f96459d9a1e9f820c4986e2d1884c2",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "lantern-festival",
+      "article_sha256": "687ffcdc2ed76277e191c47dab66774aa638cba1347e177613779d81d2232471",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "dragon-boat",
+      "article_sha256": "2df719274af4508c4bb0bc36623e1c1e35ee4f572e2f9dc4373e2fe5d5b84854",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "qixi",
+      "article_sha256": "1df363b2fb142c22fc936abbf9ac495f3f748bad00cbd501da576b6a4430e966",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "mid-autumn",
+      "article_sha256": "6d81dbf87e28a1416860e05e03f8b9f9a340e202528007bcf89f0c379ddc78af",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "double-ninth",
+      "article_sha256": "a46edeccd1b1e9054378995943876ab7d5f8260510eb612e9c52ec191455431b",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "new-year-day",
+      "article_sha256": "0c152328cb9f1bbae43930517adf614c42b6f16cdc82ed2b938c03231a524b78",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "national-day",
+      "article_sha256": "6f5797ef288a1ec5f240173c37de497849a5ec61bfe1a143c8c508f0ee8a8e2d",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "labour-day",
+      "article_sha256": "a702ffc9441c8f247286e1050669f814a2ff2ca7bfb48fa2b58924a02c13ace1",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "children-day",
+      "article_sha256": "e287541cc44b85eca06b76d8ba1e851e6f08106f51ea289c25377b2bd0a593d7",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "teachers-day",
+      "article_sha256": "e3b6c3efd5c4a04541f88a4739e9d77a10f4aebb9d0c127975bd0be358eaac49",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "fathers-day",
+      "article_sha256": "a8c0c78b4b39fe4767d1e0926dd91102f688071e00ae56d8add3fa1f29609ebb",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "thanksgiving",
+      "article_sha256": "06c5ed163692ebe00744206a0fbf6a58fb8e0e65096c25cca7ecca0751a63de4",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "halloween",
+      "article_sha256": "ca6d681c0fc48dd3fb37125c20aca4e853f9c2a339af6d8c4832c316d32a5a07",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "reading-day",
+      "article_sha256": "82f67e21982a120771377e486aa726e3f746bbb8d56d7add7f8d50d2de21cb54",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "earth-day",
+      "article_sha256": "0cd6c902c85f6a2af84e98936d671e9df285cbf23e34815280c4c250794a4691",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "school-opening",
+      "article_sha256": "2cd89e3b5c9afe88e25cf2be411d65225b769bc279c5ff2b79665005a65a0a28",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "graduation",
+      "article_sha256": "3b4fc8e369f826a6d1598b57ac941d82ee180728d65221f74765ec6435c9e63a",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "recruitment",
+      "article_sha256": "e58ed3b5822660f708bbef972d7e2fed074c54484281488b5d5886d3131aa7c6",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "conference",
+      "article_sha256": "e74ebb2534864b141adc06d3b2a57c789b737f9b4ee1ec5b89588c91c7422a06",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "exhibition",
+      "article_sha256": "cf2d439f2ecb9e7c7b1d94504b747d9967187f3c13c5a7c9ecacce5465de93e5",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "market",
+      "article_sha256": "2615b1e453afd3f4f6d751b6776aa7c8d2e0aa551cc463b009a941dd9012e8a1",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "anniversary",
+      "article_sha256": "10465bfc8ce5ebc747c02c647e658df7a2a1da93eaebd77d1fd64869be832fba",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "volunteer",
+      "article_sha256": "1f7d7824171624d8a32dd912c80e6fc15f8322e09ff2f17562b05e8c41ad11f3",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "spring-picnic",
+      "article_sha256": "1c28a79d358382a7049f68e032acc5678c2a61cebe14c9e72b68c3a609b8e264",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "summer-sea",
+      "article_sha256": "f8cf091a80679e71fbff9f36ff24735ac3daa20ebf8829dd962fd82515ca2e27",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "autumn-journal",
+      "article_sha256": "969bfdd3a441002e43e24e70d4eae0cf018f091ec775cd21f0c89fea487dc223",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "winter-warm",
+      "article_sha256": "5d8be2466cb38fb36fed2b7c6fa2b826053fae4888583d5bcecfd584511e3f2c",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "winter-night",
+      "article_sha256": "408e5dd0172954889632ecce8ae5eaf4379e27a014177690a630fb2e2d918e9b",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "ocean",
+      "article_sha256": "c0210e1a3d231ced2ff8e6ba900030737fc7fce23291dcec6440140e5ccfd6c6",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "moon",
+      "article_sha256": "fd7cea672246ecf8b82caad3d25354b7c4af58b447fb55b6fdbe8b3c507bf8e6",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "tea",
+      "article_sha256": "f74fb364c7a4a4bd40b57b74b0f714eaec60cb5d14630e1a6a111027a30e17ab",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "coffee",
+      "article_sha256": "3fd2a0af52031ae1091c682607482498d17c43651adaea2f1d5be756edb01e6c",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "books",
+      "article_sha256": "8dddde1b925fcff3960ea24bd22cdaffb774921e75eb61a3b1d21a8d8a79fa03",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "letters",
+      "article_sha256": "88921443c4b696c2353e91d1947bfaaab40562570cafef746f44812192f5fc01",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "film",
+      "article_sha256": "bf3f54eaec2fa18d61dbbc8362c30ee9bbdaf7feeb5efde5688505ca1a1e7a1c",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "tickets",
+      "article_sha256": "958413776ba4cef052e124175ae436617912809a07a22bf9b172b2f4c8d5983c",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "windows",
+      "article_sha256": "16451f9b7818c8b035cdf54c1bc9f3dc753520c27bf223c5bffb110014368670",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "arches",
+      "article_sha256": "b2b3cd178be5653768681f6555c71b8e850d4e1a9e7e20e19a0d7bb39d7a8a14",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "paper",
+      "article_sha256": "3bf37f88d67c0dfbcd2be78f6de84ebf37291919bd26c61e8041b0e06467a9c8",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "gears",
+      "article_sha256": "832244514e0183c290c16418473c2d3f4799abe6d092554c94ab0151e19b29ac",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-cinnabar",
+      "article_sha256": "31d3a4407b90c271223ea87b3ade43e4b7cbc56e05fcc9782bbfee8692d74589",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-forest-gold",
+      "article_sha256": "427221e5bf029957ec000b79ca7312b6eb812f3a02b47623b25f5cdfd79522bd",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-coral-navy",
+      "article_sha256": "36e8a42c337a1e148aa768b89310e3761a04febe536d1e48bc042cb5cfa3e65f",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-lavender",
+      "article_sha256": "fb1bbad9fb471d3080846a529911971de16e2641ec39991e10e65a78dab71f43",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-lemon",
+      "article_sha256": "2ca23a95948bd4713233f09607b2964232c18ca6775e2b95769b4f5306dbc626",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-burgundy",
+      "article_sha256": "a4e078ee27598b976f773b324b852338a3e1d8a212a94e931c6ff286c532b859",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-monochrome",
+      "article_sha256": "1d48117c4138f4add94957cb861f77eb1237810a457b97172acd478b96771f71",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-riso",
+      "article_sha256": "61360cbb381cd40b9d35963fe0aae63b677511f5dbb99600e1a0f8f1643ce8cf",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-earth",
+      "article_sha256": "22b074237025f12e09d5334aa0ecd8918e07f3dfeba8275ede88b8ecafe25e31",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-candy",
+      "article_sha256": "1a62e59f0ecbcecd932ea1f5ed9688a0eae100d8b3ea7d17982ffc376469a237",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-ice",
+      "article_sha256": "55220816bfea23aaf5d690011311575546a083493670d43bcf0a05fa447581a5",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "qingming",
+      "article_sha256": "552e398c71029df35d4e2b0ac9874f63b037b9127b4da9e2a5edf702d6ddfdac",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "chushu",
+      "article_sha256": "bca2dcf5f922b5d8b62e4e84148e0cc8125d7b78f6ff0285d7dda0dd11644dde",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "daxue",
+      "article_sha256": "826560ae36a5866f7cc5430636f7de1806127a75e1e26391ec0efea650ab1844",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "youth-day",
+      "article_sha256": "f85abf423fada379fcd8cf720ddd5ccf4d606f9f88b0cae0431a8ca50807766a",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "sports-meet",
+      "article_sha256": "31b0fabb22d8b704fac42c0190e7e5faf786c0dd3ec00f19c92a6ad7a30664f2",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "music-festival",
+      "article_sha256": "fdf8ea1f8e0fbf04a909d664592fb81398e44b894c7df3cb587c26c4d6408ff2",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "launch",
+      "article_sha256": "da5d4a0433d93499b2affbbd3dd54b5c3c9bdca023a344cc5822ec0a5d5c6813",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "mountains",
+      "article_sha256": "1bea54fa4f68507379b6b2e37dbc5595ad9ffe6b4098222d4d4b1dc4f36b0158",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "ribbons",
+      "article_sha256": "2f677e876b849ea641be46df060eb8f04897c2d8d242fb1432a5647275ad6540",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-cobalt",
+      "article_sha256": "d342f8cb3627c0a8670fa30ba8d6756552ba1630aac0fb23a1a6b13fe04f6a54",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-orange",
+      "article_sha256": "390afacece8516325095d8fcb525039953e07d9c03c270787a0ffaab5d69861b",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "xiaoman",
+      "article_sha256": "c1ded0e638d2439f437418253d3ab36df13c67e6316d1d6ab057f40986539ea3",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "xiazhi",
+      "article_sha256": "a276dd9f6ee527ac92d5861734fb56078d44d58b698edb6a899d0187ba069c8d",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "xiaoshu",
+      "article_sha256": "b9cb91b974ee79ad15afd1c83c687db3941dad870e3ef9e278de2cfbb8a45510",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "bailu",
+      "article_sha256": "e8098f8a894e8574f2dd53c0b01880ca058ee9f627a044ef34b639bb4db8112b",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "xiaohan",
+      "article_sha256": "3e8e9fd0c0904a6ccc898f93a425e156601ba9bca6d9661bd972c6d3e3639594",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "mothers-day",
+      "article_sha256": "ba6b4c7df927de12ec50c78d3f851c480d33e9895a47ee7c77f4239e06109f8a",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "christmas",
+      "article_sha256": "671f612515e856ad122a0c46d279d888a3586bb8936d1d7df362d0136946e1ba",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "womens-day",
+      "article_sha256": "f365f1f408c7a8008362f8ac9373c13ec3f694b7155952ba606905299d6b35ba",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "annual-report",
+      "article_sha256": "48b7c4ba0017447648bc5ac6f0c6e35355a61dda762c851bf2fb0839b0a889a5",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "spring-blossom",
+      "article_sha256": "a553322aeaeb446e70cef660847703c5ea3771cf0bf6811fa7056da099fe3d06",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "summer-night",
+      "article_sha256": "1b3da8f73004a43411c3d6603f405688390c600c7496d6bd3c0f8a4a7ea3e98c",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "autumn-harvest",
+      "article_sha256": "4c9fc7af32d90431dbb1f0854c58d4fc0c8f167b78b72ec9bc152630c8b3ecaf",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "stars",
+      "article_sha256": "d9450f5e5d1ccf4846a60e9e6a0560c319894b35febbd018f5a1a879845e2aac",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "flowers",
+      "article_sha256": "8c0834d242377ba514ce42912a1a2f32e07afa5d1aff6fb14ce2e7d16cda1d86",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "bamboo",
+      "article_sha256": "11686026a3036171a3d76845a2fedc3992be274f524ed30b2c8b6fce96bb8e06",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "lotus",
+      "article_sha256": "6bfea02f2803f4b0b5fb2dfb2cb584b963bdf9a2e81b550615970470e582ed8e",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "ginkgo",
+      "article_sha256": "f6824181e347b441f2f040c8e363d1687702aeb15bf6a1f9e5ebac9611d844e7",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "clouds",
+      "article_sha256": "03a4f0c4ecfdccc33b10bcc1a69154538490945430d401b1767a960bcd4e5c1a",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-sage",
+      "article_sha256": "5a9be1e30df7792982bea893d386c0fa3e455acd0f9d6f44b2c202383314ab69",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-mist-rose",
+      "article_sha256": "5ac3e4d4f2e7f268bbe9e6ee2bb9e75fe0500de23c4c5a3ac75abfb904e50f92",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    },
+    {
+      "id": "color-midnight",
+      "article_sha256": "a46bc740214580af2ae04f96404157f00cb041b3340bdc77d5d25b09fee07467",
+      "isValid": true,
+      "rules": [],
+      "wechat_verified": false
+    }
+  ],
+  "tests": {
+    "npm test": "16 passed",
+    "npm run test:layout": "25 passed",
+    "npm run test:catalog": "passed",
+    "skill_quick_validate": "passed"
+  },
+  "wechat_verified": false,
+  "gallery_ui_checks": {
+    "all_themes_count": 100,
+    "color_category_count": 16,
+    "cross_filter": "category and color combined successfully",
+    "unknown_query_count": 0,
+    "decoration_lab_link": "opened successfully"
+  }
+}

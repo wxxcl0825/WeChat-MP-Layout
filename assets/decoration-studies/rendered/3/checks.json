@@ -1,0 +1,12 @@
+{
+  "source_sha256": "5d908447da92bd947956c0899c4f8a017429dafbc7f9bb3d7731de8a791e3c2e",
+  "article_sha256": "5ab6d130c281b845744c123e33a5308866b3651f41b21fbf1899c642ac844afc",
+  "screenshots": {
+    "320": "1a719a1a74f59d8ac97c8a34f08aef33f4804f4df8a2b47c90e63c2d96abf125",
+    "390": "ee1735c695036c093c38ee70e69752a0aa94bd4e9bb844438616c14c1b64c59b",
+    "430": "63851d0df62d9933d7b9708c5332aa7bea0a431c1e44a32fe5dd78b301283604"
+  },
+  "browser_passed": true,
+  "text_preserved": true,
+  "wechat_verified": false
+}

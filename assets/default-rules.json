@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "tokens": {
+    "bodyFontSize": 15,
+    "headingFontSize": 21,
+    "lineHeight": 1.8,
+    "textColor": "#374151",
+    "primaryColor": "#374151",
+    "surfaceColor": "#F4F5F6",
+    "mutedColor": "#6B7280",
+    "pageColor": "#FFFFFF",
+    "letterSpacing": 0
+  },
+  "review": {
+    "content": ["逐节核对事实与确认稿", "标题准确且信息完整", "直接表达读者可获得的内容"],
+    "visual": ["全篇重心与阅读节奏", "长标题断行和装饰附着", "图片比例、裁切、对比度与重复", "320/390/430px 手机预览"],
+    "technical": ["正文可编辑", "结构校验与页面宽度", "图片完整、图集首尾和交互状态"],
+    "delivery": ["最终图片引用与素材清单一致", "源稿与交付版本一致", "公开文件使用相对路径", "素材来源与许可齐全"]
+  }
+}

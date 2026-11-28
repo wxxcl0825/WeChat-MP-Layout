@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "adapters": [
+    {
+      "id": "wechat.native",
+      "status": "not_implemented",
+      "accepts": [
+        "公众号名片",
+        "音频",
+        "视频号",
+        "小程序链接"
+      ],
+      "route": "在目标编辑器中插入真实平台组件，核对素材 ID 和手机预览。"
+    },
+    {
+      "id": "custom.interaction",
+      "status": "target_verification_required",
+      "accepts": [
+        "展开",
+        "长按",
+        "复杂图集"
+      ],
+      "route": "独立实现并检查触发、状态、命名空间及目标端表现。"
+    }
+  ]
+}

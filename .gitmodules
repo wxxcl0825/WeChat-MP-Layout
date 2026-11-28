@@ -1,0 +1,3 @@
+[submodule "gzh-design"]
+	path = vendor/gzh-design
+	url = https://github.com/isjiamu/gzh-design-skill.git

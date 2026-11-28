@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "namespace": "editorial",
+  "theme": "editorial",
+  "body": [
+    {
+      "use": "heading.kicker",
+      "params": {
+        "label": "CHAPTER 01",
+        "title": "主标题槽位",
+        "subtitle": "副标题槽位"
+      }
+    },
+    {
+      "use": "card.quote"
+    },
+    {
+      "use": "layout.split"
+    },
+    {
+      "use": "card.outline"
+    },
+    {
+      "use": "part.endmark",
+      "params": {
+        "label": "END"
+      }
+    }
+  ]
+}

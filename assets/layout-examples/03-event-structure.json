@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "namespace": "event",
+  "theme": "violet",
+  "body": [
+    {
+      "use": "heading.fill"
+    },
+    {
+      "use": "card.surface"
+    },
+    {
+      "use": "card.timeline_item",
+      "params": {
+        "number": "01"
+      }
+    },
+    {
+      "use": "card.timeline_item",
+      "params": {
+        "number": "02"
+      }
+    },
+    {
+      "use": "layout.table"
+    },
+    {
+      "use": "part.qr_frame"
+    }
+  ]
+}

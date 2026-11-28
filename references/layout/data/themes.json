@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "themes": {
+    "editorial": {
+      "tokens": {
+        "primary": "#2F2F2F",
+        "surface": "#F7F6F2",
+        "line": "#DDDDDD",
+        "text": "#111111",
+        "muted": "#777777",
+        "page": "#FFFFFF",
+        "radius": 4,
+        "bodySize": 15,
+        "bodyLineHeight": 1.8,
+        "headingSize": 20
+      }
+    },
+    "blue": {
+      "tokens": {
+        "primary": "#0D69C9",
+        "surface": "#EEF6FF",
+        "line": "#B9D7F4",
+        "text": "#333333",
+        "muted": "#777777",
+        "page": "#FFFFFF",
+        "radius": 6,
+        "bodySize": 15,
+        "bodyLineHeight": 1.8,
+        "headingSize": 20
+      }
+    },
+    "electric": {
+      "tokens": {
+        "primary": "#0052FF",
+        "surface": "#F1F4FF",
+        "line": "#C1C9FF",
+        "text": "#333333",
+        "muted": "#7B85A0",
+        "page": "#FFFFFF",
+        "radius": 8,
+        "bodySize": 15,
+        "bodyLineHeight": 1.8,
+        "headingSize": 20
+      }
+    },
+    "violet": {
+      "tokens": {
+        "primary": "#383FE4",
+        "surface": "#F5F5FC",
+        "line": "#DBE6FB",
+        "text": "#333333",
+        "muted": "#747592",
+        "page": "#FFFFFF",
+        "radius": 10,
+        "bodySize": 15,
+        "bodyLineHeight": 1.8,
+        "headingSize": 20
+      }
+    },
+    "orange": {
+      "tokens": {
+        "primary": "#FE6E04",
+        "surface": "#FFF3E9",
+        "line": "#FFD4AF",
+        "text": "#222222",
+        "muted": "#777777",
+        "page": "#FFFFFF",
+        "radius": 10,
+        "bodySize": 15,
+        "bodyLineHeight": 1.8,
+        "headingSize": 20
+      }
+    },
+    "sky": {
+      "tokens": {
+        "primary": "#68B1D8",
+        "surface": "#F0F8FC",
+        "line": "#BBDDEC",
+        "text": "#5D5D5D",
+        "muted": "#888888",
+        "page": "#FFFFFF",
+        "radius": 6,
+        "bodySize": 15,
+        "bodyLineHeight": 1.8,
+        "headingSize": 20
+      }
+    },
+    "warm": {
+      "tokens": {
+        "primary": "#F88C20",
+        "surface": "#FFF3DE",
+        "line": "#FFC944",
+        "text": "#3E3E3E",
+        "muted": "#888888",
+        "page": "#FFFFFF",
+        "radius": 8,
+        "bodySize": 15,
+        "bodyLineHeight": 1.8,
+        "headingSize": 20
+      }
+    },
+    "art-botanical": {
+      "tokens": {
+        "primary": "#385443",
+        "surface": "#F0F1E4",
+        "line": "#C5CDAB",
+        "text": "#354238",
+        "muted": "#7C8674",
+        "page": "#FAF8F1",
+        "radius": 0,
+        "bodySize": 15,
+        "bodyLineHeight": 1.85,
+        "headingSize": 20
+      }
+    },
+    "art-kinetic": {
+      "tokens": {
+        "primary": "#2D794B",
+        "surface": "#F4EE91",
+        "line": "#C9DFB5",
+        "text": "#23372C",
+        "muted": "#718270",
+        "page": "#FFFEF6",
+        "radius": 0,
+        "bodySize": 15,
+        "bodyLineHeight": 1.85,
+        "headingSize": 20
+      }
+    },
+    "art-editorial": {
+      "tokens": {
+        "primary": "#235BBF",
+        "surface": "#EEF3FA",
+        "line": "#B4D1E6",
+        "text": "#28353E",
+        "muted": "#71808C",
+        "page": "#FDFDFC",
+        "radius": 0,
+        "bodySize": 15,
+        "bodyLineHeight": 1.85,
+        "headingSize": 20
+      }
+    }
+  }
+}

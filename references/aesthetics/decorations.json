@@ -1,0 +1,621 @@
+{
+  "schema_version": 1,
+  "scope": "28 editable title constructions with replaceable symbols.",
+  "recipes": [
+    {
+      "id": "leaf-seam",
+      "name": "枝叶嵌缝",
+      "observed_parameters": "32px 图案，底片左移 13px，左内边距 25px，6px 内外错层",
+      "transfer": "把图案固定在底片缺边处，字面让出图案侵入的宽度",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "symbol_adaptation": {
+        "parameter": "symbol",
+        "principle": "构造与物象分别选择；叶片或雪花不是固定主题标签。",
+        "examples": [
+          "leaf",
+          "grain",
+          "plum",
+          "pine",
+          "lotus",
+          "bamboo",
+          "ginkgo",
+          "flower"
+        ]
+      },
+      "selection": {
+        "best_for": "植物、花枝、手作纸页；有可附着的边缘物象",
+        "avoid_when": "大照片已经紧邻题面的视觉中心",
+        "long_title": "超过两行时把枝叶上移到首行高度，或改为纸面上缘嵌接，别让枝叶悬在长段中腰",
+        "pairing": "节题同构造减小图案；分割线只保留一枚同种植物"
+      }
+    },
+    {
+      "id": "snow-corner",
+      "name": "雪角断线",
+      "observed_parameters": "末端图案向右移动 16px，细线在图案之前收口",
+      "transfer": "底线与角落意象存在明确的起止，不在题面上散点",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "symbol_adaptation": {
+        "parameter": "symbol",
+        "principle": "构造与物象分别选择；叶片或雪花不是固定主题标签。",
+        "examples": [
+          "snow",
+          "sun",
+          "dew",
+          "firefly",
+          "star",
+          "cloud",
+          "moon"
+        ]
+      },
+      "selection": {
+        "best_for": "气候、夜景、轻盈符号；底线需要明确终点",
+        "avoid_when": "图标没有题材依据，或题尾紧邻二维码",
+        "long_title": "先将符号移到底线末端再扩展文字宽度；不要为图标压窄长句",
+        "pairing": "卡片用无图案边角，避免每块都重复角饰"
+      }
+    },
+    {
+      "id": "inset-paper",
+      "name": "内白边纸片",
+      "observed_parameters": "49px 图案重叠 19px，5px 外底片和5px内白边，1px轮廓",
+      "transfer": "纸片厚度由两条偏移边表达，文字只在主纸面",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "书页、便笺、温暖叙事；需要浅浮起的纸面",
+        "avoid_when": "整篇已经连续出现底色卡片",
+        "long_title": "两到三行可保留整块纸面；更长时取消外底片，保持字面和内边距",
+        "pairing": "节题用细线或书脊，正文保持开敞"
+      }
+    },
+    {
+      "id": "folded-strip",
+      "name": "折角切边",
+      "observed_parameters": "15px 负间距，20px方块的10px三角边，外侧1px短竖线",
+      "transfer": "折角附着题面角点，文案需预留折角宽度",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "纸张、开学、日历、档案；侧边有装订或折叠线索",
+        "avoid_when": "只想制造悬浮按钮，或颜色过于接近导致折面不可见",
+        "long_title": "折角只占右上空白，不侵入文字；超过两行减弱折角面积",
+        "pairing": "配单折角引语卡，不能每一段都折"
+      }
+    },
+    {
+      "id": "offset-stroke",
+      "name": "错位双框",
+      "observed_parameters": "5px 错位，1px轮廓",
+      "transfer": "框与底面偏移只沿一个方向，保留稳定文字轴",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "档案、编辑设计、双色边线；需要精确错位",
+        "avoid_when": "底片与前框颜色同明度而无法读出层次",
+        "long_title": "按整句自然增高，保持两框位移恒定；不要随高度放大偏移",
+        "pairing": "正文一根细线即可，不再叠第二套影子"
+      }
+    },
+    {
+      "id": "capsule-index",
+      "name": "圆标压入",
+      "observed_parameters": "29px圆形编号压入底片15px，题面左内边距24px",
+      "transfer": "编号在前、底片在后；右侧文字留出嵌接余量",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "章节目录、轻快活动、问答序列",
+        "avoid_when": "序号没有内容顺序意义",
+        "long_title": "编号贴首行，题面自动增高；不用编号撑高整个左列",
+        "pairing": "圆点与序号同色，卡片避免再用圆徽章"
+      }
+    },
+    {
+      "id": "split-rail",
+      "name": "阶梯接线",
+      "observed_parameters": "上右边框与下左边框错开7px，接缝负1px，10px圆角，6px渐淡圆点",
+      "transfer": "编号和题面各拥有半条边框，拼接成连续的折线",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "会议、年度整理、理性资讯；编号或题签需要接入轴线",
+        "avoid_when": "图案主导、自由书写语气的页面",
+        "long_title": "三行以上改为题签在上、完整句在下的满宽构图；避免细长右栏",
+        "pairing": "节题可同轴，底部用一条平线或少量端点"
+      }
+    },
+    {
+      "id": "hollow-index",
+      "name": "空心序号实心题",
+      "observed_parameters": "编号237.5%字号、1–1.4px 多向描边，行高1",
+      "transfer": "空心只用于可冗余的序号；必要标题保持实心",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "带章节次序的短节题、体育或科技节奏",
+        "avoid_when": "长主标题、低对比深底、序号比正文更重要",
+        "long_title": "仅作为短节题使用；长题优先换为小型编号或满宽标题，不能把大空心序号悬在末行",
+        "pairing": "主标题保持实心，正文不使用轮廓字"
+      }
+    },
+    {
+      "id": "diamond-index",
+      "name": "菱形序号接轴",
+      "observed_parameters": "39px编号底片，右侧11px间隔，竖线旁小图负7px穿插",
+      "transfer": "把编号底片转为菱形的构造延伸，题面仍水平",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "规则、步骤、工艺及几何秩序",
+        "avoid_when": "柔软植物叙事，或斜形状在全文反复出现",
+        "long_title": "多行时菱形对齐首行附近；宽度不足改为上置徽记",
+        "pairing": "细线接轴，其他卡片不再旋转"
+      }
+    },
+    {
+      "id": "bracket-dots",
+      "name": "点簇括题",
+      "observed_parameters": "两侧递增点簇，10px圆底条，底条26px圆角",
+      "transfer": "大小递进的点簇在两边形成非封闭括号",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "童趣、轻快、云与风、短促居中题面",
+        "avoid_when": "密集说明、长纪实标题",
+        "long_title": "优先两行内；长句去掉一侧点簇或改上下点缀，保留完整句宽",
+        "pairing": "只用一个有色短条，避免彩点撒满页面"
+      }
+    },
+    {
+      "id": "wave-baseline",
+      "name": "波线接题",
+      "observed_parameters": "环保系列波浪线、弧线与标题结合",
+      "transfer": "沿题面基线安排波线接段，不把波线横穿必要文字",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "水、声音、海岸、夏日；直线转曲线的节奏",
+        "avoid_when": "正式数据表或几何工业主题没有曲线依据",
+        "long_title": "文字独立满宽；波线始终在文字之后，不穿入末行",
+        "pairing": "分割线缩短为单个波纹，卡片用安静实线"
+      }
+    },
+    {
+      "id": "book-fold",
+      "name": "书页式基线",
+      "observed_parameters": "杂志式主副题：24px题字、10px胶囊、细轴线和8px错位",
+      "transfer": "借鉴附着与轴线，将书页折线独立绘为可替换底饰",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "阅读、教师、纸书、文化活动",
+        "avoid_when": "不含阅读意象的泛科技或促销",
+        "long_title": "多行仍为整句居中；基线留在整块字面下方，不插到某一行之间",
+        "pairing": "节题改书脊竖线，避免每个小节都画一本书"
+      }
+    },
+    {
+      "id": "spine-notch",
+      "name": "书脊缺口",
+      "observed_parameters": "1px竖线，10px旋转角，题面顶部负8px",
+      "transfer": "竖线与小折角形成书脊，题面不被包成完整方框",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "书脊、细长标签、行进方向、竖向秩序",
+        "avoid_when": "题面需要横向开放、图片已形成强竖轴",
+        "long_title": "超过两行将小序号置于标题上方，让标题恢复满宽",
+        "pairing": "卡片沿用一根侧线，折口只保留一次"
+      }
+    },
+    {
+      "id": "seal-label",
+      "name": "小印签落款",
+      "observed_parameters": "11px角构件，框内17px，边框1px",
+      "transfer": "把古典角框语法缩成角落小印签；不伪造真实印章",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "印记、落款、文化、岁末整理",
+        "avoid_when": "没有出处依据却要伪造篆刻印章文字",
+        "long_title": "长题与印记分行，印记移到完整标题右下；正文句意不能因印记拆层",
+        "pairing": "主图可以有印记，节题只留细方框编号"
+      }
+    },
+    {
+      "id": "gradient-tab",
+      "name": "页签压住光带",
+      "observed_parameters": "10px小页签，负5px嵌接；主带上方78%细带偏15px",
+      "transfer": "小签、亮带、题面分为三个可控层；文字用实色",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "科技、赛事、发布、色彩转换；明确的色轨",
+        "avoid_when": "多种彩色照片占据同一视觉区",
+        "long_title": "标签固定小尺寸，标题自然增高；渐变轨保持独立于文字",
+        "pairing": "正文用实色细线，渐变不扩散到每个字"
+      }
+    },
+    {
+      "id": "taped-note",
+      "name": "胶带接纸",
+      "observed_parameters": "局部旋转-10°与25°，小标签越出网格边；文本主面水平",
+      "transfer": "倾斜仅给胶带和短签，正文与题面保留稳定基线",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "招募、手账、便签、校园社群",
+        "avoid_when": "正式纪要、庄重公告或模拟档案必须严肃",
+        "long_title": "胶带固定在纸面上缘；长句只增加纸高，不旋转整个文字区",
+        "pairing": "一处胶带即可，卡片避免另加复杂折角"
+      }
+    },
+    {
+      "id": "perforated-ticket",
+      "name": "票齿索引",
+      "observed_parameters": "小图穿插轴线与编号底片的关系",
+      "transfer": "穿孔为独立构造延伸；仅包围标题或图片，不围住所有正文",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "毕业、出行、票券、电影；有行程或纪念含义",
+        "avoid_when": "与票据、通行、编号完全无关的长学术题面",
+        "long_title": "孔点仍贴上缘；长标题去掉侧序号或上置，避免狭长车票",
+        "pairing": "卡片可用一条虚线，勿重复完整票根"
+      }
+    },
+    {
+      "id": "cut-corners",
+      "name": "回折角框",
+      "observed_parameters": "11px角件，-1px接缝，正文框左右9px退让",
+      "transfer": "四角分别绘制，中央边与角件错位连接",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "国风细框、仪式、建筑或裁纸",
+        "avoid_when": "需要轻松随笔，或已经大量方框嵌套",
+        "long_title": "角件固定11px量级；文字自然扩展，长边延长而角件不放大",
+        "pairing": "节题可只用一侧角，正文不再包多层框"
+      }
+    },
+    {
+      "id": "overline-window",
+      "name": "开口取景框",
+      "observed_parameters": "细线在装饰端点之前停止，图案偏移16px",
+      "transfer": "将端点关系延伸到三边框，开放边响应标题和图像",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "展览、月夜、窗口；需要开放的框景",
+        "avoid_when": "框内还要塞大图案与多个标签",
+        "long_title": "标题居于开放区域，多行仍共享同一框；保持顶部开口不压字",
+        "pairing": "主图与框景呼应；节题用单竖线或朴素序号"
+      }
+    },
+    {
+      "id": "ribbon-tail",
+      "name": "题签折尾",
+      "observed_parameters": "渐变题签及20px三角切边",
+      "transfer": "前题签与后折尾分层，折尾不计入文字宽度",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "节庆、庆祝、彩带、活力色面",
+        "avoid_when": "长篇安静叙事，或希望纸张而非布带质感",
+        "long_title": "长度增长时保留单个小回折；不要把尾部也同比放大",
+        "pairing": "只用一个主色带，分割线不再画整条彩带"
+      }
+    },
+    {
+      "id": "checker-edge",
+      "name": "棋格起笔",
+      "observed_parameters": "网格底纹与前景正文纸面的分工",
+      "transfer": "将底纹缩到题面一端，不铺满必要文字",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "市集、运动、像素节奏、轻工业",
+        "avoid_when": "严肃典礼、柔和古典抒情",
+        "long_title": "方格保持在开头一小段，长句获得完整宽度",
+        "pairing": "节题宜用普通编号或便笺，避免棋盘铺底"
+      }
+    },
+    {
+      "id": "arch-tab",
+      "name": "拱线小标",
+      "observed_parameters": "32×30、24×26、16×22、8×16px多层拱线",
+      "transfer": "拱线由同轴递进形成，缩到标题边缘作连续主题标记",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "建筑、窗、月亮、圆拱空间",
+        "avoid_when": "内容全是水平表格或斜向运动线索",
+        "long_title": "两行以上把拱签上置；避免小窗在长段旁边变得无意义",
+        "pairing": "卡片一处角线即可，主图承担主要拱形"
+      }
+    },
+    {
+      "id": "shadow-type",
+      "name": "浅层字影",
+      "observed_parameters": "连续1/2/3px投影与-0.8px亮边，原样含较重外影",
+      "transfer": "采用较浅字影；实心正面保留完整文字",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "音乐、海报、短宣言；需要浅浮雕字面",
+        "avoid_when": "长段落或复杂图片背景",
+        "long_title": "两行以内优先；长标题改为实心字，阴影降为一个方向1px",
+        "pairing": "其余元素保持平面，避免悬浮卡片竞争"
+      }
+    },
+    {
+      "id": "outline-type",
+      "name": "白隔边与外影",
+      "observed_parameters": "8向1px文字描边，4px字距",
+      "transfer": "采用实心正面加白隔边的可读变形，不使用只有轮廓的必要标题",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "糖果色、短促活动标题、强调边缘",
+        "avoid_when": "小字号、长段落、低对比背景",
+        "long_title": "长标题保留实心字，缩小偏移或取消外沿；绝不用空心承载正文",
+        "pairing": "仅主标题用字效，节题用色点或实心字"
+      }
+    },
+    {
+      "id": "chromatic-type",
+      "name": "同级双色套印",
+      "observed_parameters": "多向1px描边提供颜色偏移关系",
+      "transfer": "全标题共享一次偏移，不强行拆成虚实两行",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "双色印刷、海报、创意实验",
+        "avoid_when": "真实品牌标志、正式小字、严肃正文",
+        "long_title": "优先短句；多行时只保留一个轻微错版方向，不能重叠到相邻行",
+        "pairing": "双色分配到线与面，不让每个元素同时错版"
+      }
+    },
+    {
+      "id": "orbital-axis",
+      "name": "环轴接点",
+      "observed_parameters": "竖轴、短线与左侧小图挂接",
+      "transfer": "环轴是独立几何延伸，绝不冒充科研图",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "科学、地球、星空、机械关系",
+        "avoid_when": "没有轴线或环绕意象的节庆套用",
+        "long_title": "多行时符号对齐首行或置上，保持横轴出现在整块标题下方",
+        "pairing": "同心结构只出现一组，正文不用密集星点"
+      }
+    },
+    {
+      "id": "quote-frame",
+      "name": "引号断框",
+      "observed_parameters": "题面向右移10px，渐变细线从两端消退",
+      "transfer": "将端点空隙转为引号入口；引号与框上沿保持同一关系",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "书信、感谢、声音、片段叙事",
+        "avoid_when": "标题并非引语却会误导出处的正式声明",
+        "long_title": "引号只占左上起点；长句可满宽，避免逐段大引号",
+        "pairing": "卡片不再另画引号；正文保持静默"
+      }
+    },
+    {
+      "id": "hairline-poem",
+      "name": "窄色晕穿题",
+      "observed_parameters": "20×55px的单向淡出窄色块",
+      "transfer": "色晕在字面后退为局部光感，同级完整标题不拆主副句",
+      "implementation": "../../scripts/theme_decor.py",
+      "independent_artwork": true,
+      "text_editable": true,
+      "wechat_verified": false,
+      "limits": [
+        "标题变长时容器自然增高，内边距为图案遮挡留出空间。",
+        "删除装饰、阴影后仍应读出同一段完整标题。",
+        "与另一种装饰组合前先比较附着轴、线宽和色面重量。"
+      ],
+      "selection": {
+        "best_for": "诗性、留白、山水、安静色彩",
+        "avoid_when": "需要强组织层级的密集通告",
+        "long_title": "多行保持同级；窄色片固定首行后方，不随整块高度拉长",
+        "pairing": "节题用小印记或细短线，配图承担主要意象"
+      }
+    }
+  ]
+}

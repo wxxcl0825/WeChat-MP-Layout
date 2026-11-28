@@ -1,0 +1,1905 @@
+{
+  "schema_version": "1.0",
+  "purpose": "按内容和构图关系检索的 24 种风格化排版练习；彼此可混合和改写，不是封闭模板目录。",
+  "styles": [
+    {
+      "id": "botanical-observation",
+      "number": 1,
+      "name": "植物观察",
+      "fit": [
+        "自然观察",
+        "感官散文",
+        "生态展览"
+      ],
+      "signature": "偏置枝叶 + 衬线标题 + 叶线节题 + 连续正文",
+      "palette": {
+        "ink": "#354A3C",
+        "accent": "#B9A779",
+        "paper": "#FAF8F0",
+        "muted": "#73816C"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "偏置枝叶",
+        "衬线标题",
+        "叶线节题",
+        "连续正文"
+      ],
+      "adaptation": [
+        "长标题取得完整宽度，枝叶移至导语侧；不因换行再加入横线、缩进和大小分层。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 01 / 植物观察",
+        "title": "在风里\n读一片叶",
+        "dek": "放慢脚步，让细微的形状重新进入视野。",
+        "sections": [
+          {
+            "title": "从轮廓开始",
+            "body": "放慢脚步，让细微的形状重新进入视野。 从边缘、纹路和光线开始，记录眼前真实可见的细节。"
+          },
+          {
+            "title": "把变化留在纸上",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "观察，是给平常之物多留一点时间。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/botanical-observation.html",
+      "headline_design": {
+        "transfer": "两行衬线标题保持同级、左对齐与紧凑行距；枝叶承担轻重对比。",
+        "adaptation": "长标题取得完整宽度，枝叶移至导语侧；不因换行再加入横线、缩进和大小分层。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy",
+        "hierarchy": "single_title_across_lines"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/botanical-observation/article.html",
+        "preview_html": "../../assets/style-studies/rendered/botanical-observation/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/botanical-observation/preview-320.png",
+          "390": "../../assets/style-studies/rendered/botanical-observation/preview-390.png",
+          "430": "../../assets/style-studies/rendered/botanical-observation/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "kinetic-workshop",
+      "number": 2,
+      "name": "手绘共创",
+      "fit": [
+        "青年活动",
+        "开放讨论",
+        "创作过程"
+      ],
+      "signature": "倾斜便签 + 偏移纸条 + 浅网格 + 高低字重",
+      "palette": {
+        "ink": "#243C2E",
+        "accent": "#F0E97A",
+        "paper": "#FFFEF5",
+        "muted": "#64816D"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "倾斜便签",
+        "偏移纸条",
+        "浅网格",
+        "高低字重"
+      ],
+      "adaptation": [
+        "扩大标题时保持暗边较窄；正文网格与标题纸条不争抢同一层级。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 02 / 手绘共创",
+        "title": "把好奇心\n写在纸上",
+        "dek": "一个尚未想明白的问题，也可以成为好的开场。",
+        "sections": [
+          {
+            "title": "先问一个具体的问题",
+            "body": "一个尚未想明白的问题，也可以成为好的开场。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "留下修改的痕迹",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "动手之后，想法才有了新的形状。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/kinetic-workshop.html",
+      "headline_design": {
+        "transfer": "短题退后，主句压在偏移纸色条上，暗线与纸条只错开少量。",
+        "adaptation": "扩大标题时保持暗边较窄；正文网格与标题纸条不争抢同一层级。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/kinetic-workshop/article.html",
+        "preview_html": "../../assets/style-studies/rendered/kinetic-workshop/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/kinetic-workshop/preview-320.png",
+          "390": "../../assets/style-studies/rendered/kinetic-workshop/preview-390.png",
+          "430": "../../assets/style-studies/rendered/kinetic-workshop/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "precision-research",
+      "number": 3,
+      "name": "精密编排",
+      "fit": [
+        "研究介绍",
+        "技术专题",
+        "论坛叙述"
+      ],
+      "signature": "窄高编号与折角 + 穿插细线 + 几何意象 + 深色正文",
+      "palette": {
+        "ink": "#25353F",
+        "accent": "#2359BB",
+        "paper": "#FDFDFC",
+        "muted": "#8DA9BD"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "窄高编号与折角",
+        "穿插细线",
+        "几何意象",
+        "深色正文"
+      ],
+      "adaptation": [
+        "编号宽度保持紧凑；标题加长时延伸文字自然高度，不把整段做成实心蓝条。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 03 / 精密编排",
+        "title": "把假设\n带进现实",
+        "dek": "从一个问题出发，走向能够被观察、被讨论的结果。",
+        "sections": [
+          {
+            "title": "先把问题问准确",
+            "body": "从一个问题出发，走向能够被观察、被讨论的结果。 把观察对象、比较条件和仍待确认的部分分别说清楚。"
+          },
+          {
+            "title": "让观察留下证据",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "让重要的信息有层级，让未定之处有位置。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/precision-research.html",
+      "headline_design": {
+        "transfer": "主题以窄竖线起笔，主句独立；节编号与折角压住细横线。",
+        "adaptation": "编号宽度保持紧凑；标题加长时延伸文字自然高度，不把整段做成实心蓝条。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/precision-research/article.html",
+        "preview_html": "../../assets/style-studies/rendered/precision-research/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/precision-research/preview-320.png",
+          "390": "../../assets/style-studies/rendered/precision-research/preview-390.png",
+          "430": "../../assets/style-studies/rendered/precision-research/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "swiss-signal",
+      "number": 4,
+      "name": "瑞士式信号",
+      "fit": [
+        "观点短文",
+        "设计议题",
+        "重要发布"
+      ],
+      "signature": "巨型数字偏轴 + 红色窄边 + 高对比字面 + 严格横线",
+      "palette": {
+        "ink": "#191919",
+        "accent": "#DB3C2F",
+        "paper": "#F8F7F3",
+        "muted": "#77736D"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "巨型数字偏轴",
+        "红色窄边",
+        "高对比字面",
+        "严格横线"
+      ],
+      "adaptation": [
+        "降低标题重量时先减少字重或字号之一，不一起消除主次反差。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 04 / 瑞士式信号",
+        "title": "让重点\n先被看见",
+        "dek": "一条清楚的主线，比同时出现的许多声音更有力量。",
+        "sections": [
+          {
+            "title": "提出一个主命题",
+            "body": "一条清楚的主线，比同时出现的许多声音更有力量。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "给每一层分配重量",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "清晰，也是一种鲜明的态度。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/swiss-signal.html",
+      "headline_design": {
+        "transfer": "主副句分居两条对齐线；红色基线收束，正文标题由细线而非大色块组织。",
+        "adaptation": "降低标题重量时先减少字重或字号之一，不一起消除主次反差。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/swiss-signal/article.html",
+        "preview_html": "../../assets/style-studies/rendered/swiss-signal/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/swiss-signal/preview-320.png",
+          "390": "../../assets/style-studies/rendered/swiss-signal/preview-390.png",
+          "430": "../../assets/style-studies/rendered/swiss-signal/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "literary-vertical",
+      "number": 5,
+      "name": "竖排书页",
+      "fit": [
+        "散文",
+        "读书随笔",
+        "文化札记"
+      ],
+      "signature": "竖向短题 + 细竖分隔 + 小印记 + 横向长文",
+      "palette": {
+        "ink": "#3F3C34",
+        "accent": "#A54536",
+        "paper": "#F6F1E6",
+        "muted": "#8F8779"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "竖向短题",
+        "细竖分隔",
+        "小印记",
+        "横向长文"
+      ],
+      "adaptation": [
+        "长标题转为窄竖签加宽文字区；不要把整篇正文也竖排。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 05 / 竖排书页",
+        "title": "一页\n慢读",
+        "dek": "从字与字之间的空隙，重新找到阅读的速度。",
+        "sections": [
+          {
+            "title": "让文字有自己的节拍",
+            "body": "从字与字之间的空隙，重新找到阅读的速度。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "读到一处，停留一会",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "有些句子，需要在安静里多读一遍。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/literary-vertical.html",
+      "headline_design": {
+        "transfer": "竖题两端有轻界线，小朱色签与横排说明分开；节标题末端保留小编号。",
+        "adaptation": "长标题转为窄竖签加宽文字区；不要把整篇正文也竖排。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/literary-vertical/article.html",
+        "preview_html": "../../assets/style-studies/rendered/literary-vertical/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/literary-vertical/preview-320.png",
+          "390": "../../assets/style-studies/rendered/literary-vertical/preview-390.png",
+          "430": "../../assets/style-studies/rendered/literary-vertical/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "ink-landscape",
+      "number": 6,
+      "name": "水墨远山",
+      "fit": [
+        "山水散文",
+        "空间随笔",
+        "沉静展览"
+      ],
+      "signature": "透明叠山 + 远近色阶 + 宋体空隙 + 局部暖点",
+      "palette": {
+        "ink": "#36413D",
+        "accent": "#9B5541",
+        "paper": "#F6F4EC",
+        "muted": "#7D8176"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "透明叠山",
+        "远近色阶",
+        "宋体空隙",
+        "局部暖点"
+      ],
+      "adaptation": [
+        "用间距而不是额外图案表现空灵；山景增大时减少标题装饰。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 06 / 水墨远山",
+        "title": "山外\n还有山",
+        "dek": "远处的层次渐渐淡去，眼前的轮廓因此更清楚。",
+        "sections": [
+          {
+            "title": "看见远近之间",
+            "body": "远处的层次渐渐淡去，眼前的轮廓因此更清楚。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "把留白也写进去",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "空白并不空，它让远处得以被看见。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/ink-landscape.html",
+      "headline_design": {
+        "transfer": "轻小句与大主句偏轴，留白处以小暖色印记收尾。",
+        "adaptation": "用间距而不是额外图案表现空灵；山景增大时减少标题装饰。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/ink-landscape/article.html",
+        "preview_html": "../../assets/style-studies/rendered/ink-landscape/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/ink-landscape/preview-320.png",
+          "390": "../../assets/style-studies/rendered/ink-landscape/preview-390.png",
+          "430": "../../assets/style-studies/rendered/ink-landscape/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "art-deco-invitation",
+      "number": 7,
+      "name": "几何金线",
+      "fit": [
+        "正式邀请",
+        "艺术沙龙",
+        "纪念特刊"
+      ],
+      "signature": "对称阶梯拱线 + 扇形射线 + 中轴标题 + 深浅反差",
+      "palette": {
+        "ink": "#F1E8D1",
+        "accent": "#CCB47C",
+        "paper": "#152C30",
+        "muted": "#A1B1AB"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "对称阶梯拱线",
+        "扇形射线",
+        "中轴标题",
+        "深浅反差"
+      ],
+      "adaptation": [
+        "限制金线线宽；中心文字保持完整空白，不让扇线穿过字面。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 07 / 几何金线",
+        "title": "共赴\n一场相遇",
+        "dek": "让一道清楚的边界，围合一段值得被珍藏的时间。",
+        "sections": [
+          {
+            "title": "以秩序迎接来宾",
+            "body": "让一道清楚的边界，围合一段值得被珍藏的时间。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "为交流留出空间",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "相遇的仪式感，来自对细节的认真。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/art-deco-invitation.html",
+      "headline_design": {
+        "transfer": "菱形节点连接断开的细线，中轴主副题用字级与字距区分。",
+        "adaptation": "限制金线线宽；中心文字保持完整空白，不让扇线穿过字面。 节标题超过 12 字时，菱形短线移至文字下方，释放横向空间。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/art-deco-invitation/article.html",
+        "preview_html": "../../assets/style-studies/rendered/art-deco-invitation/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/art-deco-invitation/preview-320.png",
+          "390": "../../assets/style-studies/rendered/art-deco-invitation/preview-390.png",
+          "430": "../../assets/style-studies/rendered/art-deco-invitation/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "neo-brutalist",
+      "number": 8,
+      "name": "粗线行动",
+      "fit": [
+        "行动倡议",
+        "创意招募",
+        "实验项目"
+      ],
+      "signature": "硬边投影 + 粗框 + 荧光实心块 + 大方向符号",
+      "palette": {
+        "ink": "#191D1A",
+        "accent": "#DFFF58",
+        "paper": "#F2F2E9",
+        "muted": "#72776A"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "硬边投影",
+        "粗框",
+        "荧光实心块",
+        "大方向符号"
+      ],
+      "adaptation": [
+        "空心字不用于小正文；长标题去掉叠压，改为自然流两层。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 08 / 粗线行动",
+        "title": "现在\n开始行动",
+        "dek": "先做一个能够被看见的小动作，再继续往前。",
+        "sections": [
+          {
+            "title": "把目标说得具体",
+            "body": "先做一个能够被看见的小动作，再继续往前。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "让行动可以开始",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "先做出来，再一起把它改好。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/neo-brutalist.html",
+      "headline_design": {
+        "transfer": "上句为空心字，下句压进深色窄带；偏移框保留少量硬边。",
+        "adaptation": "空心字不用于小正文；长标题去掉叠压，改为自然流两层。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/neo-brutalist/article.html",
+        "preview_html": "../../assets/style-studies/rendered/neo-brutalist/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/neo-brutalist/preview-320.png",
+          "390": "../../assets/style-studies/rendered/neo-brutalist/preview-390.png",
+          "430": "../../assets/style-studies/rendered/neo-brutalist/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "risograph-poster",
+      "number": 9,
+      "name": "双色套印",
+      "fit": [
+        "独立出版",
+        "创作展览",
+        "小型文化活动"
+      ],
+      "signature": "双套印错位 + 圆三角叠色 + 点阵 + 双色字影",
+      "palette": {
+        "ink": "#31568D",
+        "accent": "#E17E68",
+        "paper": "#F6EEDB",
+        "muted": "#7D8179"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "双套印错位",
+        "圆三角叠色",
+        "点阵",
+        "双色字影"
+      ],
+      "adaptation": [
+        "套印位移控制在可读范围；不默认把第一行改为空心副题或添加双色基线。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 09 / 双色套印",
+        "title": "相遇\n发生在纸上",
+        "dek": "两种颜色在交叠处，留下第三种观看的可能。",
+        "sections": [
+          {
+            "title": "让不同形状靠近",
+            "body": "两种颜色在交叠处，留下第三种观看的可能。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "保留一点偏差",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "那些微小的错位，让纸面有了呼吸。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/risograph-poster.html",
+      "headline_design": {
+        "transfer": "两行实心字共享双色套印，保持完整标题的力量与印刷感。",
+        "adaptation": "套印位移控制在可读范围；不默认把第一行改为空心副题或添加双色基线。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy",
+        "hierarchy": "single_title_across_lines"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/risograph-poster/article.html",
+        "preview_html": "../../assets/style-studies/rendered/risograph-poster/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/risograph-poster/preview-320.png",
+          "390": "../../assets/style-studies/rendered/risograph-poster/preview-390.png",
+          "430": "../../assets/style-studies/rendered/risograph-poster/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "archive-folder",
+      "number": 10,
+      "name": "档案索引",
+      "fit": [
+        "项目记录",
+        "田野调查",
+        "策展档案"
+      ],
+      "signature": "档案页签 + 米色内页 + 索引栏 + 虚线批注",
+      "palette": {
+        "ink": "#434539",
+        "accent": "#B36B45",
+        "paper": "#E8E4D5",
+        "muted": "#797A6A"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "档案页签",
+        "米色内页",
+        "索引栏",
+        "虚线批注"
+      ],
+      "adaptation": [
+        "纸夹/标签必须有附着点；编号不是再开一个大卡片。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 10 / 档案索引",
+        "title": "把线索\n收进档案",
+        "dek": "将散落的片段放在一起，关系才慢慢显现。",
+        "sections": [
+          {
+            "title": "先保存原始线索",
+            "body": "将散落的片段放在一起，关系才慢慢显现。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "再建立自己的索引",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "留下记录，是为了让后来的人能够继续。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/archive-folder.html",
+      "headline_design": {
+        "transfer": "小题像档案字段，主句压在规则线上，节标题用小页签与双细线。",
+        "adaptation": "纸夹/标签必须有附着点；编号不是再开一个大卡片。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/archive-folder/article.html",
+        "preview_html": "../../assets/style-studies/rendered/archive-folder/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/archive-folder/preview-320.png",
+          "390": "../../assets/style-studies/rendered/archive-folder/preview-390.png",
+          "430": "../../assets/style-studies/rendered/archive-folder/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "correspondence",
+      "number": 11,
+      "name": "来信纸页",
+      "fit": [
+        "个人通讯",
+        "社群来信",
+        "温和叙事"
+      ],
+      "signature": "航空细边 + 齿边邮票 + 书信字面 + 右侧落款",
+      "palette": {
+        "ink": "#364B67",
+        "accent": "#B66C58",
+        "paper": "#FBF6EA",
+        "muted": "#898475"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "航空细边",
+        "齿边邮票",
+        "书信字面",
+        "右侧落款"
+      ],
+      "adaptation": [
+        "邮政意象保留小尺度；真实署名和日期由用户提供。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 11 / 来信纸页",
+        "title": "写一封\n关于近况的信",
+        "dek": "不急着总结，只把最近的发现慢慢说给你听。",
+        "sections": [
+          {
+            "title": "先说一件小事",
+            "body": "不急着总结，只把最近的发现慢慢说给你听。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "再谈一个新的发现",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "愿这封信，在你有空的时候抵达。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/correspondence.html",
+      "headline_design": {
+        "transfer": "起句位于线框外，主句沿开口框内边展开；圆形节号与邮戳尺度相近。",
+        "adaptation": "邮政意象保留小尺度；真实署名和日期由用户提供。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/correspondence/article.html",
+        "preview_html": "../../assets/style-studies/rendered/correspondence/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/correspondence/preview-320.png",
+          "390": "../../assets/style-studies/rendered/correspondence/preview-390.png",
+          "430": "../../assets/style-studies/rendered/correspondence/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "film-contact-sheet",
+      "number": 12,
+      "name": "胶片叙事",
+      "fit": [
+        "影像札记",
+        "过程回顾",
+        "视觉故事"
+      ],
+      "signature": "暗底胶片齿孔 + 三联画面 + 小帧注 + 短段叙事",
+      "palette": {
+        "ink": "#F0EBDD",
+        "accent": "#D1AD6C",
+        "paper": "#1C2224",
+        "muted": "#9DABA9"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "暗底胶片齿孔",
+        "三联画面",
+        "小帧注",
+        "短段叙事"
+      ],
+      "adaptation": [
+        "齿孔不要围住每一段；文字多时让画面组减少。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 12 / 胶片叙事",
+        "title": "把瞬间\n连成一段叙事",
+        "dek": "当画面依次出现，时间开始拥有自己的方向。",
+        "sections": [
+          {
+            "title": "从一个画面进入",
+            "body": "当画面依次出现，时间开始拥有自己的方向。 这里的画面是抽象构图练习；实际使用时换成有明确叙事关系的影像。"
+          },
+          {
+            "title": "在画面之间寻找关系",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "重要的，常常发生在两幅画面之间。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/film-contact-sheet.html",
+      "headline_design": {
+        "transfer": "窄齿孔线作为起笔，较小引句与宽主句错层；节标题用边码连接竖线。",
+        "adaptation": "齿孔不要围住每一段；文字多时让画面组减少。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/film-contact-sheet/article.html",
+        "preview_html": "../../assets/style-studies/rendered/film-contact-sheet/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/film-contact-sheet/preview-320.png",
+          "390": "../../assets/style-studies/rendered/film-contact-sheet/preview-390.png",
+          "430": "../../assets/style-studies/rendered/film-contact-sheet/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "museum-label",
+      "number": 13,
+      "name": "展签留白",
+      "fit": [
+        "艺术作品",
+        "器物介绍",
+        "策展说明"
+      ],
+      "signature": "图像先行 + 窄展签栏 + 宽留白 + 小尺度文字入口",
+      "palette": {
+        "ink": "#3C443E",
+        "accent": "#BD8262",
+        "paper": "#F1EFE6",
+        "muted": "#7C8279"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "图像先行",
+        "窄展签栏",
+        "宽留白",
+        "小尺度文字入口"
+      ],
+      "adaptation": [
+        "保持标题相对作品图的次要地位；不要把展签抬成巨幅色块。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 13 / 展签留白",
+        "title": "在一件物旁\n停留",
+        "dek": "先看见形状，再读到它被放在这里的理由。",
+        "sections": [
+          {
+            "title": "让作品先说话",
+            "body": "先看见形状，再读到它被放在这里的理由。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "让说明保持分寸",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "说明退后一步，观看便多了一点空间。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/museum-label.html",
+      "headline_design": {
+        "transfer": "细小题在展签横线之上，主句向内退一步；节号留在文字轴外。",
+        "adaptation": "保持标题相对作品图的次要地位；不要把展签抬成巨幅色块。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/museum-label/article.html",
+        "preview_html": "../../assets/style-studies/rendered/museum-label/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/museum-label/preview-320.png",
+          "390": "../../assets/style-studies/rendered/museum-label/preview-390.png",
+          "430": "../../assets/style-studies/rendered/museum-label/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "blueprint-field",
+      "number": 14,
+      "name": "蓝图手册",
+      "fit": [
+        "制作过程",
+        "工程随笔",
+        "结构讲解"
+      ],
+      "signature": "深蓝细网 + 尺线几何 + 虚线边界 + 图文分工",
+      "palette": {
+        "ink": "#DDEAF0",
+        "accent": "#E7CD8C",
+        "paper": "#244A69",
+        "muted": "#A6C4D6"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "深蓝细网",
+        "尺线几何",
+        "虚线边界",
+        "图文分工"
+      ],
+      "adaptation": [
+        "刻度只是装饰，不能暗示真实测量；背景网格须低对比。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 14 / 蓝图手册",
+        "title": "从轮廓\n理解结构",
+        "dek": "先理解彼此的位置，再讨论它们怎样共同工作。",
+        "sections": [
+          {
+            "title": "把关系画清楚",
+            "body": "先理解彼此的位置，再讨论它们怎样共同工作。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "把条件记下来",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "每一条线，都应当有它所解释的关系。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/blueprint-field.html",
+      "headline_design": {
+        "transfer": "尺度线两端短刻度，标题起点向内缩；节标题的十字和编号成为小坐标。",
+        "adaptation": "刻度只是装饰，不能暗示真实测量；背景网格须低对比。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/blueprint-field/article.html",
+        "preview_html": "../../assets/style-studies/rendered/blueprint-field/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/blueprint-field/preview-320.png",
+          "390": "../../assets/style-studies/rendered/blueprint-field/preview-390.png",
+          "430": "../../assets/style-studies/rendered/blueprint-field/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "chromatic-ribbon",
+      "number": 15,
+      "name": "色带光谱",
+      "fit": [
+        "音乐活动",
+        "创意专题",
+        "数字艺术"
+      ],
+      "signature": "交错彩带 + 小面积渐变 + 简洁字面 + 色彩节奏",
+      "palette": {
+        "ink": "#454088",
+        "accent": "#7DAFD2",
+        "paper": "#FAF9FD",
+        "muted": "#818497"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "交错彩带",
+        "小面积渐变",
+        "简洁字面",
+        "色彩节奏"
+      ],
+      "adaptation": [
+        "标题两层与正文主色保持对比；不把渐变铺在整段文字背后。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 15 / 色带光谱",
+        "title": "让声音\n有一种颜色",
+        "dek": "几条不同方向的线，在交会时形成新的节拍。",
+        "sections": [
+          {
+            "title": "找到这一次的节奏",
+            "body": "几条不同方向的线，在交会时形成新的节拍。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "让变化有连续性",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "让色彩沿着阅读的方向慢慢展开。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/chromatic-ribbon.html",
+      "headline_design": {
+        "transfer": "轻描副句与实心主句错开，极窄渐变线沿标题底部消退。",
+        "adaptation": "标题两层与正文主色保持对比；不把渐变铺在整段文字背后。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/chromatic-ribbon/article.html",
+        "preview_html": "../../assets/style-studies/rendered/chromatic-ribbon/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/chromatic-ribbon/preview-320.png",
+          "390": "../../assets/style-studies/rendered/chromatic-ribbon/preview-390.png",
+          "430": "../../assets/style-studies/rendered/chromatic-ribbon/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "pop-checkerboard",
+      "number": 16,
+      "name": "棋盘波普",
+      "fit": [
+        "轻松活动",
+        "趣味展览",
+        "年轻文化"
+      ],
+      "signature": "边缘棋盘 + 倾斜小签 + 星芒 + 异形圆角",
+      "palette": {
+        "ink": "#30282D",
+        "accent": "#EBA4BD",
+        "paper": "#FFF7EE",
+        "muted": "#8A777C"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "边缘棋盘",
+        "倾斜小签",
+        "星芒",
+        "异形圆角"
+      ],
+      "adaptation": [
+        "标题已有强图形时，星芒只留一处；正文小标题用两格棋盘作引导。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 16 / 棋盘波普",
+        "title": "好玩的事\n正在发生",
+        "dek": "给熟悉的日常，换一个稍微出人意料的角度。",
+        "sections": [
+          {
+            "title": "从一个小惊喜开始",
+            "body": "给熟悉的日常，换一个稍微出人意料的角度。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "把快乐传给下一个人",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "保留一点意外，也保留清楚的重点。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/pop-checkerboard.html",
+      "headline_design": {
+        "transfer": "短题小幅倾斜成椭圆签，主句以局部阴影与偏轴线收束。",
+        "adaptation": "标题已有强图形时，星芒只留一处；正文小标题用两格棋盘作引导。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/pop-checkerboard/article.html",
+        "preview_html": "../../assets/style-studies/rendered/pop-checkerboard/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/pop-checkerboard/preview-320.png",
+          "390": "../../assets/style-studies/rendered/pop-checkerboard/preview-390.png",
+          "430": "../../assets/style-studies/rendered/pop-checkerboard/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "coastal-atlas",
+      "number": 17,
+      "name": "海岸图谱",
+      "fit": [
+        "旅行随笔",
+        "海洋主题",
+        "舒缓记录"
+      ],
+      "signature": "等距流线 + 淡日轮 + 侧边编号 + 水平留白",
+      "palette": {
+        "ink": "#31595D",
+        "accent": "#D1B779",
+        "paper": "#EFF5EF",
+        "muted": "#7F9490"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "等距流线",
+        "淡日轮",
+        "侧边编号",
+        "水平留白"
+      ],
+      "adaptation": [
+        "波线不穿过字；长标题保持横向阅读，不挤成窄栏。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 17 / 海岸图谱",
+        "title": "沿着海岸\n慢慢走",
+        "dek": "潮汐反复抵达，岸边的线条却从来不完全相同。",
+        "sections": [
+          {
+            "title": "辨认水与岸的边界",
+            "body": "潮汐反复抵达，岸边的线条却从来不完全相同。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "记录一路的变化",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "方向不必很远，也可以是一段缓慢的路。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/coastal-atlas.html",
+      "headline_design": {
+        "transfer": "小题与大主句错位，细波线短于标题宽度，形成轻收尾。",
+        "adaptation": "波线不穿过字；长标题保持横向阅读，不挤成窄栏。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/coastal-atlas/article.html",
+        "preview_html": "../../assets/style-studies/rendered/coastal-atlas/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/coastal-atlas/preview-320.png",
+          "390": "../../assets/style-studies/rendered/coastal-atlas/preview-390.png",
+          "430": "../../assets/style-studies/rendered/coastal-atlas/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "earth-cut-paper",
+      "number": 18,
+      "name": "大地剪纸",
+      "fit": [
+        "手作故事",
+        "工艺介绍",
+        "材料与生活"
+      ],
+      "signature": "不规则切片 + 圆形镂空 + 暖色大面 + 有机边缘",
+      "palette": {
+        "ink": "#6A483B",
+        "accent": "#B66E50",
+        "paper": "#F2E6D6",
+        "muted": "#927867"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "不规则切片",
+        "圆形镂空",
+        "暖色大面",
+        "有机边缘"
+      ],
+      "adaptation": [
+        "标题标签的色块面积要小于正文插画，否则主次倒置。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 18 / 大地剪纸",
+        "title": "材料里\n有温度",
+        "dek": "在切下与留下之间，形状慢慢找到自己的位置。",
+        "sections": [
+          {
+            "title": "触摸材料的边缘",
+            "body": "在切下与留下之间，形状慢慢找到自己的位置。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "让结构从手中生长",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "形状来自选择，也来自材料的回应。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/earth-cut-paper.html",
+      "headline_design": {
+        "transfer": "纸色小签成为标题的前景，主句落在较安静的底面，节标题只用斜切窄片。",
+        "adaptation": "标题标签的色块面积要小于正文插画，否则主次倒置。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/earth-cut-paper/article.html",
+        "preview_html": "../../assets/style-studies/rendered/earth-cut-paper/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/earth-cut-paper/preview-320.png",
+          "390": "../../assets/style-studies/rendered/earth-cut-paper/preview-390.png",
+          "430": "../../assets/style-studies/rendered/earth-cut-paper/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "monospaced-log",
+      "number": 19,
+      "name": "等宽日志",
+      "fit": [
+        "开发手记",
+        "过程记录",
+        "技术社群"
+      ],
+      "signature": "等宽标记 + 命令行式引导 + 深底日志 + 单色强调",
+      "palette": {
+        "ink": "#DFE6DC",
+        "accent": "#B6D276",
+        "paper": "#1F2824",
+        "muted": "#91A38F"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "等宽标记",
+        "命令行式引导",
+        "深底日志",
+        "单色强调"
+      ],
+      "adaptation": [
+        "终端符号不冒充功能按钮；主句仍用适合中文阅读的字族。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 19 / 等宽日志",
+        "title": "把过程\n写成日志",
+        "dek": "记录尝试、变化与下一步，让思考可以被继续。",
+        "sections": [
+          {
+            "title": "先描述发生了什么",
+            "body": "记录尝试、变化与下一步，让思考可以被继续。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "再写下接下来的尝试",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "清楚的记录，让下一次开始更容易。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/monospaced-log.html",
+      "headline_design": {
+        "transfer": "轻细副句与主句的竖线相接，序号留在固定窄栏。",
+        "adaptation": "终端符号不冒充功能按钮；主句仍用适合中文阅读的字族。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/monospaced-log/article.html",
+        "preview_html": "../../assets/style-studies/rendered/monospaced-log/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/monospaced-log/preview-320.png",
+          "390": "../../assets/style-studies/rendered/monospaced-log/preview-390.png",
+          "430": "../../assets/style-studies/rendered/monospaced-log/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "conversation-notes",
+      "number": 20,
+      "name": "对话手记",
+      "fit": [
+        "访谈",
+        "观点交流",
+        "问答整理"
+      ],
+      "signature": "左右错位气泡 + 非对称圆角 + 角色小签 + 中间留白",
+      "palette": {
+        "ink": "#404640",
+        "accent": "#DDE9CF",
+        "paper": "#F8F7F1",
+        "muted": "#7F8E7B"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "左右错位气泡",
+        "非对称圆角",
+        "角色小签",
+        "中间留白"
+      ],
+      "adaptation": [
+        "不要把每一个短句都包成气泡；引号与文字保持清楚距离。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 20 / 对话手记",
+        "title": "在对话里\n继续思考",
+        "dek": "提问与回应交错，让一个人的视角慢慢打开。",
+        "sections": [
+          {
+            "title": "你先看见了什么",
+            "body": "提问与回应交错，让一个人的视角慢慢打开。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "我想补充另一个角度",
+            "body": "不必把每一个片段都放在同样的位置。记录不同观点出现的次序，并保留它们各自的语气。"
+          }
+        ],
+        "quote": "好的回应，不一定要立即结束问题。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/conversation-notes.html",
+      "headline_design": {
+        "transfer": "主副句以不同退距形成轮流发言，短线和省略点收束；节题使用轻引号。",
+        "adaptation": "不要把每一个短句都包成气泡；引号与文字保持清楚距离。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/conversation-notes/article.html",
+        "preview_html": "../../assets/style-studies/rendered/conversation-notes/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/conversation-notes/preview-320.png",
+          "390": "../../assets/style-studies/rendered/conversation-notes/preview-390.png",
+          "430": "../../assets/style-studies/rendered/conversation-notes/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "pleated-paper",
+      "number": 21,
+      "name": "折页纸面",
+      "fit": [
+        "小册子",
+        "作品说明",
+        "短篇策划"
+      ],
+      "signature": "窄折脊 + 横向宽页 + 中缝轻阴影 + 纸面层次",
+      "palette": {
+        "ink": "#51483C",
+        "accent": "#A88959",
+        "paper": "#F3EFE4",
+        "muted": "#9A8D77"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "窄折脊",
+        "横向宽页",
+        "中缝轻阴影",
+        "纸面层次"
+      ],
+      "adaptation": [
+        "折脊保持窄；长文扩展纸面而不是加大投影。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 21 / 折页纸面",
+        "title": "展开\n一张纸的空间",
+        "dek": "一处折痕让平面有了前后，也让阅读多了一次转向。",
+        "sections": [
+          {
+            "title": "先看到外侧的一面",
+            "body": "一处折痕让平面有了前后，也让阅读多了一次转向。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "再把视线引向内页",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "展开之后，仍然看得见原来的折痕。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/pleated-paper.html",
+      "headline_design": {
+        "transfer": "副句轻靠折脊，主句跨过一条细线；节题小页签压在线框边缘。",
+        "adaptation": "折脊保持窄；长文扩展纸面而不是加大投影。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/pleated-paper/article.html",
+        "preview_html": "../../assets/style-studies/rendered/pleated-paper/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/pleated-paper/preview-320.png",
+          "390": "../../assets/style-studies/rendered/pleated-paper/preview-390.png",
+          "430": "../../assets/style-studies/rendered/pleated-paper/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "night-observatory",
+      "number": 22,
+      "name": "夜间观测",
+      "fit": [
+        "夜间随笔",
+        "天文文化",
+        "安静的想象"
+      ],
+      "signature": "稀疏星点 + 月牙留空 + 深夜层次 + 低频装饰",
+      "palette": {
+        "ink": "#DDDDEF",
+        "accent": "#B7AECF",
+        "paper": "#20263F",
+        "muted": "#939AB7"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "稀疏星点",
+        "月牙留空",
+        "深夜层次",
+        "低频装饰"
+      ],
+      "adaptation": [
+        "弱化文字不能牺牲阅读；满页星空只留在插画区域。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 22 / 夜间观测",
+        "title": "夜色里\n还有微光",
+        "dek": "给眼睛一点时间，暗处的层次便慢慢显现。",
+        "sections": [
+          {
+            "title": "先适应这片安静",
+            "body": "给眼睛一点时间，暗处的层次便慢慢显现。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "再看见微小的亮点",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "微光不必很多，只要能够指引视线。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/night-observatory.html",
+      "headline_design": {
+        "transfer": "小副句退到较浅层，大主句沿竖线内侧展开，星点只在端部呼应。",
+        "adaptation": "弱化文字不能牺牲阅读；满页星空只留在插画区域。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/night-observatory/article.html",
+        "preview_html": "../../assets/style-studies/rendered/night-observatory/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/night-observatory/preview-320.png",
+          "390": "../../assets/style-studies/rendered/night-observatory/preview-390.png",
+          "430": "../../assets/style-studies/rendered/night-observatory/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "architectural-grid",
+      "number": 23,
+      "name": "建筑线序",
+      "fit": [
+        "建筑空间",
+        "设计研究",
+        "结构化叙述"
+      ],
+      "signature": "重复拱线 + 横纵轴 + 单个蓝色块 + 稳定对齐",
+      "palette": {
+        "ink": "#343B40",
+        "accent": "#4968B3",
+        "paper": "#F3F1E9",
+        "muted": "#858B89"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "重复拱线",
+        "横纵轴",
+        "单个蓝色块",
+        "稳定对齐"
+      ],
+      "adaptation": [
+        "长标题自然换行；避免让新角框、竖线与已有建筑线序争夺重心。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 23 / 建筑线序",
+        "title": "在秩序中\n寻找空间",
+        "dek": "重复的线条建立尺度，一处偏移带来新的观看。",
+        "sections": [
+          {
+            "title": "先建立共同的轴线",
+            "body": "重复的线条建立尺度，一处偏移带来新的观看。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "再为差异保留位置",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "变化之所以清楚，是因为秩序先被建立。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/architectural-grid.html",
+      "headline_design": {
+        "transfer": "两行黑字同级同轴，几何表达交给下方拱线与页面蓝色落点。",
+        "adaptation": "长标题自然换行；避免让新角框、竖线与已有建筑线序争夺重心。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy",
+        "hierarchy": "single_title_across_lines"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/architectural-grid/article.html",
+        "preview_html": "../../assets/style-studies/rendered/architectural-grid/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/architectural-grid/preview-320.png",
+          "390": "../../assets/style-studies/rendered/architectural-grid/preview-390.png",
+          "430": "../../assets/style-studies/rendered/architectural-grid/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    },
+    {
+      "id": "playful-mobile",
+      "number": 24,
+      "name": "悬挂几何",
+      "fit": [
+        "亲子创作",
+        "设计启蒙",
+        "友好工作坊"
+      ],
+      "signature": "悬线与圆三角矩形 + 视觉平衡 + 软底承托 + 中轴短题",
+      "palette": {
+        "ink": "#536865",
+        "accent": "#E2B880",
+        "paper": "#F6F4E9",
+        "muted": "#87928A"
+      },
+      "code": "../../scripts/style_studies.py",
+      "content_slots": [
+        "kicker",
+        "title",
+        "dek",
+        "sections[].title",
+        "sections[].body",
+        "quote",
+        "endnote"
+      ],
+      "invariants": [
+        "悬线与圆三角矩形",
+        "视觉平衡",
+        "软底承托",
+        "中轴短题"
+      ],
+      "adaptation": [
+        "悬挂图形已承担主题意象，标题只加小节点与字级变化。",
+        "先保持构图和重量关系，再更换色彩或意象。",
+        "正文增加时延伸自然流，降低装饰出现频率；不要截断正文。",
+        "特殊插图可换成真实素材，重新检查比例与附着点。"
+      ],
+      "avoid": [
+        "不因命中题材关键词就强制使用这一风格。",
+        "不把示例图形、元信息或语句当作真实活动事实。"
+      ],
+      "demo": {
+        "kicker": "版式练习 24 / 悬挂几何",
+        "title": "把形状\n轻轻挂起来",
+        "dek": "一个圆、一条线，也可以讲出关于平衡的小故事。",
+        "sections": [
+          {
+            "title": "先给形状分配位置",
+            "body": "一个圆、一条线，也可以讲出关于平衡的小故事。 先保留一个清楚的重点，再让其余细节围绕它形成关系。"
+          },
+          {
+            "title": "再观察彼此的重量",
+            "body": "不必把每一个片段都放在同样的位置。根据文字的长度和阅读的速度，调整空间、层级与停顿，让变化仍然有迹可循。"
+          }
+        ],
+        "quote": "轻盈，来自恰到好处的关系。",
+        "endnote": "排版练习 · 示例文字与原创程序装饰"
+      },
+      "wechat_verified": false,
+      "source_html": "../../assets/style-studies/playful-mobile.html",
+      "headline_design": {
+        "transfer": "短题跨在轻横线之上，主句与末端小圆形成垂直平衡。",
+        "adaptation": "悬挂图形已承担主题意象，标题只加小节点与字级变化。",
+        "implementation": "../../scripts/heading_designs.py",
+        "status": "independent_reconstruction_of_relationships_not_a_template_copy"
+      },
+      "example": {
+        "article": "../../assets/style-studies/rendered/playful-mobile/article.html",
+        "preview_html": "../../assets/style-studies/rendered/playful-mobile/article.preview.html",
+        "screenshots": {
+          "320": "../../assets/style-studies/rendered/playful-mobile/preview-320.png",
+          "390": "../../assets/style-studies/rendered/playful-mobile/preview-390.png",
+          "430": "../../assets/style-studies/rendered/playful-mobile/preview-430.png"
+        },
+        "user_approved": false,
+        "wechat_verified": false
+      }
+    }
+  ]
+}

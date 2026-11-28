@@ -1,0 +1,40 @@
+{
+  "source_sha256": "615d0f5f30a573ed073811434d2527620095e4a4bd36f39297a14f227e34eb8d",
+  "article_sha256": "2ca23a95948bd4713233f09607b2964232c18ca6775e2b95769b4f5306dbc626",
+  "screenshots": {
+    "320": "8b4f7c4d960b8fb58134f78b201770c1d9b626678bfbc632bda2dc47c8fdd88f",
+    "390": "8c258c35b249e67524760d62d3268e86168b0c3812231f89d86eef235aeb6647",
+    "430": "86a1de049c5302bf3a4510c500bd4ecb5193645aa10e318d7ee072eea1009b1c"
+  },
+  "browser": "159.0.8154.6",
+  "widths": [
+    {
+      "width": 320,
+      "height": 937,
+      "badImages": [],
+      "horizontalOverflow": false,
+      "fontStatus": "loaded",
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 924,
+      "badImages": [],
+      "horizontalOverflow": false,
+      "fontStatus": "loaded",
+      "errors": []
+    },
+    {
+      "width": 430,
+      "height": 906,
+      "badImages": [],
+      "horizontalOverflow": false,
+      "fontStatus": "loaded",
+      "errors": []
+    }
+  ],
+  "text_preserved": true,
+  "browser_passed": true,
+  "visual_review": "agent_overview_reviewed; scope in references/aesthetics/theme-validation.json",
+  "wechat_verified": false
+}

@@ -1,0 +1,23 @@
+{
+  "id": "demo-publisher",
+  "kind": "publisher",
+  "status": "example",
+  "revision": "1",
+  "tokens": {
+    "bodyFontSize": 15,
+    "lineHeight": 1.8,
+    "textColor": "#374151",
+    "mutedColor": "#6B7280",
+    "pageColor": "#FFFFFF",
+    "pagePadding": 18,
+    "headingFontSize": 21
+  },
+  "lockedTokens": [
+    "bodyFontSize",
+    "lineHeight",
+    "textColor"
+  ],
+  "principles": [
+    "示例档案，仅用于展示可选品牌配置，不代表任何实际账号。"
+  ]
+}

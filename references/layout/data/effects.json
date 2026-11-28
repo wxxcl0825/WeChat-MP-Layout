@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "source_taxonomy_is_not_runtime_api": true,
+  "effects": [
+    {
+      "source_label": "图片轮播",
+      "trigger": "auto/click",
+      "state_variable": "frame_index",
+      "transition_model": "sequence",
+      "implementation_route": "svg_scene 可表达简化帧显隐；复杂图集查原模板",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "点击展开",
+      "trigger": "click",
+      "state_variable": "viewport_height/cover",
+      "transition_model": "one_shot_or_reset",
+      "implementation_route": "adapter：真正展开与固定高度揭示不同",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "路径动画",
+      "trigger": "auto/click",
+      "state_variable": "position_along_path",
+      "transition_model": "loop_or_once",
+      "implementation_route": "svg_scene animateMotion",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "抽签效果",
+      "trigger": "click/longpress",
+      "state_variable": "selected_frame",
+      "transition_model": "stop_on_frame",
+      "implementation_route": "adapter：不要声称是真随机",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "趣味滑动",
+      "trigger": "scroll",
+      "state_variable": "scroll_offset/layer_visibility",
+      "transition_model": "continuous",
+      "implementation_route": "scroll + 布局；复杂遮罩 adapter",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "轮换转场",
+      "trigger": "auto/click",
+      "state_variable": "active_scene",
+      "transition_model": "sequence",
+      "implementation_route": "svg_scene 简化显隐；完整转场 adapter",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "分支转场",
+      "trigger": "click",
+      "state_variable": "state_graph",
+      "transition_model": "branch",
+      "implementation_route": "adapter，需列出所有状态和出口",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "滑动触发",
+      "trigger": "scroll",
+      "state_variable": "animation_progress",
+      "transition_model": "threshold",
+      "implementation_route": "adapter，不能替换为页面 JavaScript",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "视差移动",
+      "trigger": "scroll",
+      "state_variable": "layer_offsets",
+      "transition_model": "continuous",
+      "implementation_route": "adapter，关联多层速度",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "点击切换",
+      "trigger": "click",
+      "state_variable": "active_layer",
+      "transition_model": "toggle_or_step",
+      "implementation_route": "svg_scene 简化显隐；必须声明是否可回切",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "翻页/翻转",
+      "trigger": "click/scroll",
+      "state_variable": "transform/active_page",
+      "transition_model": "sequence",
+      "implementation_route": "adapter，透视和命中区都需检查",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "缩放",
+      "trigger": "click/auto",
+      "state_variable": "transform.scale",
+      "transition_model": "once_or_loop",
+      "implementation_route": "svg_scene animateTransform scale",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "点击答题",
+      "trigger": "click",
+      "state_variable": "branch/answer_visibility",
+      "transition_model": "branch",
+      "implementation_route": "adapter，视觉答题不自动记录答案",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "文字弹幕",
+      "trigger": "auto/click",
+      "state_variable": "transform.translate",
+      "transition_model": "loop",
+      "implementation_route": "svg_scene translate/text",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "点击显示",
+      "trigger": "click",
+      "state_variable": "opacity",
+      "transition_model": "one_shot_or_reset",
+      "implementation_route": "motion.reveal / svg_scene",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "点击换图",
+      "trigger": "click",
+      "state_variable": "visible_image",
+      "transition_model": "step",
+      "implementation_route": "svg_scene image + opacity",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "点击打开",
+      "trigger": "click",
+      "state_variable": "cover_transform/visibility",
+      "transition_model": "one_shot",
+      "implementation_route": "svg_scene 简化；复杂开门 adapter",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "点击消失",
+      "trigger": "click",
+      "state_variable": "opacity",
+      "transition_model": "one_shot",
+      "implementation_route": "svg_scene opacity 1→0",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "点击弹出",
+      "trigger": "click",
+      "state_variable": "opacity/transform",
+      "transition_model": "one_shot",
+      "implementation_route": "svg_scene opacity + transform",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "点击放大",
+      "trigger": "click",
+      "state_variable": "scale/viewport",
+      "transition_model": "one_shot_or_reset",
+      "implementation_route": "svg_scene scale；不能默认是微信原生图片查看器",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "点击打印",
+      "trigger": "click",
+      "state_variable": "clip/translation",
+      "transition_model": "sequence",
+      "implementation_route": "adapter：视觉打印，不调用系统打印",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "点击跳转",
+      "trigger": "click",
+      "state_variable": "scene_or_destination",
+      "transition_model": "transition",
+      "implementation_route": "adapter：场景跳转、外链、小程序分别处理",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "点击播放",
+      "trigger": "click",
+      "state_variable": "timeline_running",
+      "transition_model": "once_or_loop",
+      "implementation_route": "svg_scene 自动时间轴由点击触发；媒体另走原生组件",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "长按切换",
+      "trigger": "longpress",
+      "state_variable": "active_layer",
+      "transition_model": "hold",
+      "implementation_route": "adapter",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "区域触发",
+      "trigger": "region",
+      "state_variable": "event_target",
+      "transition_model": "threshold_or_click",
+      "implementation_route": "adapter；先明确点击区域还是滚动区域",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "点击掉落",
+      "trigger": "click",
+      "state_variable": "translation/rotation",
+      "transition_model": "one_shot",
+      "implementation_route": "svg_scene translate/rotate",
+      "wechat_verified": false
+    },
+    {
+      "source_label": "点击+自动",
+      "trigger": "click_then_auto",
+      "state_variable": "timeline_sequence",
+      "transition_model": "sequence",
+      "implementation_route": "motion.stagger 或 svg_scene 延迟时间轴",
+      "wechat_verified": false
+    }
+  ]
+}

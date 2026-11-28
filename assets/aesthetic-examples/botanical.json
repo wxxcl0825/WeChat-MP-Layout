@@ -1,0 +1,136 @@
+{
+  "version": "1.0",
+  "namespace": "botanical_study",
+  "theme": "art-botanical",
+  "pagePadding": 24,
+  "blockGap": 30,
+  "body": [
+    {
+      "type": "text",
+      "text": "自然观察手记  /  FIELD NOTES",
+      "style": {
+        "fontSize": 10,
+        "letterSpacing": 1.8,
+        "color": {
+          "$": "theme.muted"
+        }
+      }
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "stack",
+          "gap": 14,
+          "children": [
+            {
+              "type": "text",
+              "text": "在风里\n读一片叶",
+              "style": {
+                "fontFamily": "\"Songti SC\",\"STSong\",serif",
+                "fontSize": 34,
+                "lineHeight": 1.4,
+                "letterSpacing": 2,
+                "color": {
+                  "$": "theme.text"
+                }
+              }
+            },
+            {
+              "type": "text",
+              "text": "把步伐放慢，\n让细节重新浮现。",
+              "style": {
+                "fontSize": 12,
+                "lineHeight": 1.9,
+                "color": {
+                  "$": "theme.muted"
+                }
+              }
+            }
+          ],
+          "style": {}
+        },
+        {
+          "type": "ornament",
+          "motif": "botanical",
+          "ink": "#4A6748",
+          "accent": "#B59C5D",
+          "density": 1.15
+        }
+      ],
+      "weights": [
+        1.25,
+        1
+      ],
+      "gap": 0
+    },
+    {
+      "type": "editorial_heading",
+      "variant": "margin-index",
+      "title": "一片叶，也是一张地图",
+      "label": "OBSERVATION",
+      "number": "01",
+      "titleSize": 17
+    },
+    {
+      "type": "text",
+      "text": "叶脉把细小的分岔连在一起。顺着它们看过去，眼睛会慢慢分辨边缘的弧度、颜色的深浅，以及光穿过叶片时留下的层次。",
+      "style": {
+        "fontSize": 14,
+        "lineHeight": 2,
+        "color": {
+          "$": "theme.text"
+        }
+      }
+    },
+    {
+      "type": "frame",
+      "variant": "open-corners",
+      "inset": 18,
+      "children": [
+        {
+          "type": "text",
+          "text": "观察，是给平常之物\n多留一点时间。",
+          "style": {
+            "fontFamily": "\"Songti SC\",\"STSong\",serif",
+            "fontSize": 22,
+            "lineHeight": 1.85,
+            "letterSpacing": 1,
+            "color": {
+              "$": "theme.primary"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "不必急着为每一种形状命名。记下你看到的变化，画一段轮廓，也可以只留下一句短短的描述。页面的空白，和记录本身一样重要。",
+      "style": {
+        "fontSize": 14,
+        "lineHeight": 2,
+        "color": {
+          "$": "theme.text"
+        }
+      }
+    },
+    {
+      "type": "ornament",
+      "motif": "wave-lines",
+      "ink": "#657C5A",
+      "accent": "#C4AD6F",
+      "density": 0.6
+    },
+    {
+      "type": "text",
+      "text": "排版研究 / 示例文字与原创程序绘制装饰",
+      "style": {
+        "fontSize": 10,
+        "color": {
+          "$": "theme.muted"
+        },
+        "letterSpacing": 0.5
+      }
+    }
+  ]
+}

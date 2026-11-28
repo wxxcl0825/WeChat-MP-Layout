@@ -1,0 +1,148 @@
+{
+  "version": "1.0",
+  "namespace": "editorial_study",
+  "theme": "art-editorial",
+  "pagePadding": 22,
+  "blockGap": 28,
+  "body": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "text",
+          "text": "RESEARCH / STUDIO",
+          "style": {
+            "fontSize": 10,
+            "letterSpacing": 1.8,
+            "color": {
+              "$": "theme.muted"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "NOTE 01",
+          "style": {
+            "fontFamily": "Georgia,serif",
+            "fontSize": 11,
+            "align": "right",
+            "color": {
+              "$": "theme.primary"
+            }
+          }
+        }
+      ],
+      "weights": [
+        3,
+        1
+      ],
+      "gap": 8
+    },
+    {
+      "type": "text",
+      "text": "把假设\n带进现实",
+      "style": {
+        "fontSize": 35,
+        "fontWeight": 700,
+        "lineHeight": 1.38,
+        "letterSpacing": 1,
+        "color": {
+          "$": "theme.text"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "text": "从一个问题出发，\n走向能够被观察、被讨论的结果。",
+      "style": {
+        "fontSize": 13,
+        "lineHeight": 1.8,
+        "color": {
+          "$": "theme.muted"
+        }
+      }
+    },
+    {
+      "type": "ornament",
+      "motif": "orbit",
+      "ink": "#5C7794",
+      "accent": "#3375BA",
+      "paper": "#FFFFFF",
+      "style": {
+        "margin": [
+          -12,
+          0,
+          -10
+        ]
+      }
+    },
+    {
+      "type": "editorial_heading",
+      "variant": "folded-index",
+      "number": "01",
+      "title": "先把问题问准确",
+      "label": "BACKGROUND",
+      "titleSize": 16
+    },
+    {
+      "type": "text",
+      "text": "当一个想法进入实践，首先需要被明确的往往不是答案，而是问题的边界：我们观察什么，以什么作为比较，又允许哪些条件发生变化。",
+      "style": {
+        "fontSize": 14,
+        "lineHeight": 2,
+        "color": {
+          "$": "theme.text"
+        }
+      }
+    },
+    {
+      "type": "frame",
+      "variant": "inset-rule",
+      "inset": 16,
+      "children": [
+        {
+          "type": "text",
+          "text": "让重要的信息有层级，\n也让尚未确定的部分有位置。",
+          "style": {
+            "fontSize": 20,
+            "fontWeight": 500,
+            "lineHeight": 1.7,
+            "color": {
+              "$": "theme.primary"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "editorial_heading",
+      "variant": "folded-index",
+      "number": "02",
+      "title": "让观察留下证据",
+      "label": "PRACTICE",
+      "titleSize": 16
+    },
+    {
+      "type": "text",
+      "text": "把过程、条件与结果分开记录。一次清楚的图示，一段准确的说明，比反复强调结论更能帮助读者理解你看到了什么。",
+      "style": {
+        "fontSize": 14,
+        "lineHeight": 2,
+        "color": {
+          "$": "theme.text"
+        }
+      }
+    },
+    {
+      "type": "text",
+      "text": "排版研究 / 示例文字与原创程序绘制装饰",
+      "style": {
+        "fontSize": 10,
+        "color": {
+          "$": "theme.muted"
+        },
+        "letterSpacing": 0.5
+      }
+    }
+  ]
+}

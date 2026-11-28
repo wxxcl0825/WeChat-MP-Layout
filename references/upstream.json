@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "collected_on": "2026-11-26",
+  "repositories": [
+    {
+      "id": "gzh-design-skill",
+      "url": "https://github.com/isjiamu/gzh-design-skill.git",
+      "commit": "750a50dffdc4abb5e853b98136dad13a57e64ce3",
+      "commit_date": "2026-10-21",
+      "license": "AGPL-3.0-or-later",
+      "license_files": [
+        {
+          "path": "LICENSE",
+          "sha256": "50a026dd82963794599f540477cd913345a42eb1028c53c1b53f772abec4c191"
+        }
+      ],
+      "role": "按需使用的组件参考与可选校验器",
+      "wechat_verified": false,
+      "selection": "submodule",
+      "path": "vendor/gzh-design"
+    },
+    {
+      "id": "wenyan-core",
+      "url": "https://github.com/caol64/wenyan-core.git",
+      "commit": "b1c9edc7c13b8a5e110d29266aa849dfbc4dc6ef",
+      "commit_date": "2026-09-20",
+      "license": "Apache-2.0",
+      "license_files": [
+        {
+          "path": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "role": "标准 Markdown、表格、代码与公式主渲染",
+      "wechat_verified": false,
+      "selection": "dependency",
+      "package": "@wenyan-md/core@3.0.12"
+    },
+    {
+      "id": "verify-article-structure",
+      "url": "https://github.com/wechatjs/verify-article-structure-spec",
+      "commit": "c04fb843fd678e5806bda9cae190e913224caa49",
+      "license": "MIT",
+      "selection": "dependency",
+      "package": "verify-article-structure@0.2.30",
+      "role": "文章结构检查"
+    }
+  ]
+}

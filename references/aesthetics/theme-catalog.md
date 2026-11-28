@@ -1,0 +1,110 @@
+# 100 个主题方向
+
+这是一层题材与色彩设计方案；[24 组构图练习](catalog.md)是另一层构造研究，不重复计入这 100 个。默认先用 `layout_query.py --themes` 检索，不必把整个 JSON 读进上下文。
+
+[筛选画廊](../../assets/theme-studies/index.html) · [28 种标题练习](../../assets/decoration-studies/index.html) · [调用与变形](themes-guide.md) · [颜色关系](color-systems.md)
+
+| 序号 | 主题 | ID | 构图 | 文件 |
+| --- | --- | --- | --- | --- |
+| 001 | 立春·萌芽留白 | `lichun` | 偏置意象 | [预览](../../assets/theme-studies/rendered/lichun/article.preview.html) · [源码](../../assets/theme-studies/lichun.html) |
+| 002 | 雨水·涟漪纸页 | `yushui` | 聚合中轴 | [预览](../../assets/theme-studies/rendered/yushui/article.preview.html) · [源码](../../assets/theme-studies/yushui.html) |
+| 003 | 惊蛰·破土声响 | `jingzhe` | 窄边与主面 | [预览](../../assets/theme-studies/rendered/jingzhe/article.preview.html) · [源码](../../assets/theme-studies/jingzhe.html) |
+| 004 | 春分·等量光影 | `chunfen` | 双页对照 | [预览](../../assets/theme-studies/rendered/chunfen/article.preview.html) · [源码](../../assets/theme-studies/chunfen.html) |
+| 005 | 清明·青山细雨 | `qingming` | 留白静场 | [预览](../../assets/theme-studies/rendered/qingming/article.preview.html) · [源码](../../assets/theme-studies/qingming.html) |
+| 006 | 谷雨·茶芽入盏 | `guyu` | 标本与展签 | [预览](../../assets/theme-studies/rendered/guyu/article.preview.html) · [源码](../../assets/theme-studies/guyu.html) |
+| 007 | 立夏·叶影初长 | `lixia` | 取景窗 | [预览](../../assets/theme-studies/rendered/lixia/article.preview.html) · [源码](../../assets/theme-studies/lixia.html) |
+| 008 | 小满·将熟未满 | `xiaoman` | 页边细轴 | [预览](../../assets/theme-studies/rendered/xiaoman/article.preview.html) · [源码](../../assets/theme-studies/xiaoman.html) |
+| 009 | 芒种·田间经纬 | `mangzhong` | 档案索引 | [预览](../../assets/theme-studies/rendered/mangzhong/article.preview.html) · [源码](../../assets/theme-studies/mangzhong.html) |
+| 010 | 夏至·最长日光 | `xiazhi` | 横向远景 | [预览](../../assets/theme-studies/rendered/xiazhi/article.preview.html) · [源码](../../assets/theme-studies/xiazhi.html) |
+| 011 | 小暑·荷风水面 | `xiaoshu` | 聚合中轴 | [预览](../../assets/theme-studies/rendered/xiaoshu/article.preview.html) · [源码](../../assets/theme-studies/xiaoshu.html) |
+| 012 | 大暑·西瓜切面 | `dashu` | 强形与实字 | [预览](../../assets/theme-studies/rendered/dashu/article.preview.html) · [源码](../../assets/theme-studies/dashu.html) |
+| 013 | 立秋·第一片叶 | `liqiu` | 偏置意象 | [预览](../../assets/theme-studies/rendered/liqiu/article.preview.html) · [源码](../../assets/theme-studies/liqiu.html) |
+| 014 | 处暑·风过苇荡 | `chushu` | 横向远景 | [预览](../../assets/theme-studies/rendered/chushu/article.preview.html) · [源码](../../assets/theme-studies/chushu.html) |
+| 015 | 白露·露珠标本 | `bailu` | 标本与展签 | [预览](../../assets/theme-studies/rendered/bailu/article.preview.html) · [源码](../../assets/theme-studies/bailu.html) |
+| 016 | 秋分·丰收天平 | `qiufen` | 双页对照 | [预览](../../assets/theme-studies/rendered/qiufen/article.preview.html) · [源码](../../assets/theme-studies/qiufen.html) |
+| 017 | 寒露·秋水长空 | `hanlu` | 留白静场 | [预览](../../assets/theme-studies/rendered/hanlu/article.preview.html) · [源码](../../assets/theme-studies/hanlu.html) |
+| 018 | 霜降·霜叶微光 | `shuangjiang` | 取景窗 | [预览](../../assets/theme-studies/rendered/shuangjiang/article.preview.html) · [源码](../../assets/theme-studies/shuangjiang.html) |
+| 019 | 立冬·收纳暖意 | `lidong` | 翻页书脊 | [预览](../../assets/theme-studies/rendered/lidong/article.preview.html) · [源码](../../assets/theme-studies/lidong.html) |
+| 020 | 小雪·淡蓝初雪 | `xiaoxue` | 偏置意象 | [预览](../../assets/theme-studies/rendered/xiaoxue/article.preview.html) · [源码](../../assets/theme-studies/xiaoxue.html) |
+| 021 | 大雪·雪原静场 | `daxue` | 留白静场 | [预览](../../assets/theme-studies/rendered/daxue/article.preview.html) · [源码](../../assets/theme-studies/daxue.html) |
+| 022 | 冬至·围坐一桌 | `dongzhi` | 聚合中轴 | [预览](../../assets/theme-studies/rendered/dongzhi/article.preview.html) · [源码](../../assets/theme-studies/dongzhi.html) |
+| 023 | 小寒·梅枝疏影 | `xiaohan` | 页边细轴 | [预览](../../assets/theme-studies/rendered/xiaohan/article.preview.html) · [源码](../../assets/theme-studies/xiaohan.html) |
+| 024 | 大寒·岁末封藏 | `dahan` | 翻页书脊 | [预览](../../assets/theme-studies/rendered/dahan/article.preview.html) · [源码](../../assets/theme-studies/dahan.html) |
+| 025 | 春节·朱砂门笺 | `spring-festival` | 门笺围合 | [预览](../../assets/theme-studies/rendered/spring-festival/article.preview.html) · [源码](../../assets/theme-studies/spring-festival.html) |
+| 026 | 元宵·灯影圆夜 | `lantern-festival` | 聚合中轴 | [预览](../../assets/theme-studies/rendered/lantern-festival/article.preview.html) · [源码](../../assets/theme-studies/lantern-festival.html) |
+| 027 | 端午·竹叶舟行 | `dragon-boat` | 横向远景 | [预览](../../assets/theme-studies/rendered/dragon-boat/article.preview.html) · [源码](../../assets/theme-studies/dragon-boat.html) |
+| 028 | 七夕·星桥书信 | `qixi` | 书信行文 | [预览](../../assets/theme-studies/rendered/qixi/article.preview.html) · [源码](../../assets/theme-studies/qixi.html) |
+| 029 | 中秋·月窗团圆 | `mid-autumn` | 取景窗 | [预览](../../assets/theme-studies/rendered/mid-autumn/article.preview.html) · [源码](../../assets/theme-studies/mid-autumn.html) |
+| 030 | 重阳·登高望远 | `double-ninth` | 页边细轴 | [预览](../../assets/theme-studies/rendered/double-ninth/article.preview.html) · [源码](../../assets/theme-studies/double-ninth.html) |
+| 031 | 元旦·翻页启程 | `new-year-day` | 翻页书脊 | [预览](../../assets/theme-studies/rendered/new-year-day/article.preview.html) · [源码](../../assets/theme-studies/new-year-day.html) |
+| 032 | 国庆·赤色纪行 | `national-day` | 方向色带 | [预览](../../assets/theme-studies/rendered/national-day/article.preview.html) · [源码](../../assets/theme-studies/national-day.html) |
+| 033 | 劳动节·工具与手 | `labour-day` | 档案索引 | [预览](../../assets/theme-studies/rendered/labour-day/article.preview.html) · [源码](../../assets/theme-studies/labour-day.html) |
+| 034 | 青年节·向前一格 | `youth-day` | 强形与实字 | [预览](../../assets/theme-studies/rendered/youth-day/article.preview.html) · [源码](../../assets/theme-studies/youth-day.html) |
+| 035 | 儿童节·纸风车 | `children-day` | 轻几何拼合 | [预览](../../assets/theme-studies/rendered/children-day/article.preview.html) · [源码](../../assets/theme-studies/children-day.html) |
+| 036 | 教师节·黑板与粉笔 | `teachers-day` | 档案索引 | [预览](../../assets/theme-studies/rendered/teachers-day/article.preview.html) · [源码](../../assets/theme-studies/teachers-day.html) |
+| 037 | 母亲节·花束来信 | `mothers-day` | 书信行文 | [预览](../../assets/theme-studies/rendered/mothers-day/article.preview.html) · [源码](../../assets/theme-studies/mothers-day.html) |
+| 038 | 父亲节·蓝色旧照 | `fathers-day` | 影像序列 | [预览](../../assets/theme-studies/rendered/fathers-day/article.preview.html) · [源码](../../assets/theme-studies/fathers-day.html) |
+| 039 | 感恩节·暖棕餐桌 | `thanksgiving` | 书信行文 | [预览](../../assets/theme-studies/rendered/thanksgiving/article.preview.html) · [源码](../../assets/theme-studies/thanksgiving.html) |
+| 040 | 圣诞·红绿针叶 | `christmas` | 门笺围合 | [预览](../../assets/theme-studies/rendered/christmas/article.preview.html) · [源码](../../assets/theme-studies/christmas.html) |
+| 041 | 万圣节·暗夜南瓜 | `halloween` | 强形与实字 | [预览](../../assets/theme-studies/rendered/halloween/article.preview.html) · [源码](../../assets/theme-studies/halloween.html) |
+| 042 | 世界读书日·书页光 | `reading-day` | 翻页书脊 | [预览](../../assets/theme-studies/rendered/reading-day/article.preview.html) · [源码](../../assets/theme-studies/reading-day.html) |
+| 043 | 地球日·蓝绿共生 | `earth-day` | 窄边与主面 | [预览](../../assets/theme-studies/rendered/earth-day/article.preview.html) · [源码](../../assets/theme-studies/earth-day.html) |
+| 044 | 妇女节·自我绽放 | `womens-day` | 强形与实字 | [预览](../../assets/theme-studies/rendered/womens-day/article.preview.html) · [源码](../../assets/theme-studies/womens-day.html) |
+| 045 | 开学·新页签 | `school-opening` | 翻页书脊 | [预览](../../assets/theme-studies/rendered/school-opening/article.preview.html) · [源码](../../assets/theme-studies/school-opening.html) |
+| 046 | 毕业·远行票根 | `graduation` | 影像序列 | [预览](../../assets/theme-studies/rendered/graduation/article.preview.html) · [源码](../../assets/theme-studies/graduation.html) |
+| 047 | 招新·社团便签 | `recruitment` | 便签与告示 | [预览](../../assets/theme-studies/rendered/recruitment/article.preview.html) · [源码](../../assets/theme-studies/recruitment.html) |
+| 048 | 运动会·跑道节奏 | `sports-meet` | 强形与实字 | [预览](../../assets/theme-studies/rendered/sports-meet/article.preview.html) · [源码](../../assets/theme-studies/sports-meet.html) |
+| 049 | 学术会议·精密轴线 | `conference` | 档案索引 | [预览](../../assets/theme-studies/rendered/conference/article.preview.html) · [源码](../../assets/theme-studies/conference.html) |
+| 050 | 音乐节·声波与夜 | `music-festival` | 方向色带 | [预览](../../assets/theme-studies/rendered/music-festival/article.preview.html) · [源码](../../assets/theme-studies/music-festival.html) |
+| 051 | 艺术展·展签空间 | `exhibition` | 标本与展签 | [预览](../../assets/theme-studies/rendered/exhibition/article.preview.html) · [源码](../../assets/theme-studies/exhibition.html) |
+| 052 | 市集·摊位地图 | `market` | 便签与告示 | [预览](../../assets/theme-studies/rendered/market/article.preview.html) · [源码](../../assets/theme-studies/market.html) |
+| 053 | 周年·时间折页 | `anniversary` | 翻页书脊 | [预览](../../assets/theme-studies/rendered/anniversary/article.preview.html) · [源码](../../assets/theme-studies/anniversary.html) |
+| 054 | 发布会·揭幕光束 | `launch` | 方向色带 | [预览](../../assets/theme-studies/rendered/launch/article.preview.html) · [源码](../../assets/theme-studies/launch.html) |
+| 055 | 公益·相连的手 | `volunteer` | 书信行文 | [预览](../../assets/theme-studies/rendered/volunteer/article.preview.html) · [源码](../../assets/theme-studies/volunteer.html) |
+| 056 | 年度总结·年度档案 | `annual-report` | 档案索引 | [预览](../../assets/theme-studies/rendered/annual-report/article.preview.html) · [源码](../../assets/theme-studies/annual-report.html) |
+| 057 | 春日·花枝窗景 | `spring-blossom` | 取景窗 | [预览](../../assets/theme-studies/rendered/spring-blossom/article.preview.html) · [源码](../../assets/theme-studies/spring-blossom.html) |
+| 058 | 春游·草地野餐 | `spring-picnic` | 影像序列 | [预览](../../assets/theme-studies/rendered/spring-picnic/article.preview.html) · [源码](../../assets/theme-studies/spring-picnic.html) |
+| 059 | 盛夏·海盐蓝 | `summer-sea` | 横向远景 | [预览](../../assets/theme-studies/rendered/summer-sea/article.preview.html) · [源码](../../assets/theme-studies/summer-sea.html) |
+| 060 | 夏夜·萤火微光 | `summer-night` | 留白静场 | [预览](../../assets/theme-studies/rendered/summer-night/article.preview.html) · [源码](../../assets/theme-studies/summer-night.html) |
+| 061 | 秋日·橙色手账 | `autumn-journal` | 翻页书脊 | [预览](../../assets/theme-studies/rendered/autumn-journal/article.preview.html) · [源码](../../assets/theme-studies/autumn-journal.html) |
+| 062 | 秋收·谷仓暖金 | `autumn-harvest` | 标本与展签 | [预览](../../assets/theme-studies/rendered/autumn-harvest/article.preview.html) · [源码](../../assets/theme-studies/autumn-harvest.html) |
+| 063 | 冬日·雾蓝围巾 | `winter-warm` | 偏置意象 | [预览](../../assets/theme-studies/rendered/winter-warm/article.preview.html) · [源码](../../assets/theme-studies/winter-warm.html) |
+| 064 | 冬夜·壁炉来信 | `winter-night` | 书信行文 | [预览](../../assets/theme-studies/rendered/winter-night/article.preview.html) · [源码](../../assets/theme-studies/winter-night.html) |
+| 065 | 山峦·层叠远近 | `mountains` | 横向远景 | [预览](../../assets/theme-studies/rendered/mountains/article.preview.html) · [源码](../../assets/theme-studies/mountains.html) |
+| 066 | 海洋·等深线 | `ocean` | 横向远景 | [预览](../../assets/theme-studies/rendered/ocean/article.preview.html) · [源码](../../assets/theme-studies/ocean.html) |
+| 067 | 月亮·圆缺诗页 | `moon` | 留白静场 | [预览](../../assets/theme-studies/rendered/moon/article.preview.html) · [源码](../../assets/theme-studies/moon.html) |
+| 068 | 星空·稀疏星图 | `stars` | 窄边与主面 | [预览](../../assets/theme-studies/rendered/stars/article.preview.html) · [源码](../../assets/theme-studies/stars.html) |
+| 069 | 花朵·一枝一面 | `flowers` | 标本与展签 | [预览](../../assets/theme-studies/rendered/flowers/article.preview.html) · [源码](../../assets/theme-studies/flowers.html) |
+| 070 | 竹叶·疏朗风骨 | `bamboo` | 页边细轴 | [预览](../../assets/theme-studies/rendered/bamboo/article.preview.html) · [源码](../../assets/theme-studies/bamboo.html) |
+| 071 | 荷叶·圆面与水 | `lotus` | 聚合中轴 | [预览](../../assets/theme-studies/rendered/lotus/article.preview.html) · [源码](../../assets/theme-studies/lotus.html) |
+| 072 | 银杏·扇形秋光 | `ginkgo` | 偏置意象 | [预览](../../assets/theme-studies/rendered/ginkgo/article.preview.html) · [源码](../../assets/theme-studies/ginkgo.html) |
+| 073 | 茶·杯沿留白 | `tea` | 标本与展签 | [预览](../../assets/theme-studies/rendered/tea/article.preview.html) · [源码](../../assets/theme-studies/tea.html) |
+| 074 | 咖啡·暖棕留痕 | `coffee` | 书信行文 | [预览](../../assets/theme-studies/rendered/coffee/article.preview.html) · [源码](../../assets/theme-studies/coffee.html) |
+| 075 | 书籍·书脊札记 | `books` | 翻页书脊 | [预览](../../assets/theme-studies/rendered/books/article.preview.html) · [源码](../../assets/theme-studies/books.html) |
+| 076 | 信件·邮路与落款 | `letters` | 书信行文 | [预览](../../assets/theme-studies/rendered/letters/article.preview.html) · [源码](../../assets/theme-studies/letters.html) |
+| 077 | 胶片·连续画面 | `film` | 影像序列 | [预览](../../assets/theme-studies/rendered/film/article.preview.html) · [源码](../../assets/theme-studies/film.html) |
+| 078 | 车票·下一站 | `tickets` | 档案索引 | [预览](../../assets/theme-studies/rendered/tickets/article.preview.html) · [源码](../../assets/theme-studies/tickets.html) |
+| 079 | 窗户·取景框 | `windows` | 取景窗 | [预览](../../assets/theme-studies/rendered/windows/article.preview.html) · [源码](../../assets/theme-studies/windows.html) |
+| 080 | 建筑·拱线秩序 | `arches` | 窄边与主面 | [预览](../../assets/theme-studies/rendered/arches/article.preview.html) · [源码](../../assets/theme-studies/arches.html) |
+| 081 | 纸张·剪纸边界 | `paper` | 双页对照 | [预览](../../assets/theme-studies/rendered/paper/article.preview.html) · [源码](../../assets/theme-studies/paper.html) |
+| 082 | 丝带·流动色谱 | `ribbons` | 方向色带 | [预览](../../assets/theme-studies/rendered/ribbons/article.preview.html) · [源码](../../assets/theme-studies/ribbons.html) |
+| 083 | 云朵·轻盈浮岛 | `clouds` | 留白静场 | [预览](../../assets/theme-studies/rendered/clouds/article.preview.html) · [源码](../../assets/theme-studies/clouds.html) |
+| 084 | 齿轮·协作结构 | `gears` | 档案索引 | [预览](../../assets/theme-studies/rendered/gears/article.preview.html) · [源码](../../assets/theme-studies/gears.html) |
+| 085 | 朱砂与米白 | `color-cinnabar` | 门笺围合 | [预览](../../assets/theme-studies/rendered/color-cinnabar/article.preview.html) · [源码](../../assets/theme-studies/color-cinnabar.html) |
+| 086 | 克莱因蓝与纸白 | `color-cobalt` | 窄边与主面 | [预览](../../assets/theme-studies/rendered/color-cobalt/article.preview.html) · [源码](../../assets/theme-studies/color-cobalt.html) |
+| 087 | 鼠尾草与奶油 | `color-sage` | 标本与展签 | [预览](../../assets/theme-studies/rendered/color-sage/article.preview.html) · [源码](../../assets/theme-studies/color-sage.html) |
+| 088 | 墨绿与哑金 | `color-forest-gold` | 门笺围合 | [预览](../../assets/theme-studies/rendered/color-forest-gold/article.preview.html) · [源码](../../assets/theme-studies/color-forest-gold.html) |
+| 089 | 雾蓝与灰粉 | `color-mist-rose` | 偏置意象 | [预览](../../assets/theme-studies/rendered/color-mist-rose/article.preview.html) · [源码](../../assets/theme-studies/color-mist-rose.html) |
+| 090 | 珊瑚与海军蓝 | `color-coral-navy` | 强形与实字 | [预览](../../assets/theme-studies/rendered/color-coral-navy/article.preview.html) · [源码](../../assets/theme-studies/color-coral-navy.html) |
+| 091 | 薰衣草与炭黑 | `color-lavender` | 留白静场 | [预览](../../assets/theme-studies/rendered/color-lavender/article.preview.html) · [源码](../../assets/theme-studies/color-lavender.html) |
+| 092 | 柠檬黄与石墨 | `color-lemon` | 便签与告示 | [预览](../../assets/theme-studies/rendered/color-lemon/article.preview.html) · [源码](../../assets/theme-studies/color-lemon.html) |
+| 093 | 橙色与乳白 | `color-orange` | 横向远景 | [预览](../../assets/theme-studies/rendered/color-orange/article.preview.html) · [源码](../../assets/theme-studies/color-orange.html) |
+| 094 | 酒红与藕粉 | `color-burgundy` | 书信行文 | [预览](../../assets/theme-studies/rendered/color-burgundy/article.preview.html) · [源码](../../assets/theme-studies/color-burgundy.html) |
+| 095 | 黑白灰·留白秩序 | `color-monochrome` | 档案索引 | [预览](../../assets/theme-studies/rendered/color-monochrome/article.preview.html) · [源码](../../assets/theme-studies/color-monochrome.html) |
+| 096 | 赤蓝双色套印 | `color-riso` | 强形与实字 | [预览](../../assets/theme-studies/rendered/color-riso/article.preview.html) · [源码](../../assets/theme-studies/color-riso.html) |
+| 097 | 大地色·纸与陶 | `color-earth` | 翻页书脊 | [预览](../../assets/theme-studies/rendered/color-earth/article.preview.html) · [源码](../../assets/theme-studies/color-earth.html) |
+| 098 | 糖果色·轻几何 | `color-candy` | 轻几何拼合 | [预览](../../assets/theme-studies/rendered/color-candy/article.preview.html) · [源码](../../assets/theme-studies/color-candy.html) |
+| 099 | 午夜蓝与暖金 | `color-midnight` | 聚合中轴 | [预览](../../assets/theme-studies/rendered/color-midnight/article.preview.html) · [源码](../../assets/theme-studies/color-midnight.html) |
+| 100 | 冰青与银灰 | `color-ice` | 取景窗 | [预览](../../assets/theme-studies/rendered/color-ice/article.preview.html) · [源码](../../assets/theme-studies/color-ice.html) |
+
+案例目录中的 `checks.json` 记录源稿、正文、截图哈希与浏览器检查；审美审阅范围另见 `theme-validation.json`，不自动授予审美或微信兼容认可。

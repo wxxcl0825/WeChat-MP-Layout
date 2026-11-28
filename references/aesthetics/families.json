@@ -1,0 +1,355 @@
+{
+  "schema_version": "1.0",
+  "selection": "按读者情绪、内容性质、素材和密度选择；不是依据关键词机械分类，也不是互斥模板。",
+  "families": [
+    {
+      "id": "field-collage",
+      "intent": "把图文组织成有记忆、过程和触感的手账",
+      "content_fit": [
+        "旅行回顾",
+        "过程记录",
+        "人物经历",
+        "工作坊手记"
+      ],
+      "avoid": [
+        "严肃公告的正文不加大量倾斜",
+        "没有图片时不编造照片证据"
+      ],
+      "motifs": [
+        "paper",
+        "perforation",
+        "fold",
+        "paperclip",
+        "tilted-photo",
+        "ghost-lettering"
+      ],
+      "relations": [
+        "正文字面保持水平；倾斜集中在照片/标签",
+        "大幅浅字在低对比背景层，小编号在前景",
+        "照片边框与纸面构成两层；回形针应靠附着边缘",
+        "统一一种纸色，通过照片尺度和位置变化形成节奏"
+      ],
+      "typography": {
+        "display": "可用手写形态作装饰；主标题保持可读",
+        "body": "正常横排，避免整篇装成手写字体"
+      },
+      "rhythm": "图像开场→短记录→局部照片叠放→留白；纸片不必段段出现",
+      "adaptation": [
+        "长文本用自然高度纸面；装饰只放头尾",
+        "平铺照片可变成 2:1 主次，保留原始主体",
+        "照片/插画是素材槽，不以 CSS 自动生成写实内容"
+      ],
+      "code_recipes": [
+        "surface.paper-note",
+        "frame/perforated-paper",
+        "ornament/paperclip",
+        "ornament/torn-edge",
+        "layout.overlap"
+      ],
+      "features": [
+        "paper",
+        "perforation",
+        "fold",
+        "paperclip",
+        "tilted-photo",
+        "ghost-lettering"
+      ],
+      "validation": "参考关系已观察；设计选择由 Agent 根据具体成稿判断，不是审美认证。"
+    },
+    {
+      "id": "botanical-poetic",
+      "intent": "用意象、疏密和留白承接安静而有感官性的文字",
+      "content_fit": [
+        "自然观察",
+        "文学散文",
+        "文化节气",
+        "展览札记"
+      ],
+      "avoid": [
+        "高时效通知不默认诗意包装",
+        "印章/古风元素需要文化语境，不是所有绿色文章都用"
+      ],
+      "motifs": [
+        "botanical",
+        "open-frame",
+        "seal-accent",
+        "pale-disc"
+      ],
+      "relations": [
+        "枝叶偏置，给标题留出完整的文字区",
+        "角线可以不等长或断开，空白是结构的一部分",
+        "小面积深色/朱色承担落点，背景保持低饱和",
+        "标题可以搭接框线，但文字底色必须遮断线条"
+      ],
+      "typography": {
+        "display": "宋体/衬线可表达文气，字体不可用时保留尺度关系",
+        "body": "保持对比与自然行高；标题的书写感不扩散到长正文"
+      },
+      "rhythm": "意象引入→正常阅读→短句停顿→留白收束",
+      "adaptation": [
+        "字多时扩展正文流，不拉伸枝叶画布",
+        "花叶可替换成与主题相关的意象，但保留重心和疏密",
+        "让一个主意象统领全篇，分节只使用它的细节"
+      ],
+      "code_recipes": [
+        "graphic.botanical",
+        "surface.open-frame",
+        "editorial.margin-heading",
+        "ornament/wave-lines"
+      ],
+      "features": [
+        "botanical",
+        "open-frame",
+        "seal-accent",
+        "pale-disc"
+      ],
+      "validation": "参考关系已观察；设计选择由 Agent 根据具体成稿判断，不是审美认证。"
+    },
+    {
+      "id": "kinetic-notes",
+      "intent": "用手绘痕迹与轻微错位表达参与感和可修改性",
+      "content_fit": [
+        "青年共创",
+        "社团活动",
+        "创意工作坊",
+        "项目过程"
+      ],
+      "avoid": [
+        "不要把重要会议信息倾斜",
+        "不要把多种卡通符号无意义堆在一起"
+      ],
+      "motifs": [
+        "grid-paper",
+        "sticky-label",
+        "doodle-arrow",
+        "burst",
+        "brush-underline"
+      ],
+      "relations": [
+        "网格低对比，文字和编号是前景",
+        "便签只小角度倾斜，正文水平",
+        "箭头应指向真实的下一步/重点",
+        "高饱和色集中在标签和少数节点，给阅读区留白"
+      ],
+      "typography": {
+        "display": "有力字重与手绘细线形成粗细反差",
+        "body": "常规字体和行距，避免全篇大粗字"
+      },
+      "rhythm": "强开场→轻说明→有编号的操作段→指向行动的装饰",
+      "adaptation": [
+        "内容变严肃时先减掉爆炸贴纸和旋转，保留网格结构",
+        "图多时让涂鸦附着在照片边缘，不穿过人物脸",
+        "换主题时同时调整线条气质，不只换主色"
+      ],
+      "code_recipes": [
+        "graphic.doodle-arrow",
+        "surface.grid-note",
+        "surface.paper-note",
+        "ornament/brush-underline",
+        "ornament/sunburst"
+      ],
+      "features": [
+        "grid-paper",
+        "sticky-label",
+        "doodle-arrow",
+        "burst",
+        "brush-underline"
+      ],
+      "validation": "参考关系已观察；设计选择由 Agent 根据具体成稿判断，不是审美认证。"
+    },
+    {
+      "id": "precision-editorial",
+      "intent": "让微小的几何与字级关系承担秩序感",
+      "content_fit": [
+        "研究介绍",
+        "论坛活动",
+        "技术专题",
+        "产品原理"
+      ],
+      "avoid": [
+        "泛用轨道图不等于科学示意图",
+        "没有事实支持时不画暗示真实数据的曲线"
+      ],
+      "motifs": [
+        "folded-index",
+        "registration-lines",
+        "cut-corner",
+        "orbit",
+        "narrow-gradient"
+      ],
+      "relations": [
+        "窄高编号是锚点，中文标题深色，辅助标签更小更浅",
+        "横线穿过编号附近，形成连接而非另起一块卡片",
+        "渐变用在窄条/小标签；正文保持高对比",
+        "几何插图与正文保留不同尺度，避免每节重复大图"
+      ],
+      "typography": {
+        "display": "文字字重与线宽形成明确反差；数字可有独立字族",
+        "body": "事实层用正常字重，重点用局部加粗"
+      },
+      "rhythm": "清晰主命题→一幅关系意象→紧凑节标题→连续正文",
+      "adaptation": [
+        "长中文标题独立折行，辅助标签可自然移到下一行",
+        "没有英文原文时删去标签或使用真实中文副题",
+        "将几何母题换成与内容相关的结构，避免万能科技蓝"
+      ],
+      "code_recipes": [
+        "editorial.folded-heading",
+        "graphic.orbit",
+        "frame/inset-rule",
+        "ornament/registration-rule"
+      ],
+      "features": [
+        "folded-index",
+        "registration-lines",
+        "cut-corner",
+        "orbit",
+        "narrow-gradient"
+      ],
+      "validation": "参考关系已观察；设计选择由 Agent 根据具体成稿判断，不是审美认证。"
+    },
+    {
+      "id": "soft-seasonal",
+      "intent": "用淡彩意象和对角呼应组织轻盈的主题文章",
+      "content_fit": [
+        "季节随笔",
+        "温和科普",
+        "生活专题",
+        "照护类内容"
+      ],
+      "avoid": [
+        "小字不能使用过浅的粉蓝",
+        "多种水彩插画需控制风格一致性"
+      ],
+      "motifs": [
+        "soft-disc",
+        "diagonal-motifs",
+        "open-lines",
+        "rounded-photo"
+      ],
+      "relations": [
+        "角部的小花/雪花与另一角的树/图形形成对角平衡",
+        "淡色底块与外侧细线错开几像素，避免厚重边框",
+        "装饰沿边界出现，正文区保持干净",
+        "圆角照片的圆角尺度与小圆形编号关联，但不必完全一致"
+      ],
+      "typography": {
+        "display": "柔和中等字重，少用高密度装饰字",
+        "body": "深灰正文、淡色表面，明度层级分开"
+      },
+      "rhythm": "小意象→一段完整正文→图片停顿→轻分节",
+      "adaptation": [
+        "意象不可用时换成简单线描仍保留对角平衡",
+        "把长段分在自然流里，装饰可只保留首尾",
+        "改变季节时替换意象与色温，不只是换节气名称"
+      ],
+      "code_recipes": [
+        "surface.open-frame",
+        "figure.caption",
+        "ornament/botanical",
+        "ornament/wave-lines"
+      ],
+      "features": [
+        "soft-disc",
+        "diagonal-motifs",
+        "open-lines",
+        "rounded-photo"
+      ],
+      "validation": "参考关系已观察；设计选择由 Agent 根据具体成稿判断，不是审美认证。"
+    },
+    {
+      "id": "quiet-editorial",
+      "intent": "以字级、细线和非对称空间建立杂志感",
+      "content_fit": [
+        "深度文章",
+        "人物访谈",
+        "阅读笔记",
+        "严肃文化评论"
+      ],
+      "avoid": [
+        "不是把所有装饰删除后留下等大的段落",
+        "不为装饰伪造期号/英文/日期"
+      ],
+      "motifs": [
+        "offset-rule",
+        "open-corner",
+        "margin-index",
+        "fine-cross"
+      ],
+      "relations": [
+        "文字块、页边编号和细线保持不同重量",
+        "框线允许穿出底色区，产生有意的错位",
+        "大标题与说明建立比例，不把每个信息块抬成大卡片",
+        "主对齐线稳定，少数元素偏移才有意义"
+      ],
+      "typography": {
+        "display": "依内容选择衬线或无衬线，靠比例建立层级",
+        "body": "稳定字号、行长和段间距；局部加粗负责阅读节奏"
+      },
+      "rhythm": "较强开场→连续阅读→短引语停顿→弱收尾",
+      "adaptation": [
+        "长文降低模块装饰频率",
+        "主题色改变时保留相对明度、线宽和留白关系",
+        "复刻参考时先保留比例与连接方式，再做减法"
+      ],
+      "code_recipes": [
+        "editorial.margin-heading",
+        "surface.open-frame",
+        "frame/inset-rule"
+      ],
+      "features": [
+        "offset-rule",
+        "open-corner",
+        "margin-index",
+        "fine-cross"
+      ],
+      "validation": "参考关系已观察；设计选择由 Agent 根据具体成稿判断，不是审美认证。"
+    },
+    {
+      "id": "friendly-illustration",
+      "intent": "让一个语义明确的角色或物件成为视觉入口",
+      "content_fit": [
+        "亲子内容",
+        "面向大众的友好科普",
+        "轻松生活服务"
+      ],
+      "avoid": [
+        "不要无依据拟人化专业机构标识",
+        "不能用卡通外观替代真实健康/安全信息"
+      ],
+      "motifs": [
+        "single-character",
+        "round-medallion",
+        "soft-outline",
+        "small-dots"
+      ],
+      "relations": [
+        "角色置于边界的连接点，而不是每段中央",
+        "一大两小的圆点或重复小线条呼应主体",
+        "文字主体以清楚层级承载事实，角色负责语气",
+        "插画颜色需要与底色和线色协调，不生硬外贴"
+      ],
+      "typography": {
+        "display": "可适当圆润，避免过多字体混用",
+        "body": "常规清晰字体"
+      },
+      "rhythm": "角色开场→正常正文→小幅角色呼应→清晰行动信息",
+      "adaptation": [
+        "角色需独立图像素材或原创绘制；本库不冒充完整人物插画生成器",
+        "替换角色时检查朝向、留白和附着点",
+        "只保留一个主要角色语汇"
+      ],
+      "code_recipes": [
+        "figure.caption",
+        "surface.open-frame"
+      ],
+      "features": [
+        "single-character",
+        "round-medallion",
+        "soft-outline",
+        "small-dots"
+      ],
+      "validation": "参考关系已观察；设计选择由 Agent 根据具体成稿判断，不是审美认证。"
+    }
+  ]
+}

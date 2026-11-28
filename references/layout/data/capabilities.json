@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "purpose": "Agent 按需检索构造规则并生成公众号排版代码",
+  "language": "zh-CN",
+  "runtime": "Python >=3.10; stdlib only",
+  "entrypoints": {
+    "instructions": "guide.md",
+    "search": "../../scripts/layout_query.py",
+    "render": "../../scripts/layout_render.py",
+    "recipes": "data/recipes.json",
+    "grammar": "data/grammar.json",
+    "rules": "data/rules.json",
+    "themes": "data/themes.json",
+    "effects": "data/effects.json",
+    "adapters": "data/adapters.json",
+    "aesthetic_guide": "../aesthetics/guide.md",
+    "aesthetic_families": "../aesthetics/families.json",
+    "style_studies": "../aesthetics/styles.json",
+    "headline_guide": "../aesthetics/headlines.md",
+    "headline_implementation": "../../scripts/heading_designs.py"
+  },
+  "counts": {
+    "recipes": 44,
+    "rules": 56,
+    "themes": 10,
+    "observed_records": 1584,
+    "export_batches": 4
+  },
+  "supported": [
+    "inline HTML and CSS",
+    "text and media slots",
+    "flow/rows/scroll/overlap/canvas",
+    "declarative SVG shapes and SMIL auto/click animation",
+    "semantic theme tokens",
+    "namespaced SVG references",
+    "content-informed aesthetic relationship retrieval",
+    "original procedural ornaments and natural-flow editorial compositions",
+    "optional static decorative SVG-to-PNG conversion preserving prose"
+  ],
+  "not_claimed": [
+    "automatic WeChat publication",
+    "native WeChat component creation",
+    "asset license or permanent remote availability",
+    "WeChat client compatibility verified"
+  ],
+  "wechat_verified": false,
+  "preferred_retrieval": "read aesthetic guide when needed → query relationship family and recipe → read selected source evidence → compose for actual content → render and inspect real preview",
+  "aesthetic_extension": {
+    "relationship_families": 7,
+    "original_procedural_motifs": 10,
+    "examples": 3,
+    "validation_report": "../aesthetics/validation.json",
+    "research_groups": 22,
+    "style_studies": 24,
+    "original_scene_compositions": 12
+  }
+}

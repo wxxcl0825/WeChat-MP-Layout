@@ -1,0 +1,40 @@
+{
+  "source_sha256": "13cb9eaea1211773c53f1c446c429a1a6e29d4f03dc62fdf75c3f5d9ecc6a509",
+  "article_sha256": "1c28a79d358382a7049f68e032acc5678c2a61cebe14c9e72b68c3a609b8e264",
+  "screenshots": {
+    "320": "f6d66025fa1d22b4c0ddc00144904e1b836a44feb3ba8b5d84113f7042457a75",
+    "390": "ecab3fc20ad2b035645058bf453114114df1c502beaad5c58575400311b0003e",
+    "430": "c41c7204879bd1dbdbf64898a1059437aaaf3641265ac6b04629cdd95515db7a"
+  },
+  "browser": "159.0.8154.6",
+  "widths": [
+    {
+      "width": 320,
+      "height": 1118,
+      "badImages": [],
+      "horizontalOverflow": false,
+      "fontStatus": "loaded",
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 1104,
+      "badImages": [],
+      "horizontalOverflow": false,
+      "fontStatus": "loaded",
+      "errors": []
+    },
+    {
+      "width": 430,
+      "height": 1101,
+      "badImages": [],
+      "horizontalOverflow": false,
+      "fontStatus": "loaded",
+      "errors": []
+    }
+  ],
+  "text_preserved": true,
+  "browser_passed": true,
+  "visual_review": "agent_overview_reviewed; scope in references/aesthetics/theme-validation.json",
+  "wechat_verified": false
+}
