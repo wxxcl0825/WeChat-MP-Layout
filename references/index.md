@@ -10,4 +10,5 @@
 | 审核并交付 | [审核](review.md)、[微信兼容](wechat-compatibility.md) |
 | 整理本地文章 | [工作区](workspace.md) |
 | 累积自己的方案 | [扩展](extending.md) |
+| 构建与发布项目主页 | [维护：项目主页](maintenance.md#项目主页) |
 | 维护和发布仓库 | [维护](maintenance.md)、[上游选用](upstream-selection.md) |

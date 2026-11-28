@@ -1,5 +1,5 @@
 {
-  "lock_sha256": "2f726fc3dbb1e2dfb357122ace4752d1c2e9976a0b5ae15ba61dc664940167cd",
+  "lock_sha256": "5ab05f6e2e6f67b0b2e54cac2e9823e94dc17bcf9052e7e0c85312bee749d795",
   "packages": [
     {
       "package": "@acemir/cssom",

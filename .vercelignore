@@ -1,0 +1,9 @@
+workspace/
+local/
+.local/
+work/
+output/
+node_modules/
+.env*
+*.pem
+*.key

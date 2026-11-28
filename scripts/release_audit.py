@@ -8,7 +8,7 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-PRIVATE = {'workspace', 'local', '.local', 'work', 'output', 'node_modules', '.git'}
+PRIVATE = {'workspace', 'local', '.local', 'work', 'output', 'node_modules', '.git', 'dist', '.vercel'}
 PATTERNS = {
     'private-key': rb'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----',
     'provider-token': rb'(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9_-]{32,})',
