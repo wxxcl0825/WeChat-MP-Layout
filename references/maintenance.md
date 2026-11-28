@@ -28,6 +28,8 @@ python3 scripts/package_release.py --out output/wechat-mp-layout.zip
 
 ## 项目主页
 
+在线站点：[WeChat MP Layout](https://wechat-mp-layout.vercel.app/)。
+
 `site/` 保存页面、样式与浏览交互，`scripts/build_site.py` 从三个公开案例目录和目录元数据生成 `dist/`。构建沿用案例源码与截图，网页中的源码链接指向 GitHub。
 
 ```sh

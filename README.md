@@ -8,15 +8,17 @@
 
 ## 先看看效果
 
-- [100 个主题方向](assets/theme-studies/index.html)：按题材、色系与气质筛选。
-- [24 组构图风格](assets/style-studies/index.html)：查看完整正文、源码与三种手机宽度。
-- [28 种标题装饰](assets/decoration-studies/index.html)：比较长短标题和章节标题。
+打开[项目主页](https://wechat-mp-layout.vercel.app/)，浏览方案、切换手机宽度，并复制排版提示交给 Agent。
+
+- [100 个主题方向](https://wechat-mp-layout.vercel.app/#themes)：按题材、色系与气质筛选。
+- [24 组构图风格](https://wechat-mp-layout.vercel.app/#styles)：查看完整正文、源码与三种手机宽度。
+- [28 种标题装饰](https://wechat-mp-layout.vercel.app/#decorations)：比较长短标题和章节标题。
 
 克隆仓库后可直接打开画廊，也可运行 `python3 scripts/serve_gallery.py`，访问终端给出的地址。
 
 ## 开始使用
 
-需要 Python 3.10+、Node.js 24+，以及支持 Agent Skills 的工具。
+需要 Python 3.10+、Node.js 24.x，以及支持 Agent Skills 的工具。
 
 ```sh
 git clone --recurse-submodules https://github.com/wxxcl0825/WeChat-MP-Layout.git wechat-mp-layout
@@ -65,7 +67,8 @@ Agent 会先梳理内容与图片，再设计版式、生成预览并审核。�
 | `scripts/` | 渲染、检索、预览和检查工具 |
 | `assets/` | 通用案例、源码与截图 |
 | `vendor/` | 选用的上游文件与许可证 |
-| `tests/` | 渲染与案例回归检查 |
+| `tests/` | 渲染、案例与主页回归检查 |
+| `site/` | 项目主页与方案浏览界面 |
 | `workspace/` | 本地稿件、品牌、原图与交付；由 Git 忽略 |
 | `output/` | 临时开发输出；由 Git 忽略 |
 
